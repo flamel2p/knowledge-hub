@@ -6,7 +6,7 @@ domain: backend
 tags: [domain/backend, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-11-26
+updated: 2026-11-29
 parent: "[[00 - Home]]"
 ---
 
@@ -33,6 +33,7 @@ parent: "[[00 - Home]]"
   - [[Supabase - Transactional Email, Auth SMTP & Deliverability]]
   - [[Supabase - Read Replicas, High Availability & Multi-Region]]
   - [[Supabase - Drizzle ORM & Typed SQL]]
+  - [[Supabase - Building a Shared Inbox with Realtime & Assignments]]
 - [[Node.js]] — V8 + libuv runtime; 24 LTS, 26 → LTS Oct 2026, yearly majors from 27; npm supply-chain risk
   - [[Node.js - Performance & Diagnostics]]
   - [[Node.js - Streams & Backpressure]]

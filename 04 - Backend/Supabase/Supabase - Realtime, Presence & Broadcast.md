@@ -6,7 +6,7 @@ domain: backend
 tags: [domain/backend, type/deep-dive, topic/supabase, topic/realtime, topic/websocket, lang/typescript]
 status: draft
 created: 2026-10-28
-updated: 2026-10-28
+updated: 2026-11-29
 version_checked: "Supabase Realtime: private channels + RLS on realtime.messages, broadcast_changes — 2026-10"
 parent: "[[Supabase]]"
 related: ["[[Supabase - Row Level Security]]", "[[WebSocket - Scaling & Reliability]]", "[[Supabase - Edge Functions, Cron & Queues]]", "[[Flutter - State Management]]", "[[Authentication & Authorization - Multi-Tenant Authorization with RLS]]", "[[Next.js]]"]
@@ -161,6 +161,7 @@ supabase.channel('orders').on('postgres_changes', { event: '*', schema: 'public'
 
 ## Related
 - [[Supabase]]
+- [[Supabase - Building a Shared Inbox with Realtime & Assignments]] — building a team inbox
 - [[Supabase - Row Level Security]] — policies on `realtime.messages` follow the same rules
 - [[WebSocket - Scaling & Reliability]] — reconnection, heartbeats, fan-out
 - [[Supabase - Edge Functions, Cron & Queues]] — durable work alongside live updates
