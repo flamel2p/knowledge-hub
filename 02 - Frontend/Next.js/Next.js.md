@@ -266,6 +266,7 @@ CMD ["node", "server.js"]
 - [[Next.js - Content Security Policy, Nonces & Security Headers]] — baseline headers, nonce + strict-dynamic in proxy.ts, Report-Only rollout, third-party allow-lists
 - [[Next.js - Product Analytics with PostHog & Plausible]] — cookieless vs product analytics, server-side events, reverse proxy, consent and PII
 - [[Next.js - Marketplace Payments with Stripe Connect]] — connected accounts, charge types, application fees, multi-seller transfers, liability and licensing
+- [[Next.js - Cache Components Adoption & Migration]] — use cache, cacheLife, cacheTag, updateTag, static shells + Suspense holes, migration and self-hosting caveats
 
 ## Related
 - [[React]] — RSC, Actions, compiler
