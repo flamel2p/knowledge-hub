@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2026-11-28 (T388)
+Last run: 2026-11-29 (T389)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -501,6 +501,6 @@ Last run: 2026-11-28 (T388)
 - [x] T386 | deep-dive | Git - Code Review, PR Templates & Conventional Commits | 07 - DevOps & Infrastructure/Git/Git - Code Review, PR Templates & Conventional Commits.md | ✅ 2026-11-28
 - [x] T387 | deep-dive | PostgreSQL - Geospatial with PostGIS for Delivery & Outlets | 05 - Databases/PostgreSQL/PostgreSQL - Geospatial with PostGIS for Delivery & Outlets.md | ✅ 2026-11-28
 - [x] T388 | deep-dive | RAG - Multi-Tenant Knowledge Bases & Access Control | 13 - AI Engineering/RAG/RAG - Multi-Tenant Knowledge Bases & Access Control.md | ✅ 2026-11-28
-- [ ] T389 | deep-dive | Nginx - Reverse Proxy for Legacy PHP & WordPress Clients | 07 - DevOps & Infrastructure/Nginx/Nginx - Reverse Proxy for Legacy PHP & WordPress Clients.md
+- [x] T389 | deep-dive | Nginx - Reverse Proxy for Legacy PHP & WordPress Clients | 07 - DevOps & Infrastructure/Nginx/Nginx - Reverse Proxy for Legacy PHP & WordPress Clients.md | ✅ 2026-11-29
 - [ ] T390 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | -
 - [ ] T391 | replenish | Next 12 tasks per CLAUDE.md §9 | -
