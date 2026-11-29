@@ -6,8 +6,8 @@ domain: frontend
 tags: [domain/frontend, type/overview, topic/nextjs, lang/typescript]
 status: draft
 created: 2026-10-02
-updated: 2026-11-26
-version_checked: "16.4.x (npm latest 16.4.6 per secondary source) · 15.5.29 backport · November 2026 security release (2026-11-03) — re-checked 2026-11-18"
+updated: 2026-11-29
+version_checked: "16.4.x current (16.4.5+ security release 2026-11-03; no 16.5 found) · 15.5.29 backport — re-checked 2026-11-29"
 parent: "[[Frontend MOC]]"
 related: ["[[React]]", "[[TypeScript]]", "[[Supabase]]", "[[Coolify]]", "[[Docker]]"]
 ---
@@ -223,7 +223,7 @@ CMD ["node", "server.js"]
 | **16** | 2025-10-21 | Turbopack default (dev + build), Cache Components (`"use cache"`, PPR), `proxy.ts`, React Compiler stable, `updateTag`/`refresh`, Build Adapters alpha, React 19.2 | Sync access to async APIs removed. `middleware` → `proxy` (deprecated name). `revalidateTag` needs a `cacheLife` profile arg. `next lint` removed. AMP removed. Node ≥ 20.9. Image defaults changed |
 | 16.1–16.3 | 2026 | Incremental features + security fixes | 16.x = Active LTS |
 | 16.3.8 / 15.5.27 | 2026-09 | September security release | Superseded |
-| 16.4 | 2026-10 | New minor (Oct 2026 blog post) | Read the upgrade notes |
+| 16.4 | 2026-10 | Lazy compilation, smaller Turbopack output, React 19.3 features, Cache Components improvements. **Cache Components now recommended for every app** | Read the upgrade notes. Plan Cache Components adoption |
 | **16.4.5 / 15.5.29** | 2026-11-03 | **November security release: 7 medium advisories**, incl. a reported cross-tenant cache leak | **Upgrade now**. npm `latest` reportedly 16.4.6 since 2026-11-09 |
 
 > [!warning] Unverified — check before relying on this
@@ -265,6 +265,8 @@ CMD ["node", "server.js"]
 - [[Next.js - SaaS Subscription Billing & Plan Entitlements]] — Stripe Billing webhooks, plans/limits tables, entitlement checks, grace periods, portal
 - [[Next.js - Content Security Policy, Nonces & Security Headers]] — baseline headers, nonce + strict-dynamic in proxy.ts, Report-Only rollout, third-party allow-lists
 - [[Next.js - Product Analytics with PostHog & Plausible]] — cookieless vs product analytics, server-side events, reverse proxy, consent and PII
+- [[Next.js - Marketplace Payments with Stripe Connect]] — connected accounts, charge types, application fees, multi-seller transfers, liability and licensing
+- [[Next.js - Cache Components Adoption & Migration]] — use cache, cacheLife, cacheTag, updateTag, static shells + Suspense holes, migration and self-hosting caveats
 
 ## Related
 - [[React]] — RSC, Actions, compiler

@@ -6,7 +6,7 @@ domain: devops
 tags: [domain/devops, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-11-25
+updated: 2026-11-29
 parent: "[[00 - Home]]"
 ---
 
@@ -56,6 +56,7 @@ parent: "[[00 - Home]]"
 - [[Git]] — content-addressed DAG VCS; merge vs rebase, secret hygiene, clone-time CVEs, Git 3.0 (main, SHA-256)
   - [[Git - Branching, Releases & Recovery]]
   - [[Git - Monorepo Workflows with pnpm & Turborepo]]
+  - [[Git - Code Review, PR Templates & Conventional Commits]]
 - [[Linux Essentials]] — VPS operations: users/perms, systemd/journald, ss/nftables, disk/OOM triage, LTS distros, kernel CVEs
   - [[Linux Essentials - VPS Hardening Runbook]]
   - [[Linux Essentials - systemd, Logs & Troubleshooting]]
@@ -70,6 +71,7 @@ parent: "[[00 - Home]]"
 - [[Nginx]] — event-driven web server/proxy/cache; stable 1.30, 2026 memory-safety CVEs, SPA/PHP-FPM container use
   - [[Nginx - Caching & Performance Tuning]]
   - [[Nginx - Security Hardening]]
+  - [[Nginx - Reverse Proxy for Legacy PHP & WordPress Clients]]
 
 ## Planned
 _None — all planned overviews are written; queued deep dives are listed under Notes as (planned)._

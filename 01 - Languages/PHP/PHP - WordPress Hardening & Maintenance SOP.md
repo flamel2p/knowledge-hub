@@ -6,7 +6,7 @@ domain: languages
 tags: [domain/languages, type/deep-dive, topic/php, topic/wordpress, topic/hardening, lang/php]
 status: draft
 created: 2026-10-19
-updated: 2026-10-19
+updated: 2026-11-29
 version_checked: "WordPress 7.0.x (7.0.3 security release reported 2026-08) · PHP 8.3–8.5 — 2026-10"
 parent: "[[PHP]]"
 related: ["[[MySQL]]", "[[Nginx]]", "[[Cloudflare]]", "[[Linux Essentials - VPS Hardening Runbook]]", "[[OWASP Top 10]]", "[[Browser & Web Fundamentals - Core Web Vitals Optimization]]"]
@@ -189,6 +189,7 @@ aws s3 cp /tmp/uploads.tgz "s3://rarticle-backups/$SITE/$(date +%F)/" --endpoint
 
 ## Related
 - [[PHP]]
+- [[Nginx - Reverse Proxy for Legacy PHP & WordPress Clients]] — Nginx/PHP-FPM hosting setup
 - [[MySQL]] — per-site DB users, backups
 - [[Nginx]] — server rules, PHP-FPM
 - [[Cloudflare]] — WAF, rate limits, APO

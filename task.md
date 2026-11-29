@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2026-11-26 (T383)
+Last run: 2026-11-29 (T406)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -496,11 +496,26 @@ Last run: 2026-11-26 (T383)
 - [x] T381 | deep-dive | Next.js - Product Analytics with PostHog & Plausible | 02 - Frontend/Next.js/Next.js - Product Analytics with PostHog & Plausible.md | ✅ 2026-11-26
 - [x] T382 | deep-dive | Flutter - Crash Reporting & Analytics with Sentry & Firebase | 03 - Mobile/Flutter/Flutter - Crash Reporting & Analytics with Sentry & Firebase.md | ✅ 2026-11-26
 - [x] T383 | deep-dive | Supabase - Drizzle ORM & Typed SQL | 04 - Backend/Supabase/Supabase - Drizzle ORM & Typed SQL.md | ✅ 2026-11-26
-- [ ] T384 | deep-dive | Next.js - Marketplace Payments with Stripe Connect | 02 - Frontend/Next.js/Next.js - Marketplace Payments with Stripe Connect.md
-- [ ] T385 | deep-dive | n8n - Accounting Integrations with Xero, QuickBooks & SQL Accounting | 08 - Automation/n8n/n8n - Accounting Integrations with Xero, QuickBooks & SQL Accounting.md
-- [ ] T386 | deep-dive | Git - Code Review, PR Templates & Conventional Commits | 07 - DevOps & Infrastructure/Git/Git - Code Review, PR Templates & Conventional Commits.md
-- [ ] T387 | deep-dive | PostgreSQL - Geospatial with PostGIS for Delivery & Outlets | 05 - Databases/PostgreSQL/PostgreSQL - Geospatial with PostGIS for Delivery & Outlets.md
-- [ ] T388 | deep-dive | RAG - Multi-Tenant Knowledge Bases & Access Control | 13 - AI Engineering/RAG/RAG - Multi-Tenant Knowledge Bases & Access Control.md
-- [ ] T389 | deep-dive | Nginx - Reverse Proxy for Legacy PHP & WordPress Clients | 07 - DevOps & Infrastructure/Nginx/Nginx - Reverse Proxy for Legacy PHP & WordPress Clients.md
-- [ ] T390 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | -
-- [ ] T391 | replenish | Next 12 tasks per CLAUDE.md §9 | -
+- [x] T384 | deep-dive | Next.js - Marketplace Payments with Stripe Connect | 02 - Frontend/Next.js/Next.js - Marketplace Payments with Stripe Connect.md | ✅ 2026-11-28
+- [x] T385 | deep-dive | n8n - Accounting Integrations with Xero, QuickBooks & SQL Accounting | 08 - Automation/n8n/n8n - Accounting Integrations with Xero, QuickBooks & SQL Accounting.md | ✅ 2026-11-28
+- [x] T386 | deep-dive | Git - Code Review, PR Templates & Conventional Commits | 07 - DevOps & Infrastructure/Git/Git - Code Review, PR Templates & Conventional Commits.md | ✅ 2026-11-28
+- [x] T387 | deep-dive | PostgreSQL - Geospatial with PostGIS for Delivery & Outlets | 05 - Databases/PostgreSQL/PostgreSQL - Geospatial with PostGIS for Delivery & Outlets.md | ✅ 2026-11-28
+- [x] T388 | deep-dive | RAG - Multi-Tenant Knowledge Bases & Access Control | 13 - AI Engineering/RAG/RAG - Multi-Tenant Knowledge Bases & Access Control.md | ✅ 2026-11-28
+- [x] T389 | deep-dive | Nginx - Reverse Proxy for Legacy PHP & WordPress Clients | 07 - DevOps & Infrastructure/Nginx/Nginx - Reverse Proxy for Legacy PHP & WordPress Clients.md | ✅ 2026-11-29
+- [x] T390 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | - | ✅ 2026-11-29
+- [x] T391 | replenish | Next 12 tasks per CLAUDE.md §9 | - | ✅ 2026-11-29
+
+### Wave 28 — Cache Components, shared inbox, WhatsApp commerce, Riverpod 3, view transitions, Telegram, Tailwind v4, Windmill, time-series, CF Queues
+
+- [x] T405 | deep-dive | Next.js - Cache Components Adoption & Migration | 02 - Frontend/Next.js/Next.js - Cache Components Adoption & Migration.md | ✅ 2026-11-29
+- [x] T406 | deep-dive | Supabase - Building a Shared Inbox with Realtime & Assignments | 04 - Backend/Supabase/Supabase - Building a Shared Inbox with Realtime & Assignments.md | ✅ 2026-11-29
+- [ ] T407 | deep-dive | n8n - WhatsApp Commerce with Catalogs, Orders & Payments | 08 - Automation/n8n/n8n - WhatsApp Commerce with Catalogs, Orders & Payments.md
+- [ ] T408 | deep-dive | Flutter - Riverpod 3 Migration & Patterns | 03 - Mobile/Flutter/Flutter - Riverpod 3 Migration & Patterns.md
+- [ ] T409 | deep-dive | React - View Transitions & Animation in React 19.3 | 02 - Frontend/React/React - View Transitions & Animation in React 19.3.md
+- [ ] T410 | deep-dive | n8n - Telegram Bots & Internal Notifications | 08 - Automation/n8n/n8n - Telegram Bots & Internal Notifications.md
+- [ ] T411 | deep-dive | Tailwind CSS - Tailwind v4 Migration & CSS-First Config | 02 - Frontend/Tailwind CSS/Tailwind CSS - Tailwind v4 Migration & CSS-First Config.md
+- [ ] T412 | deep-dive | Windmill - Scripts, Flows & Approvals in Practice | 08 - Automation/Windmill/Windmill - Scripts, Flows & Approvals in Practice.md
+- [ ] T413 | deep-dive | PostgreSQL - Time-Series Data with Partitioning & BRIN | 05 - Databases/PostgreSQL/PostgreSQL - Time-Series Data with Partitioning & BRIN.md
+- [ ] T414 | deep-dive | Cloudflare - Queues & Workflows for Durable Edge Jobs | 07 - DevOps & Infrastructure/Cloudflare/Cloudflare - Queues & Workflows for Durable Edge Jobs.md
+- [ ] T415 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | -
+- [ ] T416 | replenish | Next 12 tasks per CLAUDE.md §9 | -
