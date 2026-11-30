@@ -6,7 +6,7 @@ domain: automation
 tags: [domain/automation, type/deep-dive, topic/n8n, topic/whatsapp, topic/conversational-ux]
 status: draft
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-11-30
 version_checked: "WhatsApp Cloud API interactive messages (button, list, cta_url, location_request, flow) · Flows (Flow JSON 7.x, Data API 4.0, RSA-2048 endpoint encryption) — 2026-11"
 parent: "[[n8n]]"
 related: ["[[n8n - WhatsApp Cloud API Workflows & Template Messaging]]", "[[AI Agents - Customer Support Agents for WhatsApp & Messaging]]", "[[n8n - Forms, Approvals & Human-in-the-Loop Workflows]]", "[[REST API - Webhooks & Idempotency]]", "[[Cloudflare - Workers for Webhooks & Edge APIs]]", "[[n8n - Code Node, Sub-workflows & Custom Nodes]]"]
@@ -208,6 +208,7 @@ export function encryptResponse(resp: object, aesKey: Buffer, iv: Buffer) {
 
 ## Related
 - [[n8n]]
+- [[n8n - WhatsApp Commerce with Catalogs, Orders & Payments]] — catalog/cart ordering flows
 - [[n8n - WhatsApp Cloud API Workflows & Template Messaging]] — templates, windows, pricing, webhooks
 - [[AI Agents - Customer Support Agents for WhatsApp & Messaging]] — combining agents with structured UX
 - [[n8n - Forms, Approvals & Human-in-the-Loop Workflows]] — web form alternative
