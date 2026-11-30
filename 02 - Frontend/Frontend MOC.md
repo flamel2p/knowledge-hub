@@ -47,6 +47,7 @@ parent: "[[00 - Home]]"
 - [[Tailwind CSS]] — utility-first CSS; v4 Rust engine + @theme CSS config, 4.3.x, shadcn/ui; 2026 Tailwind Labs layoffs risk
   - [[Tailwind CSS - Theming & Component Architecture]]
   - [[Tailwind CSS - Design Token Pipeline for Web & Flutter]]
+  - [[Tailwind CSS - Tailwind v4 Migration & CSS-First Config]]
 - [[Browser & Web Fundamentals]] — rendering path, main thread, Core Web Vitals (LCP/INP/CLS), SOP/CORS/CSP/cookies, storage, Interop 2026
   - [[Browser & Web Fundamentals - Core Web Vitals Optimization]]
   - [[Browser & Web Fundamentals - Storage, Cookies & Service Workers]]

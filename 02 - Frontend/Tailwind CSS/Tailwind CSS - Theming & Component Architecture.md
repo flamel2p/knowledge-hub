@@ -6,7 +6,7 @@ domain: frontend
 tags: [domain/frontend, type/deep-dive, topic/tailwind, topic/design-tokens, topic/design-systems]
 status: draft
 created: 2026-10-19
-updated: 2026-10-21
+updated: 2026-11-30
 version_checked: "Tailwind v4.3.x · shadcn/ui (Radix or Base UI primitives, 2026) — 2026-10"
 parent: "[[Tailwind CSS]]"
 related: ["[[React]]", "[[Next.js]]", "[[Astro]]", "[[Browser & Web Fundamentals]]", "[[System Design - Multi-Tenant SaaS Architecture]]", "[[Flutter]]"]
@@ -217,6 +217,7 @@ const tone = { success: "bg-emerald-500", danger: "bg-red-500" } as const;
 
 ## Related
 - [[Tailwind CSS]]
+- [[Tailwind CSS - Tailwind v4 Migration & CSS-First Config]] — v4 CSS-first config
 - [[React]] — component composition, `asChild`/Slot patterns
 - [[Next.js]] — SSR theme injection, layouts
 - [[System Design - Multi-Tenant SaaS Architecture]] — white-label tenants
