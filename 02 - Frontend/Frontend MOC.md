@@ -6,7 +6,7 @@ domain: frontend
 tags: [domain/frontend, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-11-29
+updated: 2026-11-30
 parent: "[[00 - Home]]"
 ---
 
@@ -20,6 +20,7 @@ parent: "[[00 - Home]]"
   - [[React - Hooks]]
   - [[React - Server Components]]
   - [[React - Forms, Actions & Optimistic UI]]
+  - [[React - View Transitions & Animation in React 19.3]]
 - [[Next.js]] — 16 App Router, Cache Components, proxy.ts, self-hosting, 2025–26 CVEs
   - [[Next.js - App Router & Rendering Strategies]]
   - [[Next.js - Caching]]

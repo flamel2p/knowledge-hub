@@ -6,7 +6,7 @@ domain: frontend
 tags: [domain/frontend, type/overview, topic/react, lang/typescript]
 status: draft
 created: 2026-10-02
-updated: 2026-11-20
+updated: 2026-11-30
 version_checked: "19.3 (2026-09-09, official blog) — ViewTransition + Fragment Refs stable · no React 20 — re-checked 2026-11-20"
 parent: "[[Frontend MOC]]"
 related: ["[[Next.js]]", "[[JavaScript]]", "[[TypeScript]]", "[[React Native]]", "[[Tailwind CSS]]"]
@@ -196,6 +196,7 @@ src/
 - [[React - Hooks]]
 - [[React - Server Components]]
 - [[React - Forms, Actions & Optimistic UI]] — Server Action forms, useActionState/useFormStatus/useOptimistic, Zod field errors, idempotency, a11y
+- [[React - View Transitions & Animation in React 19.3]] — ViewTransition triggers, shared elements, enter/exit classes, reduced motion, Next.js enablement
 
 ## Related
 - [[Next.js]] — primary React framework in ZP's stack

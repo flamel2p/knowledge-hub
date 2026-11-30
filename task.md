@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2026-11-30 (T408)
+Last run: 2026-11-30 (T409)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -511,7 +511,7 @@ Last run: 2026-11-30 (T408)
 - [x] T406 | deep-dive | Supabase - Building a Shared Inbox with Realtime & Assignments | 04 - Backend/Supabase/Supabase - Building a Shared Inbox with Realtime & Assignments.md | ✅ 2026-11-29
 - [x] T407 | deep-dive | n8n - WhatsApp Commerce with Catalogs, Orders & Payments | 08 - Automation/n8n/n8n - WhatsApp Commerce with Catalogs, Orders & Payments.md | ✅ 2026-11-30
 - [x] T408 | deep-dive | Flutter - Riverpod 3 Migration & Patterns | 03 - Mobile/Flutter/Flutter - Riverpod 3 Migration & Patterns.md | ✅ 2026-11-30
-- [ ] T409 | deep-dive | React - View Transitions & Animation in React 19.3 | 02 - Frontend/React/React - View Transitions & Animation in React 19.3.md
+- [x] T409 | deep-dive | React - View Transitions & Animation in React 19.3 | 02 - Frontend/React/React - View Transitions & Animation in React 19.3.md | ✅ 2026-11-30
 - [ ] T410 | deep-dive | n8n - Telegram Bots & Internal Notifications | 08 - Automation/n8n/n8n - Telegram Bots & Internal Notifications.md
 - [ ] T411 | deep-dive | Tailwind CSS - Tailwind v4 Migration & CSS-First Config | 02 - Frontend/Tailwind CSS/Tailwind CSS - Tailwind v4 Migration & CSS-First Config.md
 - [ ] T412 | deep-dive | Windmill - Scripts, Flows & Approvals in Practice | 08 - Automation/Windmill/Windmill - Scripts, Flows & Approvals in Practice.md
