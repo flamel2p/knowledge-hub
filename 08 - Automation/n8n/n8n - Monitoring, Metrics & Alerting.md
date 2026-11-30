@@ -6,7 +6,7 @@ domain: automation
 tags: [domain/automation, type/deep-dive, topic/n8n, topic/observability, topic/alerting]
 status: draft
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-11-30
 version_checked: "n8n 2.x — /metrics (N8N_METRICS, queue metrics on main in single-main mode), /healthz + /healthz/readiness · webhook/form metrics reported since 2.28 — 2026-11"
 parent: "[[n8n]]"
 related: ["[[n8n - Error Handling & Workflow Patterns]]", "[[n8n - Queue Mode & Scaling]]", "[[Docker - Logging, Metrics & Resource Limits on a VPS]]", "[[Traefik - Observability & Troubleshooting]]", "[[n8n - Testing, Versioning & Deploying Workflows]]", "[[AI Evals & Observability - Tracing & Production Monitoring with Langfuse]]"]
@@ -167,6 +167,7 @@ Schedule (hourly 9am–10pm MYT) → Postgres: count(messages sent last hour) pe
 
 ## Related
 - [[n8n]]
+- [[n8n - Telegram Bots & Internal Notifications]] — Telegram as the alert channel
 - [[n8n - Error Handling & Workflow Patterns]] — error workflows, retries, DLQs
 - [[n8n - Queue Mode & Scaling]] — what the queue metrics mean
 - [[Docker - Logging, Metrics & Resource Limits on a VPS]] — Alloy/Loki/Prometheus stack
