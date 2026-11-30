@@ -34,6 +34,7 @@ parent: "[[00 - Home]]"
   - [[n8n - CRM Integrations with HubSpot, Zoho & Pipedrive]]
   - [[n8n - Accounting Integrations with Xero, QuickBooks & SQL Accounting]]
   - [[n8n - WhatsApp Commerce with Catalogs, Orders & Payments]]
+  - [[n8n - Telegram Bots & Internal Notifications]]
 - [[Windmill]] — code-first scripts/flows/apps on Rust + Postgres queue; AGPL/EE licensing nuance; complements n8n
   - [[Windmill - Windmill vs n8n Architecture Decision]]
   - [[Windmill - Worker Groups & Sandboxing]]

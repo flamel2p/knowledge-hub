@@ -198,6 +198,7 @@ N8N_PROXY_HOPS=1                       # behind Traefik/Cloudflare
 - [[n8n - CRM Integrations with HubSpot, Zoho & Pipedrive]] — lead upserts by normalized phone/email, field ownership, loop guards, Zoho DCs, rate limits
 - [[n8n - Accounting Integrations with Xero, QuickBooks & SQL Accounting]] — sync log idempotency, accountant mappings, settlement clearing, drafts first, local software paths
 - [[n8n - WhatsApp Commerce with Catalogs, Orders & Payments]] — catalog sync, product list messages, order webhooks, server-side validation, payment links
+- [[n8n - Telegram Bots & Internal Notifications]] — staff groups with topics, alerts/approvals, inline buttons, allow-lists, rate limits, escaping
 
 ## Related
 - [[Redis]] — queue-mode broker
