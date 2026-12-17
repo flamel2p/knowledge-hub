@@ -6,7 +6,7 @@ domain: frontend
 tags: [domain/frontend, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-11-30
+updated: 2026-12-17
 parent: "[[00 - Home]]"
 ---
 
@@ -39,6 +39,7 @@ parent: "[[00 - Home]]"
   - [[Next.js - Product Analytics with PostHog & Plausible]]
   - [[Next.js - Marketplace Payments with Stripe Connect]]
   - [[Next.js - Cache Components Adoption & Migration]]
+  - [[Next.js - UI Component Library with shadcn-ui & Storybook]]
 - [[Astro]] — zero-JS-by-default islands framework for content sites; Content Layer, server islands; Cloudflare-owned since 2026-01
   - [[Astro - Islands & Content Layer]]
   - [[Astro - Content Sites, SEO & Cloudflare Deployment]]
