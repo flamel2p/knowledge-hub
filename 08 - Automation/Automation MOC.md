@@ -6,7 +6,7 @@ domain: automation
 tags: [domain/automation, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-11-30
+updated: 2026-12-17
 parent: "[[00 - Home]]"
 ---
 
@@ -38,6 +38,7 @@ parent: "[[00 - Home]]"
 - [[Windmill]] — code-first scripts/flows/apps on Rust + Postgres queue; AGPL/EE licensing nuance; complements n8n
   - [[Windmill - Windmill vs n8n Architecture Decision]]
   - [[Windmill - Worker Groups & Sandboxing]]
+  - [[Windmill - Scripts, Flows & Approvals in Practice]]
 
 ## Planned
 _None — all planned overviews are written; queued deep dives are listed under Notes as (planned)._
