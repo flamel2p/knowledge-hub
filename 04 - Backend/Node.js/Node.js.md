@@ -6,8 +6,8 @@ domain: backend
 tags: [domain/backend, type/overview, topic/nodejs, lang/javascript, lang/typescript]
 status: draft
 created: 2026-10-08
-updated: 2026-11-26
-version_checked: "26.x Active LTS since 2026-10-28 (26.13.0 per secondary source) · 24.x/22.x LTS lines · Oct 2026 security release (10 CVEs) · 27 alpha (annual model) — re-checked 2026-11-20"
+updated: 2026-12-17
+version_checked: "26.15.0 / 24.24.0 / 22.24.0 (Dec 2026 security release, 17 CVEs) · 26.x Active LTS since 2026-10-28 · 20 EOL · 27 alpha (annual model) — re-checked 2026-12-17"
 parent: "[[Backend MOC]]"
 related: ["[[JavaScript]]", "[[TypeScript]]", "[[JavaScript - Event Loop & Async]]", "[[Next.js]]", "[[n8n]]", "[[Docker]]"]
 ---
@@ -155,7 +155,8 @@ for (const sig of ['SIGTERM', 'SIGINT']) process.on(sig, async () => {
 | **24 LTS** | 2025-05 | V8 13.6, npm 11, `URLPattern` global, permission model stable, `using` (explicit resource management), AsyncLocalStorage on AsyncContextFrame | Active LTS until 2026-10, then maintenance to 2028-04. `url.parse()` deprecation warnings, legacy APIs removed |
 | 25 | 2025-10 | V8 14.x, Web Storage on by default, more legacy removals | Odd line, EOL mid-2026 |
 | **26** | 2026-04 | Last release under the old two-majors-a-year model | **Active LTS since 2026-10-28** (26.13.0 "Lithium" reported), EOL 2029-04-30 |
-| Oct 2026 security release | 2026-10-21 | 26.12.1 / 24.22.1 / 22.23.4. ~10 CVEs across supported lines (reported) | **Patch all servers and Docker base images** |
+| Oct 2026 security release | 2026-10-21 | 26.12.1 / 24.22.1 / 22.23.4. ~10 CVEs across supported lines (reported) | Superseded by the December release |
+| **Dec 2026 security release** | 2026-12-09 | **26.15.0 / 24.24.0 / 22.24.0**. 17 CVEs (4 high, incl. HTTP/2 use-after-free CVE-2026-143941). OpenSSL 3.5.10, llhttp, undici, zstd updates | **Patch now. Rebuild/re-pull Docker images** (`node:26`, `node:24`, `node:22`, `-alpine`). Node 20 and older get no fixes |
 | 27+ | 2027-04 | **New model**: one major per year, alpha (Oct–Mar) → current (Apr–Oct) → LTS (30 months). Every release is LTS | No more odd/even split. Version = calendar year of release |
 
 > [!warning] Unverified — check before relying on this
