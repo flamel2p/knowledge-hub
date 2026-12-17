@@ -6,7 +6,7 @@ domain: automation
 tags: [domain/automation, type/overview, topic/windmill, topic/workflow-engine]
 status: draft
 created: 2026-10-11
-updated: 2026-10-29
+updated: 2026-12-17
 version_checked: "v1.79x (2026-08) — 2026-10"
 parent: "[[Automation MOC]]"
 related: ["[[n8n]]", "[[PostgreSQL]]", "[[Python]]", "[[TypeScript]]", "[[Docker]]", "[[Kafka]]"]
@@ -171,6 +171,7 @@ services:
 ## Deep Dives
 - [[Windmill - Windmill vs n8n Architecture Decision]]
 - [[Windmill - Worker Groups & Sandboxing]] — tags and worker groups, native/dedicated/agent workers, nsjail and job_isolation, privileged-container risk
+- [[Windmill - Scripts, Flows & Approvals in Practice]] — typed scripts, resources/secrets, flows with authenticated approval steps, git sync
 
 ## Related
 - [[n8n]] — visual workflow peer, ZP's primary automation tool
