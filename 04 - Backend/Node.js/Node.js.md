@@ -192,6 +192,7 @@ for (const sig of ['SIGTERM', 'SIGINT']) process.on(sig, async () => {
 - [[Node.js - Streams & Backpressure]] — pipeline(), async-generator stages, COPY imports, bounded concurrency, Web↔Node streams
 - [[Node.js - Supply Chain Security & Dependency Hygiene]] — Shai-Hulud worms, script blocking, release-age cooldowns, Renovate grouping, secrets-free installs, SBOM
 - [[Node.js - Hono APIs on Node, Bun & Workers]] — multi-runtime Hono apps, Zod validation, typed hc client, webhook gateway, runtime pitfalls
+- [[Node.js - Runtime Upgrades & Security Patching Across Projects]] — fleet inventory, pinned versions + Renovate, patch SLA, rebuild/redeploy verification, EOL policy
 
 ## Related
 - [[JavaScript]] · [[TypeScript]] — the language

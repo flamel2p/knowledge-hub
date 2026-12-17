@@ -6,7 +6,7 @@ domain: backend
 tags: [domain/backend, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-11-29
+updated: 2026-12-17
 parent: "[[00 - Home]]"
 ---
 
@@ -34,11 +34,13 @@ parent: "[[00 - Home]]"
   - [[Supabase - Read Replicas, High Availability & Multi-Region]]
   - [[Supabase - Drizzle ORM & Typed SQL]]
   - [[Supabase - Building a Shared Inbox with Realtime & Assignments]]
+  - [[Supabase - Vault, Secrets & Encrypted Columns]]
 - [[Node.js]] — V8 + libuv runtime; 24 LTS, 26 → LTS Oct 2026, yearly majors from 27; npm supply-chain risk
   - [[Node.js - Performance & Diagnostics]]
   - [[Node.js - Streams & Backpressure]]
   - [[Node.js - Supply Chain Security & Dependency Hygiene]]
   - [[Node.js - Hono APIs on Node, Bun & Workers]]
+  - [[Node.js - Runtime Upgrades & Security Patching Across Projects]]
 - [[Spring Boot]] — JVM framework; 4.1 on Spring Framework 7, virtual threads, JSpecify, Jakarta EE 11; actuator exposure risk
   - [[Spring Boot - Interview Questions]] — interview prep reference (DI, singleton vs prototype)
   - [[Spring Boot - Spring Security Resource Server]]
@@ -46,6 +48,7 @@ parent: "[[00 - Home]]"
   - [[Testing Strategy - Integration Testing with Testcontainers & Supabase]]
   - [[Testing Strategy - E2E Testing with Playwright]]
   - [[Testing Strategy - Unit Testing with Vitest & Mocking Boundaries]]
+  - [[Testing Strategy - Load Testing with k6]]
 - [[Backend Interview Questions]] — index of every interview-question note, plus general questions (tech stack, debugging)
 
 ## Planned

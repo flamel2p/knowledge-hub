@@ -6,7 +6,7 @@ domain: backend
 tags: [domain/backend, type/deep-dive, topic/supabase, topic/webhooks, topic/integration, lang/sql]
 status: draft
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-12-17
 version_checked: "Supabase Cloud (Database Webhooks, pg_net 0.x, pgmq Queues, Vault) — 2026-11"
 parent: "[[Supabase]]"
 related: ["[[Supabase - Edge Functions, Cron & Queues]]", "[[Supabase - Database Functions, Triggers & RPC]]", "[[REST API - Webhooks & Idempotency]]", "[[n8n]]", "[[System Design - Event-Driven Architecture & Outbox Pattern]]", "[[PostgreSQL - Logical Replication & Change Data Capture]]"]
@@ -176,6 +176,7 @@ for (const m of msgs ?? []) {
 
 ## Related
 - [[Supabase]]
+- [[Supabase - Vault, Secrets & Encrypted Columns]] — storing secrets in Vault
 - [[Supabase - Edge Functions, Cron & Queues]] — pgmq, pg_cron, Edge Function receivers
 - [[Supabase - Database Functions, Triggers & RPC]] — trigger and `security definer` patterns
 - [[REST API - Webhooks & Idempotency]] — signing, retries and dedupe on both ends

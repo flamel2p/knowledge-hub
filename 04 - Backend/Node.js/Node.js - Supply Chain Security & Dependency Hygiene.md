@@ -6,7 +6,7 @@ domain: backend
 tags: [domain/backend, type/deep-dive, topic/nodejs, topic/supply-chain, topic/security]
 status: draft
 created: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-17
 version_checked: "Shai-Hulud waves 2025-09 / 2025-12 / Mini Shai-Hulud 2026-05 · pnpm 10 script blocking · npm trusted publishing — 2026-10"
 parent: "[[Node.js]]"
 related: ["[[CI-CD - GitHub Actions Security Hardening]]", "[[Git - Monorepo Workflows with pnpm & Turborepo]]", "[[JavaScript - Modules, ESM-CJS Interop & Bundling]]", "[[Docker - Dockerfile & Image Best Practices]]", "[[OWASP Top 10]]", "[[Python - Packaging & Tooling with uv]]"]
@@ -154,6 +154,7 @@ export NPM_TOKEN=… && npm i      # ❌ publish token present during install = 
 
 ## Related
 - [[Node.js]]
+- [[Node.js - Runtime Upgrades & Security Patching Across Projects]] — runtime-level patching process
 - [[CI-CD - GitHub Actions Security Hardening]] — pinned actions, token scopes
 - [[Git - Monorepo Workflows with pnpm & Turborepo]] — pnpm settings across workspaces
 - [[JavaScript - Modules, ESM-CJS Interop & Bundling]] — fewer, better-structured dependencies
