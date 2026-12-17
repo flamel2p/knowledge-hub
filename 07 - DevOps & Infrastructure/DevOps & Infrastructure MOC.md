@@ -6,7 +6,7 @@ domain: devops
 tags: [domain/devops, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-11-29
+updated: 2026-12-17
 parent: "[[00 - Home]]"
 ---
 
@@ -53,6 +53,7 @@ parent: "[[00 - Home]]"
   - [[Cloudflare - Pages & Workers Static Assets for Frontends]]
   - [[Cloudflare - Email Routing & Email Workers]]
   - [[Cloudflare - Hyperdrive & Connecting Workers to Postgres]]
+  - [[Cloudflare - Queues & Workflows for Durable Edge Jobs]]
 - [[Git]] — content-addressed DAG VCS; merge vs rebase, secret hygiene, clone-time CVEs, Git 3.0 (main, SHA-256)
   - [[Git - Branching, Releases & Recovery]]
   - [[Git - Monorepo Workflows with pnpm & Turborepo]]

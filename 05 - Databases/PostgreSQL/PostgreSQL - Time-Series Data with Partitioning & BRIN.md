@@ -90,10 +90,11 @@ select cron.schedule('event-partitions', '0 2 * * *', 'select public.ensure_even
 ```sql
 -- keep 12 months
 do $$ declare r record; begin
-  for r in select inhrelid::regclass as part from pg_inherits where inhparent = 'public.events'::regclass loop
-    if r.part::text < 'public.events_' || to_char(now() - interval '12 months', 'YYYY_MM') then
-      execute format('drop table %s', r.part);
-    end if;
+  for r in select c.relname from pg_inherits i join pg_class c on c.oid = i.inhrelid
+           where i.inhparent = 'public.events'::regclass
+             and c.relname ~ '^events_\d{4}_\d{2}$'                        -- skip the default partition
+             and c.relname < 'events_' || to_char(now() - interval '12 months', 'YYYY_MM') loop
+    execute format('drop table public.%I', r.relname);              -- compare bare names, not regclass text
   end loop;
 end $$;
 ```
