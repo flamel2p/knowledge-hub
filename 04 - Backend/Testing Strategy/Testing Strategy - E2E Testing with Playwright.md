@@ -6,7 +6,7 @@ domain: backend
 tags: [domain/backend, type/deep-dive, topic/testing, topic/playwright, lang/typescript]
 status: draft
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-12-17
 version_checked: "Playwright 1.60 (2026-05, third-party sources) — 2026-10"
 parent: "[[Testing Strategy]]"
 related: ["[[Testing Strategy - Integration Testing with Testcontainers & Supabase]]", "[[Next.js]]", "[[Supabase]]", "[[CI-CD]]", "[[Flutter - Testing]]", "[[Model Context Protocol]]"]
@@ -218,6 +218,7 @@ await page.goto('/signup'); /* … */                    // ❌ every test signs
 
 ## Related
 - [[Testing Strategy]]
+- [[Testing Strategy - Load Testing with k6]] — load testing counterpart
 - [[Testing Strategy - Integration Testing with Testcontainers & Supabase]] — where business-rule permutations belong
 - [[Next.js]] — app under test, build/start in `webServer`
 - [[Supabase]] — local stack, admin API for seeding

@@ -48,6 +48,7 @@ parent: "[[00 - Home]]"
   - [[Testing Strategy - Integration Testing with Testcontainers & Supabase]]
   - [[Testing Strategy - E2E Testing with Playwright]]
   - [[Testing Strategy - Unit Testing with Vitest & Mocking Boundaries]]
+  - [[Testing Strategy - Load Testing with k6]]
 - [[Backend Interview Questions]] — index of every interview-question note, plus general questions (tech stack, debugging)
 
 ## Planned
