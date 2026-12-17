@@ -6,7 +6,7 @@ domain: mobile
 tags: [domain/mobile, type/overview, topic/flutter, lang/dart]
 status: draft
 created: 2026-10-06
-updated: 2026-11-30
+updated: 2026-12-17
 version_checked: "3.50 / Dart 3.14 (2026-11-11, per release coverage) · 3.47 previous · Material/Cupertino split into packages (deprecated imports) — re-checked 2026-11-23"
 parent: "[[Mobile MOC]]"
 related: ["[[Dart]]", "[[React Native]]", "[[Supabase]]", "[[React]]"]
@@ -193,6 +193,7 @@ my_app/
 - [[Flutter - Migrating to 3.50 & Standalone Material Packages]] — material_ui/cupertino_ui migration, dart fix, dependency readiness, combined maintenance release order
 - [[Flutter - Crash Reporting & Analytics with Sentry & Firebase]] — global error hooks, Sentry vs Crashlytics, symbol upload, release tags, PII scrubbing
 - [[Flutter - Riverpod 3 Migration & Patterns]] — legacy providers → Notifier, ProviderException, retry policy, paused listeners, codegen patterns
+- [[Flutter - Printing, Bluetooth & POS Hardware]] — ESC/POS receipts, BT/BLE/LAN transports, vendor POS SDKs, HID scanners, offline print queue
 
 ## Related
 - [[Dart]] — the language
