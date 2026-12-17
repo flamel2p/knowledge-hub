@@ -6,7 +6,7 @@ domain: backend
 tags: [domain/backend, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-11-29
+updated: 2026-12-17
 parent: "[[00 - Home]]"
 ---
 
@@ -39,6 +39,7 @@ parent: "[[00 - Home]]"
   - [[Node.js - Streams & Backpressure]]
   - [[Node.js - Supply Chain Security & Dependency Hygiene]]
   - [[Node.js - Hono APIs on Node, Bun & Workers]]
+  - [[Node.js - Runtime Upgrades & Security Patching Across Projects]]
 - [[Spring Boot]] — JVM framework; 4.1 on Spring Framework 7, virtual threads, JSpecify, Jakarta EE 11; actuator exposure risk
   - [[Spring Boot - Interview Questions]] — interview prep reference (DI, singleton vs prototype)
   - [[Spring Boot - Spring Security Resource Server]]
