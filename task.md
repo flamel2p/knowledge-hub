@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2026-12-17 (T415)
+Last run: 2026-12-17 (T416)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -518,4 +518,19 @@ Last run: 2026-12-17 (T415)
 - [x] T413 | deep-dive | PostgreSQL - Time-Series Data with Partitioning & BRIN | 05 - Databases/PostgreSQL/PostgreSQL - Time-Series Data with Partitioning & BRIN.md | ✅ 2026-12-17
 - [x] T414 | deep-dive | Cloudflare - Queues & Workflows for Durable Edge Jobs | 07 - DevOps & Infrastructure/Cloudflare/Cloudflare - Queues & Workflows for Durable Edge Jobs.md | ✅ 2026-12-17
 - [x] T415 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | - | ✅ 2026-12-17
-- [ ] T416 | replenish | Next 12 tasks per CLAUDE.md §9 | -
+- [x] T416 | replenish | Next 12 tasks per CLAUDE.md §9 | - | ✅ 2026-12-17
+
+### Wave 29 — runtime patching, Vault, POS hardware, component library, load testing, MCP for client data, sales agents, RabbitMQ/NATS, dev containers, SSH offboarding
+
+- [ ] T417 | deep-dive | Node.js - Runtime Upgrades & Security Patching Across Projects | 04 - Backend/Node.js/Node.js - Runtime Upgrades & Security Patching Across Projects.md
+- [ ] T418 | deep-dive | Supabase - Vault, Secrets & Encrypted Columns | 04 - Backend/Supabase/Supabase - Vault, Secrets & Encrypted Columns.md
+- [ ] T419 | deep-dive | Flutter - Printing, Bluetooth & POS Hardware | 03 - Mobile/Flutter/Flutter - Printing, Bluetooth & POS Hardware.md
+- [ ] T420 | deep-dive | Next.js - UI Component Library with shadcn-ui & Storybook | 02 - Frontend/Next.js/Next.js - UI Component Library with shadcn-ui & Storybook.md
+- [ ] T421 | deep-dive | Testing Strategy - Load Testing with k6 | 04 - Backend/Testing Strategy/Testing Strategy - Load Testing with k6.md
+- [ ] T422 | deep-dive | Model Context Protocol - Exposing Client Business Data via MCP | 13 - AI Engineering/Model Context Protocol/Model Context Protocol - Exposing Client Business Data via MCP.md
+- [ ] T423 | deep-dive | AI Agents - Sales & Lead Qualification Agents | 13 - AI Engineering/AI Agents/AI Agents - Sales & Lead Qualification Agents.md
+- [ ] T424 | deep-dive | Message Queues - RabbitMQ & NATS in Practice | 06 - Messaging & Streaming/Message Queues/Message Queues - RabbitMQ & NATS in Practice.md
+- [ ] T425 | deep-dive | Docker - Local Development with Compose Watch & Dev Containers | 07 - DevOps & Infrastructure/Docker/Docker - Local Development with Compose Watch & Dev Containers.md
+- [ ] T426 | deep-dive | Linux Essentials - SSH Key Management & Access Offboarding | 07 - DevOps & Infrastructure/Linux Essentials/Linux Essentials - SSH Key Management & Access Offboarding.md
+- [ ] T427 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | -
+- [ ] T428 | replenish | Next 12 tasks per CLAUDE.md §9 | -
