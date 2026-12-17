@@ -6,7 +6,7 @@ domain: databases
 tags: [domain/databases, type/deep-dive, topic/postgresql, topic/partitioning, topic/maintenance, lang/sql]
 status: draft
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-17
 version_checked: "PostgreSQL 18.x (19 GA scheduled 2026-11-19) · pg_partman 5.4–5.5 (distro packages for PG18) — 2026-11"
 parent: "[[PostgreSQL]]"
 related: ["[[PostgreSQL - Indexing]]", "[[PostgreSQL - Transactions & MVCC]]", "[[PostgreSQL - Query Planning & EXPLAIN]]", "[[PostgreSQL - Backups, PITR & Restore Drills]]", "[[Supabase - Edge Functions, Cron & Queues]]", "[[System Design - Multi-Tenant SaaS Architecture]]"]
@@ -183,6 +183,7 @@ create table events (...) partition by hash (id) partitions 512;     -- ❌ (pse
 
 ## Related
 - [[PostgreSQL]]
+- [[PostgreSQL - Time-Series Data with Partitioning & BRIN]] — time-series specifics (BRIN, rollups)
 - [[PostgreSQL - Indexing]] — per-partition B-tree/GIN behaviour
 - [[PostgreSQL - Transactions & MVCC]] — vacuum, freezing, long transactions
 - [[PostgreSQL - Query Planning & EXPLAIN]] — verifying partition pruning
