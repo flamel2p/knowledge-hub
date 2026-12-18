@@ -36,6 +36,7 @@ parent: "[[00 - Home]]"
   - [[AI Agents - Customer Support Agents for WhatsApp & Messaging]]
   - [[AI Agents - Document Processing & Invoice Extraction]]
   - [[AI Agents - Voice Agents & Phone Automation]]
+  - [[AI Agents - Sales & Lead Qualification Agents]]
 - [[Model Context Protocol]] — MCP 2026-07-28 stateless spec, OAuth 2.1, server security
   - [[Model Context Protocol - Building MCP Servers]]
   - [[Model Context Protocol - Remote Servers, OAuth & Security]]
