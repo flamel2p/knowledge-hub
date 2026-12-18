@@ -6,7 +6,7 @@ domain: ai-engineering
 tags: [domain/ai-engineering, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-11-28
+updated: 2026-12-18
 parent: "[[00 - Home]]"
 ---
 
@@ -36,10 +36,12 @@ parent: "[[00 - Home]]"
   - [[AI Agents - Customer Support Agents for WhatsApp & Messaging]]
   - [[AI Agents - Document Processing & Invoice Extraction]]
   - [[AI Agents - Voice Agents & Phone Automation]]
+  - [[AI Agents - Sales & Lead Qualification Agents]]
 - [[Model Context Protocol]] — MCP 2026-07-28 stateless spec, OAuth 2.1, server security
   - [[Model Context Protocol - Building MCP Servers]]
   - [[Model Context Protocol - Remote Servers, OAuth & Security]]
   - [[Model Context Protocol - MCP Clients & Product Integration]]
+  - [[Model Context Protocol - Exposing Client Business Data via MCP]]
 - [[LangChain & LangGraph]] — agent framework + stateful graph runtime (1.x)
   - [[LangChain & LangGraph - Graph API, State & Control Flow]]
   - [[LangChain & LangGraph - Agents, Tools & Middleware]]

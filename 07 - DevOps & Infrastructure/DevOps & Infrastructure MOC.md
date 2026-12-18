@@ -6,7 +6,7 @@ domain: devops
 tags: [domain/devops, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-12-17
+updated: 2026-12-18
 parent: "[[00 - Home]]"
 ---
 
@@ -26,6 +26,7 @@ parent: "[[00 - Home]]"
   - [[Docker - Healthchecks, Restart Policies & Zero-Downtime Deploys]]
   - [[Docker - Container Hardening, Rootless & Seccomp]]
   - [[Docker - Private Registries & Image Promotion]]
+  - [[Docker - Local Development with Compose Watch & Dev Containers]]
 - [[Coolify]] — self-hosted PaaS over SSH + Traefik; v4 stable, Jan 2026 critical CVEs
   - [[Coolify - Operations, Backups & Hardening]]
   - [[Coolify - Multi-Server, Build Servers & Scaling]]
@@ -65,6 +66,7 @@ parent: "[[00 - Home]]"
   - [[Linux Essentials - Backups with restic & Off-Site Storage]]
   - [[Linux Essentials - Disk, Inodes & Log Rotation Troubleshooting]]
   - [[Linux Essentials - Performance Troubleshooting with top, vmstat & iostat]]
+  - [[Linux Essentials - SSH Key Management & Access Offboarding]]
 - [[CI-CD]] — pipelines, deploy strategies, DORA; GitHub Actions → GHCR → Coolify; SHA-pinning after tj-actions compromise
   - [[CI-CD - GitHub Actions Security Hardening]]
   - [[CI-CD - Deploy Pipelines for Coolify & Flutter Releases]]
