@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2026-12-18 (T423)
+Last run: 2026-12-18 (T424)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -529,7 +529,7 @@ Last run: 2026-12-18 (T423)
 - [x] T421 | deep-dive | Testing Strategy - Load Testing with k6 | 04 - Backend/Testing Strategy/Testing Strategy - Load Testing with k6.md | ✅ 2026-12-17
 - [x] T422 | deep-dive | Model Context Protocol - Exposing Client Business Data via MCP | 13 - AI Engineering/Model Context Protocol/Model Context Protocol - Exposing Client Business Data via MCP.md | ✅ 2026-12-18
 - [x] T423 | deep-dive | AI Agents - Sales & Lead Qualification Agents | 13 - AI Engineering/AI Agents/AI Agents - Sales & Lead Qualification Agents.md | ✅ 2026-12-18
-- [ ] T424 | deep-dive | Message Queues - RabbitMQ & NATS in Practice | 06 - Messaging & Streaming/Message Queues/Message Queues - RabbitMQ & NATS in Practice.md
+- [x] T424 | deep-dive | Message Queues - RabbitMQ & NATS in Practice | 06 - Messaging & Streaming/Message Queues/Message Queues - RabbitMQ & NATS in Practice.md | ✅ 2026-12-18
 - [ ] T425 | deep-dive | Docker - Local Development with Compose Watch & Dev Containers | 07 - DevOps & Infrastructure/Docker/Docker - Local Development with Compose Watch & Dev Containers.md
 - [ ] T426 | deep-dive | Linux Essentials - SSH Key Management & Access Offboarding | 07 - DevOps & Infrastructure/Linux Essentials/Linux Essentials - SSH Key Management & Access Offboarding.md
 - [ ] T427 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | -
