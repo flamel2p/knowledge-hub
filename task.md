@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2026-12-17 (T421)
+Last run: 2026-12-18 (T422)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -527,7 +527,7 @@ Last run: 2026-12-17 (T421)
 - [x] T419 | deep-dive | Flutter - Printing, Bluetooth & POS Hardware | 03 - Mobile/Flutter/Flutter - Printing, Bluetooth & POS Hardware.md | ✅ 2026-12-17
 - [x] T420 | deep-dive | Next.js - UI Component Library with shadcn-ui & Storybook | 02 - Frontend/Next.js/Next.js - UI Component Library with shadcn-ui & Storybook.md | ✅ 2026-12-17
 - [x] T421 | deep-dive | Testing Strategy - Load Testing with k6 | 04 - Backend/Testing Strategy/Testing Strategy - Load Testing with k6.md | ✅ 2026-12-17
-- [ ] T422 | deep-dive | Model Context Protocol - Exposing Client Business Data via MCP | 13 - AI Engineering/Model Context Protocol/Model Context Protocol - Exposing Client Business Data via MCP.md
+- [x] T422 | deep-dive | Model Context Protocol - Exposing Client Business Data via MCP | 13 - AI Engineering/Model Context Protocol/Model Context Protocol - Exposing Client Business Data via MCP.md | ✅ 2026-12-18
 - [ ] T423 | deep-dive | AI Agents - Sales & Lead Qualification Agents | 13 - AI Engineering/AI Agents/AI Agents - Sales & Lead Qualification Agents.md
 - [ ] T424 | deep-dive | Message Queues - RabbitMQ & NATS in Practice | 06 - Messaging & Streaming/Message Queues/Message Queues - RabbitMQ & NATS in Practice.md
 - [ ] T425 | deep-dive | Docker - Local Development with Compose Watch & Dev Containers | 07 - DevOps & Infrastructure/Docker/Docker - Local Development with Compose Watch & Dev Containers.md
