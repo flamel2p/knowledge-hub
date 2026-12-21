@@ -6,7 +6,7 @@ domain: frontend
 tags: [domain/frontend, type/overview, topic/nextjs, lang/typescript]
 status: draft
 created: 2026-10-02
-updated: 2026-12-17
+updated: 2026-12-21
 version_checked: "16.4.x current (16.4.5+ security release 2026-11-03; no 16.5 found) · 15.5.29 backport — re-checked 2026-11-29"
 parent: "[[Frontend MOC]]"
 related: ["[[React]]", "[[TypeScript]]", "[[Supabase]]", "[[Coolify]]", "[[Docker]]"]
@@ -268,6 +268,7 @@ CMD ["node", "server.js"]
 - [[Next.js - Marketplace Payments with Stripe Connect]] — connected accounts, charge types, application fees, multi-seller transfers, liability and licensing
 - [[Next.js - Cache Components Adoption & Migration]] — use cache, cacheLife, cacheTag, updateTag, static shells + Suspense holes, migration and self-hosting caveats
 - [[Next.js - UI Component Library with shadcn-ui & Storybook]] — shared shadcn-based packages/ui, CSS-variable theming, Storybook stories/tests, visual regression
+- [[Next.js - PDF Generation, Invoices & Report Exports]] — react-pdf invoices, Gotenberg HTML reports, pdf-lib stamping, streaming CSV/XLSX, immutable issued docs
 
 ## Related
 - [[React]] — RSC, Actions, compiler
