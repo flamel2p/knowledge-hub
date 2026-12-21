@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2026-12-21 (T427)
+Last run: 2026-12-21 (T428)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -533,4 +533,19 @@ Last run: 2026-12-21 (T427)
 - [x] T425 | deep-dive | Docker - Local Development with Compose Watch & Dev Containers | 07 - DevOps & Infrastructure/Docker/Docker - Local Development with Compose Watch & Dev Containers.md | ✅ 2026-12-18
 - [x] T426 | deep-dive | Linux Essentials - SSH Key Management & Access Offboarding | 07 - DevOps & Infrastructure/Linux Essentials/Linux Essentials - SSH Key Management & Access Offboarding.md | ✅ 2026-12-18
 - [x] T427 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | - | ✅ 2026-12-21
-- [ ] T428 | replenish | Next 12 tasks per CLAUDE.md §9 | -
+- [x] T428 | replenish | Next 12 tasks per CLAUDE.md §9 | - | ✅ 2026-12-21
+
+### Wave 30 — deep links, PDF exports, money ledgers, scraping, client handover, container debugging, CF Images, Traefik TCP, Coolify alerts, multimodal LLM inputs
+
+- [ ] T429 | deep-dive | Flutter - Deep Links, App Links & Universal Links | 03 - Mobile/Flutter/Flutter - Deep Links, App Links & Universal Links.md
+- [ ] T430 | deep-dive | Next.js - PDF Generation, Invoices & Report Exports | 02 - Frontend/Next.js/Next.js - PDF Generation, Invoices & Report Exports.md
+- [ ] T431 | deep-dive | PostgreSQL - Money, Numeric Precision & Ledger Tables | 05 - Databases/PostgreSQL/PostgreSQL - Money, Numeric Precision & Ledger Tables.md
+- [ ] T432 | deep-dive | n8n - Web Scraping, Pagination & API Rate Limits | 08 - Automation/n8n/n8n - Web Scraping, Pagination & API Rate Limits.md
+- [ ] T433 | deep-dive | Supabase - Client Handover, Project Transfer & Ownership | 04 - Backend/Supabase/Supabase - Client Handover, Project Transfer & Ownership.md
+- [ ] T434 | deep-dive | Docker - Debugging Containers & Common Failure Modes | 07 - DevOps & Infrastructure/Docker/Docker - Debugging Containers & Common Failure Modes.md
+- [ ] T435 | deep-dive | Cloudflare - Images & Media Optimization | 07 - DevOps & Infrastructure/Cloudflare/Cloudflare - Images & Media Optimization.md
+- [ ] T436 | deep-dive | Traefik - TCP & UDP Routing for Databases and Non-HTTP Services | 07 - DevOps & Infrastructure/Traefik/Traefik - TCP & UDP Routing for Databases and Non-HTTP Services.md
+- [ ] T437 | deep-dive | Coolify - Notifications, Monitoring & Uptime Alerts | 07 - DevOps & Infrastructure/Coolify/Coolify - Notifications, Monitoring & Uptime Alerts.md
+- [ ] T438 | deep-dive | LLM APIs & SDKs - Vision, Audio & Multimodal Inputs | 13 - AI Engineering/LLM APIs & SDKs/LLM APIs & SDKs - Vision, Audio & Multimodal Inputs.md
+- [ ] T439 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | -
+- [ ] T440 | replenish | Next 12 tasks per CLAUDE.md §9 | -
