@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2026-12-21 (T428)
+Last run: 2026-12-21 (T429)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -537,7 +537,7 @@ Last run: 2026-12-21 (T428)
 
 ### Wave 30 — deep links, PDF exports, money ledgers, scraping, client handover, container debugging, CF Images, Traefik TCP, Coolify alerts, multimodal LLM inputs
 
-- [ ] T429 | deep-dive | Flutter - Deep Links, App Links & Universal Links | 03 - Mobile/Flutter/Flutter - Deep Links, App Links & Universal Links.md
+- [x] T429 | deep-dive | Flutter - Deep Links, App Links & Universal Links | 03 - Mobile/Flutter/Flutter - Deep Links, App Links & Universal Links.md | ✅ 2026-12-21
 - [ ] T430 | deep-dive | Next.js - PDF Generation, Invoices & Report Exports | 02 - Frontend/Next.js/Next.js - PDF Generation, Invoices & Report Exports.md
 - [ ] T431 | deep-dive | PostgreSQL - Money, Numeric Precision & Ledger Tables | 05 - Databases/PostgreSQL/PostgreSQL - Money, Numeric Precision & Ledger Tables.md
 - [ ] T432 | deep-dive | n8n - Web Scraping, Pagination & API Rate Limits | 08 - Automation/n8n/n8n - Web Scraping, Pagination & API Rate Limits.md
