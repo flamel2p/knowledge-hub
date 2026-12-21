@@ -6,8 +6,8 @@ domain: languages
 tags: [domain/languages, type/deep-dive, topic/rust, topic/memory-safety, lang/rust]
 status: draft
 created: 2026-10-14
-updated: 2026-10-14
-version_checked: "Rust 1.96.x · edition 2024 — 2026-10"
+updated: 2026-12-21
+version_checked: "1.99.1 (2026-10-15) latest confirmed · 1.100 (2026-11-12) and 1.101 (~2026-12-24) expected by 6-week cadence, not confirmed · edition 2024 — re-checked 2026-12-21"
 parent: "[[Rust]]"
 related: ["[[Go - Concurrency]]", "[[Swift]]", "[[Dart - VM, Compilation & Garbage Collection]]", "[[Data Structures]]"]
 ---
@@ -181,6 +181,7 @@ std::thread::scope(|s| {
 | 1.63 (2022) | `std::thread::scope` (scoped threads) |
 | 1.70 / 1.80 | `OnceLock` / `LazyLock` in std |
 | **2024 edition** (1.85, 2025-02) | `impl Trait` in return position captures all in-scope lifetimes by default (`use<..>` bounds to opt out), `if let` temporaries dropped before `else`, tail-expression temporary scope changes. Run `cargo fix --edition` and review drop-order-sensitive code (locks in `if let`) |
+| 1.99 (2026-10-01) | Defining C/C-unwind variadic functions stable. Size/align queries on raw pointers (incl. DSTs). Docs steer leak-then-reconstruct patterns to `Box::into_non_null`. 1.99.1 (2026-10-15) fixed 3 regressions |
 | Polonius (in development) | Next-generation borrow checker accepting more valid programs |
 
 ## Critical Issues & Gotchas

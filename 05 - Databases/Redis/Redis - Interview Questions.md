@@ -6,8 +6,8 @@ domain: databases
 tags: [domain/databases, type/reference, topic/redis, topic/interview]
 status: draft
 created: 2026-10-13
-updated: 2026-10-14
-version_checked: "Redis 8.10 — 2026-10"
+updated: 2026-12-21
+version_checked: "8.12.2 (2026-12-08) latest GA · 8.12 GA per redis.io release notes — re-checked 2026-12-21"
 parent: "[[Redis]]"
 related: ["[[Redis - Persistence & High Availability]]", "[[Redis - Data Structures & Patterns]]", "[[System Design - Interview Questions]]", "[[Backend Interview Questions]]"]
 ---
