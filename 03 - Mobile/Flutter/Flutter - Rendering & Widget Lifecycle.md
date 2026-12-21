@@ -6,8 +6,8 @@ domain: mobile
 tags: [domain/mobile, type/deep-dive, topic/flutter, topic/rendering, lang/dart]
 status: draft
 created: 2026-10-08
-updated: 2026-10-08
-version_checked: "Flutter 3.47 — 2026-10"
+updated: 2026-12-21
+version_checked: "Flutter 3.50.1 (3.50 stable 2026-11-11, hotfix 2026-11-20) · no December feature release — re-checked 2026-12-21"
 parent: "[[Flutter]]"
 related: ["[[Flutter - Interview Questions]]", "[[Flutter - Performance & DevTools]]", "[[Flutter - State Management]]", "[[Dart - Async, Streams & Isolates]]"]
 ---
@@ -180,6 +180,7 @@ Row(children: [const Icon(Icons.store), Expanded(child: Text(longName, overflow:
 | 3.27 (2024-12) | Impeller default on Android (Vulkan, with OpenGL fallback) |
 | 3.29 (2025) | Web HTML renderer removed (CanvasKit/Skwasm only) |
 | 3.3x–3.47 | Ongoing Impeller and platform-view improvements. Core build/layout/paint model unchanged |
+| 3.50 (2026-11-11) | Latest stable as of 2026-12-21 (3.50.1 hotfix). Material/Cupertino moved into separate packages (see [[Flutter]]). Widget/Element/RenderObject pipeline unchanged |
 
 ## Critical Issues & Gotchas
 > [!danger] Side effects in `build`

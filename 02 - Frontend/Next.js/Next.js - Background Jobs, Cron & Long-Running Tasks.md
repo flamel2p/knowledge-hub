@@ -6,7 +6,7 @@ domain: frontend
 tags: [domain/frontend, type/deep-dive, topic/nextjs, topic/background-jobs, lang/typescript]
 status: draft
 created: 2026-11-16
-updated: 2026-11-16
+updated: 2026-12-21
 version_checked: "Next.js 16.x (after() stable since 15.1) · BullMQ 5.x · Node 24 LTS — 2026-11"
 parent: "[[Next.js]]"
 related: ["[[Message Queues - BullMQ in Production]]", "[[Next.js - Self-Hosting, Standalone Builds & ISR on Coolify]]", "[[Next.js - Server Actions, Mutations & Security]]", "[[Supabase - Edge Functions, Cron & Queues]]", "[[n8n]]", "[[Redis]]"]
@@ -173,6 +173,7 @@ setInterval(syncCrm, 60_000);
 
 ## Related
 - [[Next.js]]
+- [[Next.js - PDF Generation, Invoices & Report Exports]] — bulk PDF/report renders as jobs
 - [[Message Queues - BullMQ in Production]] — queue config, Redis requirements, monitoring
 - [[Next.js - Self-Hosting, Standalone Builds & ISR on Coolify]] — web + worker deployment
 - [[Next.js - Server Actions, Mutations & Security]] — what belongs in actions
