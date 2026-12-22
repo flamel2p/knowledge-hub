@@ -6,7 +6,7 @@ domain: backend
 tags: [domain/backend, type/overview, topic/supabase, topic/postgresql, topic/baas]
 status: draft
 created: 2026-10-06
-updated: 2026-12-17
+updated: 2026-12-22
 version_checked: "Platform — publishable/secret keys, JWT signing keys; legacy anon/service_role removal still \"late 2026\" (no dated notice found) · projects restored since 2025-11-01 lack legacy keys — re-checked 2026-11-25"
 parent: "[[Backend MOC]]"
 related: ["[[PostgreSQL]]", "[[Next.js]]", "[[Flutter]]", "[[JWT]]", "[[OAuth 2.0 & OIDC]]"]
@@ -196,6 +196,7 @@ supabase db push                    # apply to linked project (CI)
 - [[Supabase - Drizzle ORM & Typed SQL]] — supabase-js vs Drizzle, SQL-first migrations, RLS via set local role, pooler prepare:false
 - [[Supabase - Building a Shared Inbox with Realtime & Assignments]] — inbox data model, Broadcast from DB on private channels, atomic claims, AI/human mode, Chatwoot trade-offs
 - [[Supabase - Vault, Secrets & Encrypted Columns]] — Vault for SQL secrets, function secrets, app-level PII encryption + blind index, pgsodium deprecation
+- [[Supabase - Observability, Logs & Log Drains]] — Logs Explorer SQL, Prometheus metrics endpoint + Grafana alerts, Log Drains on Pro (cost), PII-safe structured logs
 
 ## Related
 - [[PostgreSQL]] — the database underneath
