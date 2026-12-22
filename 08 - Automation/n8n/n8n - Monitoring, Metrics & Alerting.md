@@ -6,7 +6,7 @@ domain: automation
 tags: [domain/automation, type/deep-dive, topic/n8n, topic/observability, topic/alerting]
 status: draft
 created: 2026-11-13
-updated: 2026-11-30
+updated: 2026-12-22
 version_checked: "n8n 2.x — /metrics (N8N_METRICS, queue metrics on main in single-main mode), /healthz + /healthz/readiness · webhook/form metrics reported since 2.28 — 2026-11"
 parent: "[[n8n]]"
 related: ["[[n8n - Error Handling & Workflow Patterns]]", "[[n8n - Queue Mode & Scaling]]", "[[Docker - Logging, Metrics & Resource Limits on a VPS]]", "[[Traefik - Observability & Troubleshooting]]", "[[n8n - Testing, Versioning & Deploying Workflows]]", "[[AI Evals & Observability - Tracing & Production Monitoring with Langfuse]]"]
@@ -172,6 +172,7 @@ Schedule (hourly 9am–10pm MYT) → Postgres: count(messages sent last hour) pe
 - [[n8n - Queue Mode & Scaling]] — what the queue metrics mean
 - [[Docker - Logging, Metrics & Resource Limits on a VPS]] — Alloy/Loki/Prometheus stack
 - [[Traefik - Observability & Troubleshooting]] — webhook entry-point metrics
+- [[Supabase - Observability, Logs & Log Drains]] — scrape Supabase metrics into the same Grafana
 - [[n8n - Testing, Versioning & Deploying Workflows]] — staging checks before alerts fire in prod
 
 ## References

@@ -6,8 +6,8 @@ domain: languages
 tags: [domain/languages, type/overview, topic/php, lang/php]
 status: draft
 created: 2026-10-11
-updated: 2026-10-19
-version_checked: "8.5 (2025-11-20) · 8.4/8.3 supported — 2026-10"
+updated: 2026-12-22
+version_checked: "8.6 (2026-11-19) · 8.5/8.4/8.3 supported · 8.2 EOL 2026-12-31 — 2026-12"
 parent: "[[Languages MOC]]"
 related: ["[[MySQL]]", "[[Nginx]]", "[[JavaScript]]", "[[Node.js]]", "[[Docker]]", "[[OWASP Top 10]]"]
 ---
@@ -17,7 +17,7 @@ related: ["[[MySQL]]", "[[Nginx]]", "[[JavaScript]]", "[[Node.js]]", "[[Docker]]
 > [!abstract] TL;DR
 > PHP is the server-side scripting language behind **~70% of websites with a known backend**, mostly through WordPress, plus Laravel/Symfony apps, WooCommerce stores, Drupal and countless Malaysian SME systems on shared hosting.
 > - **Modern PHP** (8.x) has JIT, enums, readonly classes, property hooks, the pipe operator, strict typing and Composer packaging. It's a reasonable language today.
-> - **Run**: **8.4 or 8.5** (8.5 released 2025-11-20). 8.1 reached EOL at the end of 2025.
+> - **Run**: **8.4 or 8.5** for production. 8.6 shipped 2026-11-19 (adopt after first patch releases). 8.1 reached EOL at the end of 2025. 8.2 reaches EOL on 2026-12-31.
 > - **For ZP**: you'll mostly maintain and integrate client WordPress/WooCommerce/Laravel systems, so security hygiene and upgrades matter more than greenfield PHP.
 
 ## Introduction
@@ -156,13 +156,14 @@ composer audit                                     # known-vulnerable dependenci
 | 7.4 | 2019-11 | Typed properties, preloading | EOL 2022-11. Still common on shared hosts |
 | 8.0 | 2020-11 | JIT, `match`, named args, union types | Stricter comparisons (`0 == "a"` now false), many warnings → errors |
 | 8.1 | 2021-11 | Enums, readonly, fibers | **EOL 2025-12-31** |
-| 8.2 | 2022-12 | Readonly classes. Dynamic properties deprecated | Security fixes until 2026-12-31 |
+| 8.2 | 2022-12 | Readonly classes. Dynamic properties deprecated | **EOL 2026-12-31**. Move off it now |
 | 8.3 | 2023-11 | Typed class constants, `#[\Override]` | Security until 2027-12 |
 | **8.4** | 2024-11 | Property hooks, asymmetric visibility, lazy objects | Implicit nullable types deprecated |
-| **8.5** | 2025-11-20 | Pipe operator, clone-with, URI extension, `#[\NoDiscard]` | Backtick shell operator, non-canonical casts (`(integer)`), `null` array offsets deprecated |
+| **8.5** | 2025-11-20 | Pipe operator, clone-with, URI extension, `#[\NoDiscard]` | Backtick shell operator, non-canonical casts (`(integer)`), `null` array offsets deprecated. Active to 2027-12-31, security to 2029-12-31 |
+| **8.6** | 2026-11-19 | Current stable. See https://www.php.net/releases/8.6/ | Active to 2028-12-31, security to 2030-12-31. Feature list not verified in this run |
 
 > [!warning] Unverified — check before relying on this
-> Exact support end dates and whether PHP 8.6/9.0 is scheduled weren't confirmed. Check https://www.php.net/supported-versions.php.
+> Re-checked 2026-12-22 via endoflife.date and the php.net archive: 8.6 dates confirmed, 8.6 feature/deprecation list not reviewed. Check https://www.php.net/supported-versions.php before upgrading.
 
 ## Critical Issues & Gotchas
 > [!danger] CVE-2024-4577: PHP-CGI argument injection (mass-exploited)
