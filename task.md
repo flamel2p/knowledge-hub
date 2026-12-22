@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2026-12-18 (T426)
+Last run: 2026-12-22 (T427)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -532,5 +532,5 @@ Last run: 2026-12-18 (T426)
 - [x] T424 | deep-dive | Message Queues - RabbitMQ & NATS in Practice | 06 - Messaging & Streaming/Message Queues/Message Queues - RabbitMQ & NATS in Practice.md | ✅ 2026-12-18
 - [x] T425 | deep-dive | Docker - Local Development with Compose Watch & Dev Containers | 07 - DevOps & Infrastructure/Docker/Docker - Local Development with Compose Watch & Dev Containers.md | ✅ 2026-12-18
 - [x] T426 | deep-dive | Linux Essentials - SSH Key Management & Access Offboarding | 07 - DevOps & Infrastructure/Linux Essentials/Linux Essentials - SSH Key Management & Access Offboarding.md | ✅ 2026-12-18
-- [ ] T427 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | -
+- [x] T427 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | - | ✅ 2026-12-22
 - [ ] T428 | replenish | Next 12 tasks per CLAUDE.md §9 | -

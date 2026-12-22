@@ -6,8 +6,8 @@ domain: ai-engineering
 tags: [domain/ai-engineering, type/overview, topic/langchain, topic/langgraph, lang/python, lang/typescript]
 status: draft
 created: 2026-10-01
-updated: 2026-10-18
-version_checked: "langchain 1.4.2 · langchain-core 1.6.2 · langgraph 1.2.12 — 2026-10 (re-checked 2026-10-18: 1.x lines current, no new major)"
+updated: 2026-12-22
+version_checked: "langchain 1.4.2 · langchain-core 1.6.2 · langgraph 1.2.12 — 2026-10 (re-checked 2026-12-22: still 1.x LTS, no 2.0; JS langchain 1.6.5 / @langchain/core 1.4.0 on 2026-11-11)"
 parent: "[[AI Engineering MOC]]"
 related: ["[[AI Agents]]", "[[RAG]]", "[[Model Context Protocol]]", "[[LLM APIs & SDKs]]", "[[AI Evals & Observability]]", "[[PostgreSQL]]"]
 ---
@@ -232,10 +232,12 @@ my-agent/
 | langgraph-checkpoint 3.0 | 2025–26 | Hardened msgpack deserialization | Required to fix CVE-2026-28277 |
 | langchain-core 1.6.2 | 2026-09 | Async OpenAI tools, content-mutation fixes | — |
 | **langchain 1.4.2** | 2026-09-18 | Current stable (fixes) | — |
-| **langgraph 1.2.12** | 2026-09-21 | Current stable | — |
+| **langgraph 1.2.12** | 2026-09-21 | Last confirmed Python patch | — |
+| JS `langchain` 1.6.5 · `@langchain/core` 1.4.0 | 2026-11-11 | JS changelog entries | JS and Python version numbers are independent — do not pin one from the other |
+| langgraph 0.4 maintenance | ends 2026-12 | 1.0 is LTS until 2.0 ships | 0.x support ends this month: move any 0.x deployment to 1.x |
 
 > [!warning] Unverified — check before relying on this
-> Exact release months for 0.x LangGraph and the 1.2 → 1.4 intermediate changelogs weren't verified in this run. Check GitHub releases.
+> Re-checked 2026-12-22: no newer Python patch numbers confirmed (search sources disagreed). Exact release months for 0.x LangGraph and the 1.2 → 1.4 intermediate changelogs weren't verified. Check PyPI / GitHub releases before pinning.
 
 ## Critical Issues & Gotchas
 > [!danger] CVE-2025-68664 "LangGrinch" — serialization injection (CVSS 9.3)

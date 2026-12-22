@@ -6,8 +6,8 @@ domain: web3
 tags: [domain/web3, type/overview, topic/wallets, topic/key-management]
 status: draft
 created: 2026-10-10
-updated: 2026-10-15
-version_checked: "ERC-4337 EntryPoint v0.8 · EIP-7702 (Pectra) · EIP-7951 (Fusaka) — 2026-10"
+updated: 2026-12-22
+version_checked: "ERC-4337 EntryPoint v0.9 (v0.7/v0.8 most supported) · EIP-7702 (Pectra) · EIP-7951 (Fusaka) — 2026-12"
 parent: "[[Web3 MOC]]"
 related: ["[[Ethereum & EVM]]", "[[Solidity]]", "[[Blockchain Fundamentals]]", "[[Network Security]]", "[[OAuth 2.0 & OIDC]]"]
 ---
@@ -155,9 +155,10 @@ const ok = await verifySiweMessage(publicClient, { message, signature });   // a
 | EIP-6963 | 2023 | Multi-injected provider discovery | Use it instead of `window.ethereum` |
 | **EIP-7702** (Pectra) | 2025-05 | EOAs delegate to smart-account code | `tx.origin`/`extcodesize` EOA checks break. New phishing vector |
 | **EIP-7951** (Fusaka) | 2025-12 | secp256r1 precompile on L1 | Passkey wallets verify cheaply on mainnet |
+| ERC-4337 EntryPoint v0.9 | post-v0.8 (date unverified) | `paymasterSignature` field so paymasters sign in parallel with the account. `Simple7702AccountV09` in SDKs | Bundler and paymaster support varies (e.g. Alchemy hosted bundler lists v0.6–v0.8). Query `eth_supportedEntryPoints` per chain first |
 
 > [!warning] Unverified — check before relying on this
-> EntryPoint version numbers and wallet support for 7702 change quickly. Check https://eips.ethereum.org/EIPS/eip-4337 and the wallet vendors' docs before integrating.
+> Re-checked 2026-12-22: v0.9 exists, but vendor docs disagree on paymaster support for it. EntryPoint versions and 7702 wallet support change quickly. Check https://ercs.ethereum.org/ERCS/erc-4337 and the wallet vendors' docs before integrating.
 
 ## Critical Issues & Gotchas
 > [!danger] Blind signing and compromised front-ends
