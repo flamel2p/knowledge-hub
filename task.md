@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2026-12-22 (T431)
+Last run: 2026-12-23 (T436)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -540,11 +540,11 @@ Last run: 2026-12-22 (T431)
 - [x] T429 | deep-dive | Next.js - AI Chat UIs with the Vercel AI SDK | 02 - Frontend/Next.js/Next.js - AI Chat UIs with the Vercel AI SDK.md | ✅ 2026-12-22
 - [x] T430 | deep-dive | Supabase - Observability, Logs & Log Drains | 04 - Backend/Supabase/Supabase - Observability, Logs & Log Drains.md | ✅ 2026-12-22
 - [x] T431 | deep-dive | PostgreSQL - Primary Keys, UUIDv7 & Sequences | 05 - Databases/PostgreSQL/PostgreSQL - Primary Keys, UUIDv7 & Sequences.md | ✅ 2026-12-22
-- [ ] T432 | deep-dive | Flutter - Deep Links, App Links & Universal Links | 03 - Mobile/Flutter/Flutter - Deep Links, App Links & Universal Links.md
-- [ ] T433 | deep-dive | n8n - Marketplace Integrations with Shopee, Lazada & TikTok Shop | 08 - Automation/n8n/n8n - Marketplace Integrations with Shopee, Lazada & TikTok Shop.md
-- [ ] T434 | deep-dive | Coolify - API, Webhooks & GitOps Automation | 07 - DevOps & Infrastructure/Coolify/Coolify - API, Webhooks & GitOps Automation.md
-- [ ] T435 | deep-dive | Cloudflare - WAF Custom Rules & DDoS Protection | 07 - DevOps & Infrastructure/Cloudflare/Cloudflare - WAF Custom Rules & DDoS Protection.md
-- [ ] T436 | deep-dive | AI Agents - Browser & Computer-Use Agents | 13 - AI Engineering/AI Agents/AI Agents - Browser & Computer-Use Agents.md
+- [x] T432 | deep-dive | Flutter - Deep Links, App Links & Universal Links | 03 - Mobile/Flutter/Flutter - Deep Links, App Links & Universal Links.md | ✅ 2026-12-23
+- [x] T433 | deep-dive | n8n - Marketplace Integrations with Shopee, Lazada & TikTok Shop | 08 - Automation/n8n/n8n - Marketplace Integrations with Shopee, Lazada & TikTok Shop.md | ✅ 2026-12-23
+- [x] T434 | deep-dive | Coolify - API, Webhooks & GitOps Automation | 07 - DevOps & Infrastructure/Coolify/Coolify - API, Webhooks & GitOps Automation.md | ✅ 2026-12-23
+- [x] T435 | deep-dive | Cloudflare - WAF Custom Rules & DDoS Protection | 07 - DevOps & Infrastructure/Cloudflare/Cloudflare - WAF Custom Rules & DDoS Protection.md | ✅ 2026-12-23
+- [x] T436 | deep-dive | AI Agents - Browser & Computer-Use Agents | 13 - AI Engineering/AI Agents/AI Agents - Browser & Computer-Use Agents.md | ✅ 2026-12-23
 - [ ] T437 | deep-dive | RAG - Incremental Sync, Re-Indexing & Knowledge Freshness | 13 - AI Engineering/RAG/RAG - Incremental Sync, Re-Indexing & Knowledge Freshness.md
 - [ ] T438 | deep-dive | Traefik - Load Balancing, Sticky Sessions & Canary Releases | 07 - DevOps & Infrastructure/Traefik/Traefik - Load Balancing, Sticky Sessions & Canary Releases.md
 - [ ] T439 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | -

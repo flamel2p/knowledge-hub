@@ -6,7 +6,7 @@ domain: mobile
 tags: [domain/mobile, type/deep-dive, topic/flutter, topic/navigation, lang/dart]
 status: draft
 created: 2026-10-08
-updated: 2026-11-05
+updated: 2026-12-23
 version_checked: "go_router 18.1.1 (2026-10-20) · Flutter 3.47.1 (3.50 scheduled Nov 2026, unconfirmed) — re-checked 2026-11-05"
 parent: "[[Flutter]]"
 related: ["[[Flutter - State Management]]", "[[Supabase]]", "[[Flutter - Testing]]", "[[Next.js]]"]
@@ -192,6 +192,7 @@ class OrderRoute extends GoRouteData with $OrderRoute {
 - [[Flutter - Testing]] — testing redirects and flows
 - [[Supabase]] — auth callbacks via deep links, RLS as the real guard
 - [[Next.js]] — web/SEO side that links into the app
+- [[Flutter - Deep Links, App Links & Universal Links]] — domain verification, .well-known hosting, testing, deferred links, link security
 
 ## References
 - Flutter navigation and routing: https://docs.flutter.dev/ui/navigation

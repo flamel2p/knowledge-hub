@@ -6,7 +6,7 @@ domain: devops
 tags: [domain/devops, type/overview, topic/coolify]
 status: draft
 created: 2026-10-03
-updated: 2026-11-25
+updated: 2026-12-23
 version_checked: "4.6.0 (2026-11-02, per secondary source) · 4.7.0 listed (date unconfirmed) · 4.5.0 (2026-10-23) · update channels stable/preview/nightly — re-checked 2026-11-25"
 parent: "[[DevOps & Infrastructure MOC]]"
 related: ["[[Docker]]", "[[Traefik]]", "[[Cloudflare]]", "[[Linux Essentials]]", "[[CI-CD]]"]
@@ -177,6 +177,7 @@ volumes: { pgdata: {} }
 - [[Coolify - Preview Deployments, Environments & Secrets]] — projects/environments, preview variable groups, shared variables, build vs runtime flags, BuildKit secrets, wildcard TLS and gating
 - [[Coolify - One-Click Services & Compose Deployments]] — resource types, magic variables, hardened n8n compose example, domains only on UIs, volume backups templates don't do
 - [[Coolify - Server Migration & Disaster Recovery]] — APP_KEY escrow, control-plane restore, data migration, DNS cutover, RPO/RTO tiers, DR drills
+- [[Coolify - API, Webhooks & GitOps Automation]] — token scopes, /api/v1 endpoints, POST deploy webhooks, manual Git webhook secrets, env sync, idempotent scripts, n8n ops
 
 ## Related
 - [[Docker]] — runtime underneath
