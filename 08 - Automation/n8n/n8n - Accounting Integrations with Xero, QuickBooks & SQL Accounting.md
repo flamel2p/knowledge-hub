@@ -6,7 +6,7 @@ domain: automation
 tags: [domain/automation, type/deep-dive, topic/n8n, topic/accounting, topic/integrations]
 status: draft
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-23
 version_checked: "n8n 2.4x (Xero, QuickBooks Online nodes) · Xero API (OAuth2, rate limits) · QuickBooks Online API · SQL Accounting / AutoCount (local SDKs/APIs, verify) — 2026-11"
 parent: "[[n8n]]"
 related: ["[[n8n - MyInvois e-Invoicing Integration]]", "[[AI Agents - Document Processing & Invoice Extraction]]", "[[n8n - CRM Integrations with HubSpot, Zoho & Pipedrive]]", "[[Next.js - Payments with Stripe & Malaysian Gateways]]", "[[n8n - Error Handling & Workflow Patterns]]", "[[PostgreSQL - Audit Logging & Change History]]"]
@@ -171,6 +171,7 @@ Payout report (Stripe/Billplz) → n8n:
 - [[n8n - CRM Integrations with HubSpot, Zoho & Pipedrive]] — deals that become invoices
 - [[Next.js - Payments with Stripe & Malaysian Gateways]] — payment sources and fees
 - [[n8n - Error Handling & Workflow Patterns]] — retries and failure queues
+- [[n8n - Marketplace Integrations with Shopee, Lazada & TikTok Shop]] — marketplace orders, fees and settlements as accounting sources
 
 ## References
 - https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.xero/
