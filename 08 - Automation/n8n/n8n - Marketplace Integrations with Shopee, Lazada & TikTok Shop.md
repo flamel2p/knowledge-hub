@@ -124,14 +124,14 @@ on conflict (tenant_id, channel, order_ref) do update
   where marketplace_orders.update_time < excluded.update_time;   -- ignore stale/out-of-order events
 ```
 
-**Stock push with a per-SKU lock** ([[Redis]] node: `INCR lock:stock:{channel}:{sku}` with a TTL of 30 s; only the caller that gets `1` proceeds):
+**Stock push with a per-SKU lock** ([[Redis]] node: `SET lock:stock:{channel}:{sku} <execution-id> NX PX 30000`, atomic so the lock always expires; only the caller that gets `OK` proceeds):
 ```text
 compute available = on_hand - reserved - safety_buffer(channel)
 → skip if equal to last_pushed[channel][sku]
 → Shopee POST /api/v2/product/update_stock {item_id, stock_list:[{model_id, seller_stock:[{stock}]}]}
 → Lazada  POST /product/price_quantity/update (SellableQuantity per SellerSku)
 → TikTok  POST /product/202309/products/{product_id}/inventory/update {skus:[{id, inventory:[{quantity}]}]}
-→ record last_pushed, release lock (DEL)
+→ record last_pushed, release lock (DEL only if value = execution-id)
 ```
 
 **Wrong way**:
