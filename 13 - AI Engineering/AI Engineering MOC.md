@@ -6,7 +6,8 @@ domain: ai-engineering
 tags: [domain/ai-engineering, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-12-18
+updated: 2026-12-24
+version_checked: "n/a"
 parent: "[[00 - Home]]"
 ---
 
@@ -37,6 +38,7 @@ parent: "[[00 - Home]]"
   - [[AI Agents - Document Processing & Invoice Extraction]]
   - [[AI Agents - Voice Agents & Phone Automation]]
   - [[AI Agents - Sales & Lead Qualification Agents]]
+  - [[AI Agents - Browser & Computer-Use Agents]]
 - [[Model Context Protocol]] — MCP 2026-07-28 stateless spec, OAuth 2.1, server security
   - [[Model Context Protocol - Building MCP Servers]]
   - [[Model Context Protocol - Remote Servers, OAuth & Security]]
