@@ -81,6 +81,7 @@ flowchart LR
 # deploy.sh: run from a clean, pushed main branch
 set -euo pipefail
 COOLIFY_URL="https://coolify.example.my"
+WEB_UUID="${WEB_UUID:?set the Coolify app UUID}"
 TOKEN="$(security find-generic-password -s coolify-deploy -w)"   # macOS Keychain, never .env in repo
 git diff --quiet && git fetch -q && [ "$(git rev-parse HEAD)" = "$(git rev-parse @{u})" ] \
   || { echo "commit + push first"; exit 1; }
@@ -125,7 +126,7 @@ coolify update
 
 **n8n** (HTTP Request node, Header Auth credential `Authorization: Bearer …`):
 ```json
-{ "method": "GET", "url": "https://coolify.example.com/api/v1/deploy",
+{ "method": "GET", "url": "https://coolify.example.my/api/v1/deploy",
   "qs": { "tag": "client-acme-prod" }, "authentication": "genericCredentialType",
   "genericAuthType": "httpHeaderAuth" }
 ```
