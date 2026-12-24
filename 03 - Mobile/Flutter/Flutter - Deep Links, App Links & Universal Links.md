@@ -197,7 +197,7 @@ curl -s https://app-site-association.cdn-apple.com/a/v1/app.example.my   # what 
 > - Handle links in widget tests by building `GoRouter(initialLocation: '/orders/42')` with fake auth ([[Flutter - Testing]]).
 
 > [!tip] In ZP's stack
-> - Serve the well-known files from the [[Next.js]] app behind [[Cloudflare]]. Add a WAF **skip** rule for `/.well-known/*` covering Bot Fight Mode, managed challenges and the "Under Attack" setting. On [[Coolify]]/[[Traefik]], make sure no apex→www or http→https redirect hits the verified host path.
+> - Serve the well-known files from the [[Next.js]] app behind [[Cloudflare]]. For `/.well-known/*`, add a WAF **skip** rule for custom rules and managed challenges, lower the security level with a configuration rule (Under Attack is not skippable), and turn free Bot Fight Mode off on that zone, since it ignores skip rules (see [[Cloudflare - WAF Custom Rules & DDoS Protection]]). On [[Coolify]]/[[Traefik]], make sure no apex→www or http→https redirect hits the verified host path.
 > - [[Supabase]] auth: `supabase_flutter` uses `app_links` internally and the PKCE flow. Add `io.supabase.exampleapp://login-callback/` (or the https App Link) to Auth → URL Configuration → Redirect URLs, and keep wildcards narrow. See [[Flutter - Supabase Integration, Auth & Realtime]].
 > - [[n8n]]-sent WhatsApp/email links: generate lowercase https paths (go_router route matching is case-sensitive by default).
 
