@@ -6,7 +6,7 @@ domain: devops
 tags: [domain/devops, type/deep-dive, topic/coolify, topic/preview-environments, topic/secrets]
 status: draft
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-12-24
 version_checked: "Coolify 4.3.x — separate preview env vars, build/runtime flags, team/project/environment shared variables, BuildKit build secrets — 2026-11"
 parent: "[[Coolify]]"
 related: ["[[CI-CD - Deploy Pipelines for Coolify & Flutter Releases]]", "[[Coolify - Operations, Backups & Hardening]]", "[[Next.js - Server Actions, Mutations & Security]]", "[[Traefik - Middlewares, TLS & Routing]]", "[[Cloudflare - Zero Trust Tunnel & Access]]", "[[Docker - Dockerfile & Image Best Practices]]"]
@@ -170,6 +170,7 @@ curl -fsS -H "Authorization: Bearer $COOLIFY_DEPLOY_TOKEN" \
 - [[Traefik - Middlewares, TLS & Routing]] — wildcard certs and preview middlewares
 - [[Cloudflare - Zero Trust Tunnel & Access]] — gating preview domains
 - [[Docker - Dockerfile & Image Best Practices]] — BuildKit secrets and layer hygiene
+- [[Coolify - API, Webhooks & GitOps Automation]] — deploy tokens, `pr=` deploys and webhook triggers for previews
 
 ## References
 - https://coolify.io/docs/applications/deployments/preview-deployments

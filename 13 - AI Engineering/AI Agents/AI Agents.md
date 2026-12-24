@@ -6,7 +6,7 @@ domain: ai-engineering
 tags: [domain/ai-engineering, type/overview, topic/agents]
 status: draft
 created: 2026-10-04
-updated: 2026-12-18
+updated: 2026-12-24
 version_checked: "n/a — pattern; ecosystem snapshot 2026-10"
 parent: "[[AI Engineering MOC]]"
 related: ["[[LangChain & LangGraph]]", "[[Model Context Protocol]]", "[[LLM Fundamentals]]", "[[RAG]]", "[[Prompt Engineering]]"]
@@ -185,6 +185,7 @@ agent/
 - [[AI Agents - Document Processing & Invoice Extraction]] — extraction pipeline, JSON schema, deterministic validation, duplicate/fraud checks, review queue
 - [[AI Agents - Voice Agents & Phone Automation]] — cascaded vs speech-to-speech, telephony, latency budget, barge-in, consent, build vs buy
 - [[AI Agents - Sales & Lead Qualification Agents]] — speed-to-lead, LLM extraction + rule scoring, routing/handoff, CRM logging, follow-up limits
+- [[AI Agents - Browser & Computer-Use Agents]] — a11y-tree vs pixel agents, Claude/OpenAI computer-use tools, Playwright MCP, deterministic-first, web prompt injection
 
 ## Related
 - [[LangChain & LangGraph]] — agent framework + durable runtime
