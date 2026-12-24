@@ -205,6 +205,8 @@ const rows = await stagehand.extract({ instruction: "invoice rows", schema: Invo
 > - **Zenity's PleaseFix (Mar 2026)** hijacked agentic browsers through a calendar invite.
 > - **Black Hat USA 2026**: every AI browser analysed (Comet, Atlas, Opera's) was injectable.
 >
+> Unverified — check before relying on this: the 2026 Zenity and Black Hat items had no first-hand source this run.
+>
 > There is no model-side fix. Controls must live in the harness: isolated profile, no ambient sessions, executor-enforced allowlist, no data exfil channels, confirmation on side effects (see [[LLM Security & Governance - Prompt Injection & Jailbreak Defense]]).
 
 > [!danger] Logged-in browser = lethal trifecta
