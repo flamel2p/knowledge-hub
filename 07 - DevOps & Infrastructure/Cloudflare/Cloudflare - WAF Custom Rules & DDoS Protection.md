@@ -85,7 +85,7 @@ resource "cloudflare_ruleset" "waf_custom" {
       action      = "skip"
       action_parameters = {
         ruleset = "current"                       # skip remaining custom rules
-        phases  = ["http_ratelimit", "http_request_sbfm"]
+        phases  = ["http_ratelimit", "http_request_sbfm"] # sbfm skip needs Pro+ SBFM; drop on Free
       }
       logging = { enabled = true }                # keep skips visible in Security Events
     },
