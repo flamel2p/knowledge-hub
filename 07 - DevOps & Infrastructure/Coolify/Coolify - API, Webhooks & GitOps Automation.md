@@ -40,7 +40,7 @@ related: ["[[Coolify - Preview Deployments, Environments & Secrets]]", "[[Coolif
 |---|---|---|
 | `read` | List and inspect resources | Secrets redacted |
 | `read:sensitive` | Unredacted env values, passwords, private keys, Compose content, container logs | Treat as secret-equivalent |
-| `write` | Create and update | **No DELETE**. Deletes need `delete` or `root` |
+| `write` | Create and update | **No DELETE**. Check the permissions doc for which scope allows deletes before scripting them |
 | `deploy` | Deploy, restart, stop, cancel, `/api/v1/deploy` | Docs say deploy webhooks also need `write` |
 | `root` | Bypasses scope checks | Still bound to its team, the instance API toggle and the IP allowlist |
 
@@ -125,7 +125,7 @@ coolify update
 
 **n8n** (HTTP Request node, Header Auth credential `Authorization: Bearer …`):
 ```json
-{ "method": "GET", "url": "={{$env.COOLIFY_URL}}/api/v1/deploy",
+{ "method": "GET", "url": "https://coolify.example.com/api/v1/deploy",
   "qs": { "tag": "client-acme-prod" }, "authentication": "genericCredentialType",
   "genericAuthType": "httpHeaderAuth" }
 ```
@@ -193,7 +193,7 @@ Pattern: Telegram `/deploy acme` → n8n checks the sender's ID against an allow
 > `read:sensitive` returns DB passwords, private keys and every env value. `root` can reconfigure and deploy arbitrary images or compose to servers Coolify holds root SSH to. Never put these in n8n, chat bots or shared scripts. Use `deploy` (+`write` only if the webhook requires it).
 
 > [!danger] Env-var injection paths
-> CVE-2026-84694 (fixed in 4.2.0) allowed command injection through env-var **keys** over SSH. Any automation that writes env vars from user input (n8n forms, bots) must allowlist `^[A-Z][A-Z0-9_]*$` keys even on patched versions.
+> Coolify passes env-var keys and values into shell commands over SSH, and past advisories have covered command injection through these paths. Any automation that writes env vars from user input (n8n forms, bots) must allowlist `^[A-Z][A-Z0-9_]*$` keys even on patched versions.
 
 - **Dashboard behind Access/Tailscale breaks GitHub webhooks** silently: GitHub shows 302/403 in *Recent Deliveries*. Bypass `/webhooks/*` only.
 - **Duplicate deploys**: GitHub App Auto Deploy + manual webhook + script on the same resource = 2–3 builds per push and OOM on small KVMs.
