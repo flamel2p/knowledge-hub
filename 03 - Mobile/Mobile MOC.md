@@ -6,7 +6,8 @@ domain: mobile
 tags: [domain/mobile, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-12-17
+updated: 2026-12-24
+version_checked: "n/a"
 parent: "[[00 - Home]]"
 ---
 
@@ -38,6 +39,7 @@ parent: "[[00 - Home]]"
   - [[Flutter - Camera, Image Picking & File Uploads]]
   - [[Flutter - Web Support, PWA & Desktop Trade-offs]]
   - [[Flutter - Feature Flags, Remote Config & Forced Updates]]
+  - [[Flutter - Deep Links, App Links & Universal Links]]
   - [[Flutter - Migrating to 3.50 & Standalone Material Packages]]
   - [[Flutter - Crash Reporting & Analytics with Sentry & Firebase]]
   - [[Flutter - Riverpod 3 Migration & Patterns]]
