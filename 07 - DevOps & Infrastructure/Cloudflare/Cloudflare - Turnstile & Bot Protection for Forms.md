@@ -6,7 +6,7 @@ domain: devops
 tags: [domain/devops, type/deep-dive, topic/cloudflare, topic/bot-protection, topic/security, lang/typescript]
 status: draft
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-24
 version_checked: "Cloudflare Turnstile (free tier; siteverify API, single-use tokens ~300 s) · Supabase Auth captcha support — not re-checked 2026-11"
 parent: "[[Cloudflare]]"
 related: ["[[Network Security - Cloudflare WAF & Rate Limiting Rules]]", "[[Redis - Rate Limiting & Distributed Locks]]", "[[Supabase - Auth Flows, MFA & Custom Claims]]", "[[Next.js - Server Actions, Mutations & Security]]", "[[Flutter - App Security, Obfuscation & Secure Storage]]", "[[Network Security - Common Web Attacks]]"]
@@ -169,6 +169,7 @@ TURNSTILE_SECRET=1x0000000000000000000000000000000AA     # always passes (dev/CI
 - [[Supabase - Auth Flows, MFA & Custom Claims]] — native captcha on auth endpoints
 - [[Next.js - Server Actions, Mutations & Security]] — verifying tokens in actions
 - [[Flutter - App Security, Obfuscation & Secure Storage]] — App Check for mobile clients
+- [[Cloudflare - WAF Custom Rules & DDoS Protection]] — edge WAF/DDoS layer and why Bot Fight Mode can't be skipped for webhooks
 
 ## References
 - https://developers.cloudflare.com/turnstile/

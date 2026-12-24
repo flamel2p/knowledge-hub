@@ -6,7 +6,7 @@ domain: devops
 tags: [domain/devops, type/overview, topic/cloudflare, topic/cdn, topic/edge]
 status: draft
 created: 2026-10-11
-updated: 2026-12-17
+updated: 2026-12-24
 version_checked: "n/a (SaaS) — products, pricing + 2025 outages checked 2026-10"
 parent: "[[DevOps & Infrastructure MOC]]"
 related: ["[[Traefik]]", "[[Network Security]]", "[[Coolify]]", "[[HTTP & HTTPS]]", "[[Next.js]]", "[[Docker]]"]
@@ -198,6 +198,7 @@ aws s3 cp backup.sql.gz s3://backups/ --endpoint-url https://<account>.r2.cloudf
 - [[Cloudflare - Email Routing & Email Workers]] — forwarding aliases, Email Workers parsing to R2 + n8n, subdomain MX, inbound security
 - [[Cloudflare - Hyperdrive & Connecting Workers to Postgres]] — pooled Workers→Postgres, query cache caveats, least-privilege roles, Tunnel for private DBs
 - [[Cloudflare - Queues & Workflows for Durable Edge Jobs]] — Queues with batching/retries/DLQ, Workflows step/sleep/waitForEvent, webhook buffering
+- [[Cloudflare - WAF Custom Rules & DDoS Protection]] — Rulesets phases, expression fields, DDoS overrides, origin lockdown (Tunnel/AOP/IP allowlist), Terraform v5
 
 ## Related
 - [[Traefik]] — origin proxy, DNS-01 certificates via the Cloudflare API
