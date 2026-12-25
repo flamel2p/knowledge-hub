@@ -6,7 +6,7 @@ domain: automation
 tags: [domain/automation, type/overview, topic/n8n]
 status: draft
 created: 2026-10-03
-updated: 2026-11-30
+updated: 2026-12-25
 version_checked: "2.46.x–2.47.x stable (sources conflict: docs snapshot 2.47.4 vs changelog 2.46.7 stable / 2.47.3 beta) — re-checked 2026-11-23"
 parent: "[[Automation MOC]]"
 related: ["[[Redis]]", "[[PostgreSQL]]", "[[Docker]]", "[[Coolify]]", "[[Windmill]]", "[[AI Agents]]"]
@@ -199,6 +199,7 @@ N8N_PROXY_HOPS=1                       # behind Traefik/Cloudflare
 - [[n8n - Accounting Integrations with Xero, QuickBooks & SQL Accounting]] — sync log idempotency, accountant mappings, settlement clearing, drafts first, local software paths
 - [[n8n - WhatsApp Commerce with Catalogs, Orders & Payments]] — catalog sync, product list messages, order webhooks, server-side validation, payment links
 - [[n8n - Telegram Bots & Internal Notifications]] — staff groups with topics, alerts/approvals, inline buttons, allow-lists, rate limits, escaping
+- [[n8n - Marketplace Integrations with Shopee, Lazada & TikTok Shop]] — HMAC signing, race-safe token refresh, idempotent order sync, atomic stock reservation, settlement clearing, MyInvois
 
 ## Related
 - [[Redis]] — queue-mode broker

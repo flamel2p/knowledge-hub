@@ -6,7 +6,8 @@ domain: devops
 tags: [domain/devops, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-12-18
+updated: 2026-12-25
+version_checked: "n/a"
 parent: "[[00 - Home]]"
 ---
 
@@ -33,6 +34,7 @@ parent: "[[00 - Home]]"
   - [[Coolify - Preview Deployments, Environments & Secrets]]
   - [[Coolify - One-Click Services & Compose Deployments]]
   - [[Coolify - Server Migration & Disaster Recovery]]
+  - [[Coolify - API, Webhooks & GitOps Automation]]
 - [[Kubernetes]] — declarative orchestrator; Gateway API over retired Ingress NGINX, cgroup v2 only, k3s for small VPS
   - [[Kubernetes - Core Objects]]
   - [[Kubernetes - k3s vs Coolify for Small Teams]]
@@ -55,6 +57,7 @@ parent: "[[00 - Home]]"
   - [[Cloudflare - Email Routing & Email Workers]]
   - [[Cloudflare - Hyperdrive & Connecting Workers to Postgres]]
   - [[Cloudflare - Queues & Workflows for Durable Edge Jobs]]
+  - [[Cloudflare - WAF Custom Rules & DDoS Protection]]
 - [[Git]] — content-addressed DAG VCS; merge vs rebase, secret hygiene, clone-time CVEs, Git 3.0 (main, SHA-256)
   - [[Git - Branching, Releases & Recovery]]
   - [[Git - Monorepo Workflows with pnpm & Turborepo]]
