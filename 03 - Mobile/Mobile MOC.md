@@ -6,7 +6,8 @@ domain: mobile
 tags: [domain/mobile, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-12-17
+updated: 2026-12-25
+version_checked: "n/a"
 parent: "[[00 - Home]]"
 ---
 
@@ -42,6 +43,7 @@ parent: "[[00 - Home]]"
   - [[Flutter - Crash Reporting & Analytics with Sentry & Firebase]]
   - [[Flutter - Riverpod 3 Migration & Patterns]]
   - [[Flutter - Printing, Bluetooth & POS Hardware]]
+  - [[Flutter - Deep Links, App Links & Universal Links]]
 - [[React Native]] — React native views, New Architecture only (0.82+), Expo/EAS
   - [[React Native - New Architecture]]
   - [[React Native - Expo Router & EAS Builds]]
