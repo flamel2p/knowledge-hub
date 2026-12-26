@@ -6,7 +6,7 @@ domain: security
 tags: [domain/security, type/deep-dive, topic/auth, topic/access-control, topic/rls, topic/multi-tenancy]
 status: draft
 created: 2026-10-21
-updated: 2026-10-21
+updated: 2026-12-26
 version_checked: "PostgreSQL 18 · Supabase RLS · OpenFGA v1.18 (unverified latest) — 2026-10"
 parent: "[[Authentication & Authorization]]"
 related: ["[[Supabase - Row Level Security]]", "[[System Design - Multi-Tenant SaaS Architecture]]", "[[JWT - Refresh Tokens, Revocation & Storage]]", "[[Testing Strategy - Integration Testing with Testcontainers & Supabase]]", "[[PostgreSQL - Indexing]]", "[[OWASP Top 10]]"]
@@ -207,6 +207,7 @@ const can = (p: string) => perms?.includes(p) ?? false;   // UI hint only; RLS i
 
 ## Related
 - [[Authentication & Authorization]]
+- [[Supabase - Organizations, Team Invites & Role-Based Access]] — org lifecycle, invites, seats and ownership transfer
 - [[Supabase - Row Level Security]] — policy mechanics, keys, storage policies
 - [[System Design - Multi-Tenant SaaS Architecture]] — tenancy models (pool/bridge/silo), tenant routing
 - [[JWT - Refresh Tokens, Revocation & Storage]] — claim staleness and revocation

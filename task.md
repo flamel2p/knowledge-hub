@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2026-12-26 (T440)
+Last run: 2026-12-26 (T441)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -552,7 +552,7 @@ Last run: 2026-12-26 (T440)
 
 ### Wave 31 — org invites, web push, constraints, Flutter charts, n8n reports, Workers AI, container debugging, multimodal LLMs, MCP testing, LangGraph deploys
 
-- [ ] T441 | deep-dive | Supabase - Organizations, Team Invites & Role-Based Access | 04 - Backend/Supabase/Supabase - Organizations, Team Invites & Role-Based Access.md
+- [x] T441 | deep-dive | Supabase - Organizations, Team Invites & Role-Based Access | 04 - Backend/Supabase/Supabase - Organizations, Team Invites & Role-Based Access.md | ✅ 2026-12-26
 - [ ] T442 | deep-dive | Next.js - Web Push Notifications & In-App Notification Center | 02 - Frontend/Next.js/Next.js - Web Push Notifications & In-App Notification Center.md
 - [ ] T443 | deep-dive | PostgreSQL - Constraints, Domains & Data Integrity Rules | 05 - Databases/PostgreSQL/PostgreSQL - Constraints, Domains & Data Integrity Rules.md
 - [ ] T444 | deep-dive | Flutter - Charts, Dashboards & Data Visualization | 03 - Mobile/Flutter/Flutter - Charts, Dashboards & Data Visualization.md

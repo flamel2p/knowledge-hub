@@ -6,7 +6,7 @@ domain: backend
 tags: [domain/backend, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-12-22
+updated: 2026-12-26
 version_checked: "n/a"
 parent: "[[00 - Home]]"
 ---
@@ -37,6 +37,7 @@ parent: "[[00 - Home]]"
   - [[Supabase - Building a Shared Inbox with Realtime & Assignments]]
   - [[Supabase - Vault, Secrets & Encrypted Columns]]
   - [[Supabase - Observability, Logs & Log Drains]]
+  - [[Supabase - Organizations, Team Invites & Role-Based Access]]
 - [[Node.js]] — V8 + libuv runtime; 24 LTS, 26 → LTS Oct 2026, yearly majors from 27; npm supply-chain risk
   - [[Node.js - Performance & Diagnostics]]
   - [[Node.js - Streams & Backpressure]]
