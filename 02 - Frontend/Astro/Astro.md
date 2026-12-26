@@ -6,8 +6,8 @@ domain: frontend
 tags: [domain/frontend, type/overview, topic/astro, lang/typescript]
 status: draft
 created: 2026-10-11
-updated: 2026-10-27
-version_checked: "5.x stable · 6 (beta Jan 2026, Cloudflare-owned) — 2026-10"
+updated: 2026-12-26
+version_checked: "6.x stable (6.0 2026-03-10, Node 22+, Cloudflare-owned) · 7.0 reported, unverified — re-checked 2026-12"
 parent: "[[Frontend MOC]]"
 related: ["[[Next.js]]", "[[React]]", "[[Cloudflare]]", "[[Tailwind CSS]]", "[[TypeScript]]", "[[Browser & Web Fundamentals]]"]
 ---
@@ -166,10 +166,12 @@ npx astro check && npx astro build
 | 4.0 | 2023-12 | Dev toolbar, i18n routing | — |
 | **5.0** | 2024-12 | **Content Layer** (loaders), **server islands**, simplified prerendering (`output: 'hybrid'` removed), `astro:env` | Collections config moves to `src/content.config.ts` with loaders. Legacy collections flag |
 | Cloudflare acquisition | 2026-01 | Astro team joins Cloudflare. MIT and host-agnostic pledged | Watch adapter parity across hosts |
-| **6** | Beta 2026-01 | Dev server on workerd, first-class Workers, live content collections, more runtimes | Follow the official v6 upgrade guide |
+| **6.0** | 2026-03-10 | Redesigned `astro dev` (workerd, Vite Environment API), first-class Workers, **Live Content Collections** + **CSP API** stable, built-in Fonts API, experimental Rust compiler | **Node 22+ required** (Node 18/20 dropped). Follow the official v6 upgrade guide |
+| 6.1–6.3 | 2026-04 → 05 | Minor releases (6.3.2 on 2026-05-13); experimental route caching | — |
+| 7.0 | Reported 2026-H2 | Route caching stable (per 7.0 beta notes) | Not verified, see warning |
 
 > [!warning] Unverified — check before relying on this
-> Astro 6's stable release date and final breaking-change list weren't confirmed (only beta coverage found). Check https://docs.astro.build/en/guides/upgrade-to/v6/ and https://github.com/withastro/astro/releases.
+> Astro 6.0 stable (2026-03-10) is confirmed by Netlify's changelog. Astro 7.0 appears only on release mirrors, with no confirmed date or breaking-change list. Check https://github.com/withastro/astro/releases and https://docs.astro.build/en/guides/upgrade-to/v6/ before upgrading.
 
 ## Critical Issues & Gotchas
 > [!danger] Vendor alignment after the Cloudflare acquisition
@@ -203,5 +205,6 @@ npx astro check && npx astro build
 - Releases: https://github.com/withastro/astro/releases
 - Cloudflare acquires Astro (2026-01): https://secure.businesswire.com/news/home/20260116386991/en/Cloudflare-Acquires-Astro-to-Accelerate-the-Future-of-High-Performance-Web-Development
 - Astro 6 beta overview: https://blog.codercops.com/blog/astro-6-beta-edge-computing-cloudflare-workers-2026
+- Astro 6 release: https://astro.build/blog/astro-6 · https://netlify.com/changelog/2026-03-10-astro-6/
 - Server islands: https://docs.astro.build/en/guides/server-islands/
 - Starlight: https://starlight.astro.build/
