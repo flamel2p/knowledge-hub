@@ -6,7 +6,7 @@ domain: devops
 tags: [domain/devops, type/overview, topic/traefik, topic/reverse-proxy]
 status: draft
 created: 2026-10-11
-updated: 2026-11-29
+updated: 2026-12-26
 version_checked: "v3.7.x current GA · v3.8.0 at RC (rc.2 per Traefik Hub notes; adds tap middleware, mirroring streamBody) · minors supported 6 months — re-checked 2026-11-29"
 parent: "[[DevOps & Infrastructure MOC]]"
 related: ["[[Docker]]", "[[Coolify]]", "[[Cloudflare]]", "[[Nginx]]", "[[Kubernetes]]", "[[Network Security]]"]
@@ -188,6 +188,7 @@ metrics: { prometheus: {} }
 - [[Traefik - Rate Limiting, ForwardAuth & Multi-Tenant Routing]] — real client IPs behind Cloudflare, rateLimit (+redis) and inFlightReq, ForwardAuth identity headers, wildcard vs custom-domain tenant routing
 - [[Traefik - Custom Domains, ACME DNS-01 & Wildcard Certificates]] — wildcard DNS-01, tenant custom domains via HTTP provider, ownership verification, LE limits
 - [[Traefik - Plugins, Geo-Blocking & Bot Filtering]] — plugins (Yaegi/WASM), geoblock, CrowdSec, ipAllowList, trusted Cloudflare IPs, edge-first filtering
+- [[Traefik - Load Balancing, Sticky Sessions & Canary Releases]] — wrr/p2c/hrw/leasttime, sticky cookies, weighted canary via file provider, mirroring, failover
 
 ## Related
 - [[Docker]] — label-based discovery, networks

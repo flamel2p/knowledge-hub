@@ -6,7 +6,7 @@ domain: devops
 tags: [domain/devops, type/deep-dive, topic/docker, topic/deployment, topic/reliability]
 status: draft
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-26
 version_checked: "Docker Engine 29.9.1 · Compose v2 (up --wait, depends_on conditions) · Coolify 4.x rolling updates · Traefik v3.7 — 2026-11"
 parent: "[[Docker]]"
 related: ["[[Docker - Compose Patterns for Production]]", "[[Next.js - Self-Hosting, Standalone Builds & ISR on Coolify]]", "[[Coolify - Preview Deployments, Environments & Secrets]]", "[[Traefik - Middlewares, TLS & Routing]]", "[[Docker - Logging, Metrics & Resource Limits on a VPS]]", "[[System Design - Reliability Patterns]]"]
@@ -190,6 +190,7 @@ Deploy 3: drop old column (after all old containers gone)
 - [[Next.js - Self-Hosting, Standalone Builds & ISR on Coolify]] — health endpoint and standalone server
 - [[Coolify - Preview Deployments, Environments & Secrets]] — deploy settings
 - [[Traefik - Middlewares, TLS & Routing]] — routing and load balancer healthchecks
+- [[Traefik - Load Balancing, Sticky Sessions & Canary Releases]] — weighted canary and failover on top of healthy containers
 - [[System Design - Reliability Patterns]] — retries, timeouts, graceful degradation
 
 ## References
