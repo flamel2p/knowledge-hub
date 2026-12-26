@@ -6,8 +6,8 @@ domain: frontend
 tags: [domain/frontend, type/overview, topic/browser, topic/web-performance, topic/web-security]
 status: draft
 created: 2026-10-13
-updated: 2026-10-27
-version_checked: "Interop 2026 · LCP/INP Baseline (2025-12) — 2026-10"
+updated: 2026-12-26
+version_checked: "Interop 2025 closed ≥98% · Interop 2026 in progress · LCP/INP Baseline (2025-12) — re-checked 2026-12"
 parent: "[[Frontend MOC]]"
 related: ["[[HTTP & HTTPS]]", "[[JavaScript - Event Loop & Async]]", "[[Next.js]]", "[[Tailwind CSS]]", "[[OWASP Top 10]]", "[[WebGL]]"]
 ---
@@ -148,10 +148,11 @@ import { onLCP, onINP, onCLS } from 'web-vitals';
 | Google abandons third-party cookie deprecation | 2024-07 / 2025 | Chrome keeps 3P cookies. Safari/Firefox still block them. Privacy Sandbox APIs wound down (2025) |
 | Popover API, `@starting-style`, View Transitions (same-document) Baseline | 2024–2025 | Less JS for overlays/animations |
 | LCP + INP measurable in all major browsers (Safari 26.2) | 2025-12 | RUM for Web Vitals beyond Chromium |
+| Interop 2025 closes | 2025-12 | All participating browsers scored ≥ 98% (latest releases only). Check Baseline "Widely available" before dropping polyfills |
 | **Interop 2026** | 2026 | 20 focus areas: anchor positioning, container style queries, view transitions, Navigation API, scroll-driven animations, WebTransport, IndexedDB `getAllRecords()` … |
 
 > [!warning] Unverified — check before relying on this
-> Third-party cookie/Privacy Sandbox status changes frequently. Check https://privacysandbox.com/ and MDN before designing cross-site auth/embeds.
+> Year-end Interop 2026 scores weren't found (re-checked 2026-12); use the live dashboard at https://wpt.fyi/interop-2026. Third-party cookie/Privacy Sandbox status changes frequently. Check https://privacysandbox.com/ and MDN before designing cross-site auth/embeds.
 
 ## Critical Issues & Gotchas
 > [!danger] Third-party script supply chain (polyfill.io, 2024)

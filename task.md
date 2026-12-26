@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2026-12-25 (T436)
+Last run: 2026-12-26 (T441)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -545,7 +545,22 @@ Last run: 2026-12-25 (T436)
 - [x] T434 | deep-dive | Coolify - API, Webhooks & GitOps Automation | 07 - DevOps & Infrastructure/Coolify/Coolify - API, Webhooks & GitOps Automation.md | ✅ 2026-12-25
 - [x] T435 | deep-dive | Cloudflare - WAF Custom Rules & DDoS Protection | 07 - DevOps & Infrastructure/Cloudflare/Cloudflare - WAF Custom Rules & DDoS Protection.md | ✅ 2026-12-25
 - [x] T436 | deep-dive | AI Agents - Browser & Computer-Use Agents | 13 - AI Engineering/AI Agents/AI Agents - Browser & Computer-Use Agents.md | ✅ 2026-12-25
-- [ ] T437 | deep-dive | RAG - Incremental Sync, Re-Indexing & Knowledge Freshness | 13 - AI Engineering/RAG/RAG - Incremental Sync, Re-Indexing & Knowledge Freshness.md
-- [ ] T438 | deep-dive | Traefik - Load Balancing, Sticky Sessions & Canary Releases | 07 - DevOps & Infrastructure/Traefik/Traefik - Load Balancing, Sticky Sessions & Canary Releases.md
-- [ ] T439 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | -
-- [ ] T440 | replenish | Next 12 tasks per CLAUDE.md §9 | -
+- [x] T437 | deep-dive | RAG - Incremental Sync, Re-Indexing & Knowledge Freshness | 13 - AI Engineering/RAG/RAG - Incremental Sync, Re-Indexing & Knowledge Freshness.md | ✅ 2026-12-26
+- [x] T438 | deep-dive | Traefik - Load Balancing, Sticky Sessions & Canary Releases | 07 - DevOps & Infrastructure/Traefik/Traefik - Load Balancing, Sticky Sessions & Canary Releases.md | ✅ 2026-12-26
+- [x] T439 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | - | ✅ 2026-12-26
+- [x] T440 | replenish | Next 12 tasks per CLAUDE.md §9 | - | ✅ 2026-12-26
+
+### Wave 31 — org invites, web push, constraints, Flutter charts, n8n reports, Workers AI, container debugging, multimodal LLMs, MCP testing, LangGraph deploys
+
+- [x] T441 | deep-dive | Supabase - Organizations, Team Invites & Role-Based Access | 04 - Backend/Supabase/Supabase - Organizations, Team Invites & Role-Based Access.md | ✅ 2026-12-26
+- [ ] T442 | deep-dive | Next.js - Web Push Notifications & In-App Notification Center | 02 - Frontend/Next.js/Next.js - Web Push Notifications & In-App Notification Center.md
+- [ ] T443 | deep-dive | PostgreSQL - Constraints, Domains & Data Integrity Rules | 05 - Databases/PostgreSQL/PostgreSQL - Constraints, Domains & Data Integrity Rules.md
+- [ ] T444 | deep-dive | Flutter - Charts, Dashboards & Data Visualization | 03 - Mobile/Flutter/Flutter - Charts, Dashboards & Data Visualization.md
+- [ ] T445 | deep-dive | n8n - Scheduled Reports, PDFs & Email Digests | 08 - Automation/n8n/n8n - Scheduled Reports, PDFs & Email Digests.md
+- [ ] T446 | deep-dive | Cloudflare - Workers AI & AI Gateway | 07 - DevOps & Infrastructure/Cloudflare/Cloudflare - Workers AI & AI Gateway.md
+- [ ] T447 | deep-dive | Docker - Debugging & Troubleshooting Containers | 07 - DevOps & Infrastructure/Docker/Docker - Debugging & Troubleshooting Containers.md
+- [ ] T448 | deep-dive | LLM APIs & SDKs - Vision, PDFs & Multimodal Inputs | 13 - AI Engineering/LLM APIs & SDKs/LLM APIs & SDKs - Vision, PDFs & Multimodal Inputs.md
+- [ ] T449 | deep-dive | Model Context Protocol - Testing, Debugging & Observability for MCP Servers | 13 - AI Engineering/Model Context Protocol/Model Context Protocol - Testing, Debugging & Observability for MCP Servers.md
+- [ ] T450 | deep-dive | LangChain & LangGraph - Deploying LangGraph Agents in Production | 13 - AI Engineering/LangChain & LangGraph/LangChain & LangGraph - Deploying LangGraph Agents in Production.md
+- [ ] T451 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | -
+- [ ] T452 | replenish | Next 12 tasks per CLAUDE.md §9 | -

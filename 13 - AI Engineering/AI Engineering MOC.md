@@ -6,7 +6,7 @@ domain: ai-engineering
 tags: [domain/ai-engineering, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-12-25
+updated: 2026-12-26
 version_checked: "n/a"
 parent: "[[00 - Home]]"
 ---
@@ -29,6 +29,7 @@ parent: "[[00 - Home]]"
   - [[RAG - Document Ingestion & PDF Parsing Pipelines]]
   - [[RAG - Evaluation & Answer Grounding]]
   - [[RAG - Multi-Tenant Knowledge Bases & Access Control]]
+  - [[RAG - Incremental Sync, Re-Indexing & Knowledge Freshness]]
 - [[AI Agents]] — workflows vs agents, tool loops, harness, lethal trifecta
   - [[AI Agents - Tool Calling & Agent Loops]]
   - [[AI Agents - Memory & Context Engineering]]

@@ -6,7 +6,7 @@ domain: ai-engineering
 tags: [domain/ai-engineering, type/overview, topic/rag]
 status: draft
 created: 2026-10-04
-updated: 2026-11-28
+updated: 2026-12-26
 version_checked: "n/a — pattern; pgvector 0.8.x referenced — 2026-10"
 parent: "[[AI Engineering MOC]]"
 related: ["[[LLM Fundamentals]]", "[[Vector Databases]]", "[[PostgreSQL]]", "[[AI Agents]]", "[[Prompt Engineering]]"]
@@ -173,6 +173,7 @@ rag/
 - [[RAG - Document Ingestion & PDF Parsing Pipelines]] — parser routing (pypdf/Docling/Marker/OCR/vision LLM), idempotent upserts, ACL + deletion propagation
 - [[RAG - Evaluation & Answer Grounding]] — retrieval vs generation metrics, golden sets with unanswerable + cross-tenant probes, citation checks in code, claim-level faithfulness judges
 - [[RAG - Multi-Tenant Knowledge Bases & Access Control]] — isolation models, document ACLs inherited by chunks, RLS in vector queries, public bot path
+- [[RAG - Incremental Sync, Re-Indexing & Knowledge Freshness]] — change feeds + reconcile, cursor-after-commit, chunk-level diff, ACL re-sync, embedding model migration
 
 ## Related
 - [[LLM Fundamentals]] — embeddings, context windows

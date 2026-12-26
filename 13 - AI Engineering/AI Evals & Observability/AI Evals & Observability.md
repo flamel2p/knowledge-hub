@@ -6,8 +6,8 @@ domain: ai-engineering
 tags: [domain/ai-engineering, type/overview, topic/evals, topic/observability, topic/llm]
 status: draft
 created: 2026-10-13
-updated: 2026-11-23
-version_checked: "Langfuse (ClickHouse-owned, MIT) · OTel GenAI semconv (development) — 2026-10"
+updated: 2026-12-26
+version_checked: "Langfuse v4 (ClickHouse-owned, MIT) · OTel GenAI semconv still development (own repo since 2026-06) — re-checked 2026-12"
 parent: "[[AI Engineering MOC]]"
 related: ["[[LLM Fundamentals]]", "[[RAG]]", "[[AI Agents]]", "[[Prompt Engineering]]", "[[LangChain & LangGraph - Multi-Agent Systems & LangSmith]]", "[[Testing Strategy]]"]
 ---
@@ -154,10 +154,11 @@ npx promptfoo eval -c evals/promptfooconfig.yaml && npx promptfoo view
 |---|---|---|
 | OpenAI Evals open-sourced | 2023-03 | Early public eval framework |
 | RAGAS / DeepEval / promptfoo mature | 2023–2025 | Standard metrics and CLI eval workflows |
-| OpenTelemetry GenAI semantic conventions | 2024– (development) | Vendor-neutral `gen_ai.*` span attributes. Names may still change |
+| OpenTelemetry GenAI semantic conventions | 2024– (development) | Vendor-neutral `gen_ai.*` span attributes. Moved to a dedicated `semantic-conventions-genai` repo (2026-06, after semconv v1.42.0); still "Status: Development" with no stabilization timeline. Names may still change |
 | Langfuse v3 | 2024-12 | ClickHouse-backed architecture for scale (self-host needs ClickHouse) |
 | **ClickHouse acquires Langfuse** | 2026-01-16 | Core stays MIT open source. Langfuse Cloud continues |
 | Helicone acquired by Mintlify (reported) | 2026-03 | Consolidation in LLM observability vendors |
+| Langfuse v4 | 2026 (month unverified) | Simplified self-host architecture for scale; vendor claims queries up to 165× faster. Later: Langfuse AI Gateway launched. Re-check self-host upgrade notes before moving from v3 |
 
 > [!warning] Unverified — check before relying on this
 > OTel GenAI convention stability and vendor feature sets change quickly. Check https://opentelemetry.io/docs/specs/semconv/gen-ai/ and each vendor's docs before committing.
