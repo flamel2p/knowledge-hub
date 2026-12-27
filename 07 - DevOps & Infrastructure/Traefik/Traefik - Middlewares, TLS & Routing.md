@@ -201,6 +201,7 @@ http:
 - [[Traefik - Plugins, Geo-Blocking & Bot Filtering]] — plugins and geo/bot filtering
 - [[Traefik - Rate Limiting, ForwardAuth & Multi-Tenant Routing]] — deeper rate limiting, ForwardAuth and tenant routing
 - [[Traefik - Observability & Troubleshooting]] — debugging routers, access logs and certificate failures
+- [[Traefik - Load Balancing, Sticky Sessions & Canary Releases]] — service-level balancing, router priority vs weighted canaries
 - [[Coolify]] — generates routers, hosts the dynamic config folder
 - [[Cloudflare]] — DNS-01, real-IP headers, edge rate limiting
 - [[Docker]] — label-based configuration
