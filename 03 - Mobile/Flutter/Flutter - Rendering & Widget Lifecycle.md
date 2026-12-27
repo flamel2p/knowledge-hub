@@ -6,8 +6,8 @@ domain: mobile
 tags: [domain/mobile, type/deep-dive, topic/flutter, topic/rendering, lang/dart]
 status: draft
 created: 2026-10-08
-updated: 2026-10-08
-version_checked: "Flutter 3.47 — 2026-10"
+updated: 2026-12-27
+version_checked: "Flutter 3.50 (3.50.1 2026-11-20 per changelog) · 3.47 previous — re-checked 2026-12-27"
 parent: "[[Flutter]]"
 related: ["[[Flutter - Interview Questions]]", "[[Flutter - Performance & DevTools]]", "[[Flutter - State Management]]", "[[Dart - Async, Streams & Isolates]]"]
 ---
@@ -90,7 +90,7 @@ flowchart LR
 ### Painting & layers
 - `paint(context, offset)` records into a `PictureLayer`. Widgets like `Opacity`, `ClipRRect`, `Transform`, `ShaderMask` and `BackdropFilter` may push new layers or `saveLayer` operations (costly on the raster thread).
 - `RepaintBoundary` gives a subtree its own layer, so its repaints don't repaint siblings. Good for frequently animating parts, bad if overused (memory, compositing cost).
-- **Impeller** (default on iOS and modern Android) precompiles shaders at build time, which removes Skia's first-run shader jank. Platform views (maps, webviews) still add compositing overhead.
+- **Impeller** (default on iOS, Android and, since 3.47, desktop) precompiles shaders at build time, which removes Skia's first-run shader jank. Platform views (maps, webviews) still add compositing overhead.
 
 ## Practical Usage
 
@@ -179,7 +179,13 @@ Row(children: [const Icon(Icons.store), Expanded(child: Text(longName, overflow:
 | 3.10 (2023) | Impeller default on iOS |
 | 3.27 (2024-12) | Impeller default on Android (Vulkan, with OpenGL fallback) |
 | 3.29 (2025) | Web HTML renderer removed (CanvasKit/Skwasm only) |
-| 3.3x–3.47 | Ongoing Impeller and platform-view improvements. Core build/layout/paint model unchanged |
+| 3.3x–3.41 | Ongoing Impeller and platform-view improvements. Core build/layout/paint model unchanged |
+| 3.44 (2026) | Skia backend removed on Android 10+, so Impeller Vulkan is the only renderer there (third-party report, confirm in the 3.44 notes) |
+| 3.47 (2026) | Impeller default on macOS, Windows and Linux |
+| 3.50 (2026-11) | Current stable (3.50.1 hotfix). More Impeller work. Build/layout/paint model unchanged |
+
+> [!warning] Unverified — check before relying on this
+> The 3.44 Android Skia removal comes from a third-party article, the 3.47 desktop default from search summaries of the 3.47 notes, and the 3.50.1 date from a changelog mirror. Confirm in the official release notes.
 
 ## Critical Issues & Gotchas
 > [!danger] Side effects in `build`

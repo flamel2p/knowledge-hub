@@ -6,8 +6,8 @@ domain: languages
 tags: [domain/languages, type/deep-dive, topic/rust, topic/memory-safety, lang/rust]
 status: draft
 created: 2026-10-14
-updated: 2026-10-14
-version_checked: "Rust 1.96.x · edition 2024 — 2026-10"
+updated: 2026-12-27
+version_checked: "Rust 1.100 (2026-11-12) · edition 2024 — re-checked 2026-12-27 (1.101 due ~2026-12-24 by cadence, not confirmed)"
 parent: "[[Rust]]"
 related: ["[[Go - Concurrency]]", "[[Swift]]", "[[Dart - VM, Compilation & Garbage Collection]]", "[[Data Structures]]"]
 ---
@@ -181,6 +181,8 @@ std::thread::scope(|s| {
 | 1.63 (2022) | `std::thread::scope` (scoped threads) |
 | 1.70 / 1.80 | `OnceLock` / `LazyLock` in std |
 | **2024 edition** (1.85, 2025-02) | `impl Trait` in return position captures all in-scope lifetimes by default (`use<..>` bounds to opt out), `if let` temporaries dropped before `else`, tail-expression temporary scope changes. Run `cargo fix --edition` and review drop-order-sensitive code (locks in `if let`) |
+| 1.98 / 1.99 (2026-08 / 2026-10) | No ownership-model changes. 1.98.1 fixed a vtable miscompilation |
+| **1.100** (2026-11-12) | Never type `!` stable in any type position (`Result<T, !>`). `DropGuard` helper in std runs a closure when the value goes out of scope (RAII cleanup without a custom `Drop` type) |
 | Polonius (in development) | Next-generation borrow checker accepting more valid programs |
 
 ## Critical Issues & Gotchas
