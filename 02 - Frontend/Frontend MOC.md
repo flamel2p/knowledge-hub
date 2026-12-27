@@ -42,6 +42,7 @@ parent: "[[00 - Home]]"
   - [[Next.js - Cache Components Adoption & Migration]]
   - [[Next.js - UI Component Library with shadcn-ui & Storybook]]
   - [[Next.js - AI Chat UIs with the Vercel AI SDK]]
+  - [[Next.js - Complex Forms with React Hook Form, Zod & Multi-Step Wizards]]
 - [[Astro]] — zero-JS-by-default islands framework for content sites; Content Layer, server islands; Cloudflare-owned since 2026-01
   - [[Astro - Islands & Content Layer]]
   - [[Astro - Content Sites, SEO & Cloudflare Deployment]]

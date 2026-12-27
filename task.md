@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2026-12-25 (T436)
+Last run: 2026-12-27 (T441)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -545,7 +545,22 @@ Last run: 2026-12-25 (T436)
 - [x] T434 | deep-dive | Coolify - API, Webhooks & GitOps Automation | 07 - DevOps & Infrastructure/Coolify/Coolify - API, Webhooks & GitOps Automation.md | ✅ 2026-12-25
 - [x] T435 | deep-dive | Cloudflare - WAF Custom Rules & DDoS Protection | 07 - DevOps & Infrastructure/Cloudflare/Cloudflare - WAF Custom Rules & DDoS Protection.md | ✅ 2026-12-25
 - [x] T436 | deep-dive | AI Agents - Browser & Computer-Use Agents | 13 - AI Engineering/AI Agents/AI Agents - Browser & Computer-Use Agents.md | ✅ 2026-12-25
-- [ ] T437 | deep-dive | RAG - Incremental Sync, Re-Indexing & Knowledge Freshness | 13 - AI Engineering/RAG/RAG - Incremental Sync, Re-Indexing & Knowledge Freshness.md
-- [ ] T438 | deep-dive | Traefik - Load Balancing, Sticky Sessions & Canary Releases | 07 - DevOps & Infrastructure/Traefik/Traefik - Load Balancing, Sticky Sessions & Canary Releases.md
-- [ ] T439 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | -
-- [ ] T440 | replenish | Next 12 tasks per CLAUDE.md §9 | -
+- [x] T437 | deep-dive | RAG - Incremental Sync, Re-Indexing & Knowledge Freshness | 13 - AI Engineering/RAG/RAG - Incremental Sync, Re-Indexing & Knowledge Freshness.md | ✅ 2026-12-27
+- [x] T438 | deep-dive | Traefik - Load Balancing, Sticky Sessions & Canary Releases | 07 - DevOps & Infrastructure/Traefik/Traefik - Load Balancing, Sticky Sessions & Canary Releases.md | ✅ 2026-12-27
+- [x] T439 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | - | ✅ 2026-12-27
+- [x] T440 | replenish | Next 12 tasks per CLAUDE.md §9 | - | ✅ 2026-12-27
+
+### Wave 31 — RHF forms & wizards, Flutter codegen, PostgREST, autovacuum, Redis clients, n8n database workflows, Workers AI, reasoning models, online evals, serving fine-tunes
+
+- [x] T441 | deep-dive | Next.js - Complex Forms with React Hook Form, Zod & Multi-Step Wizards | 02 - Frontend/Next.js/Next.js - Complex Forms with React Hook Form, Zod & Multi-Step Wizards.md | ✅ 2026-12-27
+- [ ] T442 | deep-dive | Flutter - Code Generation with Freezed, json_serializable & build_runner | 03 - Mobile/Flutter/Flutter - Code Generation with Freezed, json_serializable & build_runner.md
+- [ ] T443 | deep-dive | Supabase - PostgREST Data API, Embedding & Pagination | 04 - Backend/Supabase/Supabase - PostgREST Data API, Embedding & Pagination.md
+- [ ] T444 | deep-dive | PostgreSQL - Vacuum, Bloat & Autovacuum Tuning | 05 - Databases/PostgreSQL/PostgreSQL - Vacuum, Bloat & Autovacuum Tuning.md
+- [ ] T445 | deep-dive | Redis - Client Connections, Pooling & Failover Handling in Node.js | 05 - Databases/Redis/Redis - Client Connections, Pooling & Failover Handling in Node.js.md
+- [ ] T446 | deep-dive | n8n - Postgres & Supabase Database Workflows | 08 - Automation/n8n/n8n - Postgres & Supabase Database Workflows.md
+- [ ] T447 | deep-dive | Cloudflare - Workers AI & AI Gateway | 07 - DevOps & Infrastructure/Cloudflare/Cloudflare - Workers AI & AI Gateway.md
+- [ ] T448 | deep-dive | LLM Fundamentals - Reasoning Models & Thinking Budgets | 13 - AI Engineering/LLM Fundamentals/LLM Fundamentals - Reasoning Models & Thinking Budgets.md
+- [ ] T449 | deep-dive | AI Evals & Observability - Online Evals, User Feedback & A-B Tests | 13 - AI Engineering/AI Evals & Observability/AI Evals & Observability - Online Evals, User Feedback & A-B Tests.md
+- [ ] T450 | deep-dive | Fine-tuning LLMs - Evaluating & Serving Fine-Tuned Models | 13 - AI Engineering/Fine-tuning LLMs/Fine-tuning LLMs - Evaluating & Serving Fine-Tuned Models.md
+- [ ] T451 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | -
+- [ ] T452 | replenish | Next 12 tasks per CLAUDE.md §9 | -

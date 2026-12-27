@@ -6,8 +6,8 @@ domain: databases
 tags: [domain/databases, type/reference, topic/redis, topic/interview]
 status: draft
 created: 2026-10-13
-updated: 2026-10-14
-version_checked: "Redis 8.10 — 2026-10"
+updated: 2026-12-27
+version_checked: "Redis 8.12.x GA (8.12.2 on 2026-12-08) · 8.10 previous — re-checked 2026-12-27"
 parent: "[[Redis]]"
 related: ["[[Redis - Persistence & High Availability]]", "[[Redis - Data Structures & Patterns]]", "[[System Design - Interview Questions]]", "[[Backend Interview Questions]]"]
 ---
@@ -94,6 +94,7 @@ export async function getCached<T>(key: string, ttlSec: number, load: () => Prom
 
 - **Close with**: "I monitor `used_memory`, `evicted_keys`, `connected_clients`, replication lag and `aof_last_bgrewrite_status`, and I test restores, not just backups."
 - **Licensing aside** (if asked about alternatives): Redis 8 is tri-licensed including AGPLv3. **Valkey** (Linux Foundation fork) is the BSD drop-in many clouds moved to. See [[Redis]].
+- **Current version** (if asked what's new): 8.12 (GA, 8.12.2 on 2026-12-08) adds opt-in 8-bit scalar quantization (SQ8) for HNSW vector indexes, cuts sorted-set memory (54–63% for 13-byte members per Redis), and moves roaring bitmaps into core.
 - **Trap**: "Redis is in-memory so it isn't durable" (AOF exists), or the opposite: treating Redis with async replication as a durable system of record for money.
 - Deep dive: [[Redis - Persistence & High Availability]] · [[Redis - Data Structures & Patterns]] · [[n8n - Queue Mode & Scaling]]
 

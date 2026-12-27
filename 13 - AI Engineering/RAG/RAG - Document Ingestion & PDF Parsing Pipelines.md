@@ -187,6 +187,7 @@ db.insert_chunks(chunks)                          # ❌ re-sync duplicates every
 - [[LLM APIs & SDKs - Structured Outputs & Tool Schemas]] — field extraction from parsed documents
 - [[Supabase - Edge Functions, Cron & Queues]] — ingestion job queue
 - [[n8n]] — source triggers and orchestration
+- [[RAG - Incremental Sync, Re-Indexing & Knowledge Freshness]] — keeping the index in sync after first ingestion
 
 ## References
 - https://arxiv.org/pdf/2501.17887 (Docling technical report)
