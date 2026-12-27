@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2026-12-27 (T440)
+Last run: 2026-12-27 (T441)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -550,9 +550,9 @@ Last run: 2026-12-27 (T440)
 - [x] T439 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | - | ✅ 2026-12-27
 - [x] T440 | replenish | Next 12 tasks per CLAUDE.md §9 | - | ✅ 2026-12-27
 
-### Wave 31 — forms & optimistic UI, Flutter codegen, PostgREST, autovacuum, Redis clients, n8n database workflows, Workers AI, reasoning models, online evals, serving fine-tunes
+### Wave 31 — RHF forms & wizards, Flutter codegen, PostgREST, autovacuum, Redis clients, n8n database workflows, Workers AI, reasoning models, online evals, serving fine-tunes
 
-- [ ] T441 | deep-dive | Next.js - Forms, Validation & Optimistic UI | 02 - Frontend/Next.js/Next.js - Forms, Validation & Optimistic UI.md
+- [x] T441 | deep-dive | Next.js - Complex Forms with React Hook Form, Zod & Multi-Step Wizards | 02 - Frontend/Next.js/Next.js - Complex Forms with React Hook Form, Zod & Multi-Step Wizards.md | ✅ 2026-12-27
 - [ ] T442 | deep-dive | Flutter - Code Generation with Freezed, json_serializable & build_runner | 03 - Mobile/Flutter/Flutter - Code Generation with Freezed, json_serializable & build_runner.md
 - [ ] T443 | deep-dive | Supabase - PostgREST Data API, Embedding & Pagination | 04 - Backend/Supabase/Supabase - PostgREST Data API, Embedding & Pagination.md
 - [ ] T444 | deep-dive | PostgreSQL - Vacuum, Bloat & Autovacuum Tuning | 05 - Databases/PostgreSQL/PostgreSQL - Vacuum, Bloat & Autovacuum Tuning.md

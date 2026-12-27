@@ -197,6 +197,7 @@ export async function deleteItem(id: string) { 'use server'; await db.delete(id)
 - [[TypeScript - Runtime Validation with Zod & Type-Safe APIs]] — shared schemas and field errors
 - [[Next.js - Caching]] — `updateTag` / `revalidatePath` after mutations
 - [[REST API - Webhooks & Idempotency]] — idempotency keys
+- [[Next.js - Complex Forms with React Hook Form, Zod & Multi-Step Wizards]] — when to switch to React Hook Form: dynamic rows, wizards, live validation
 
 ## References
 - https://react.dev/reference/react/useActionState
