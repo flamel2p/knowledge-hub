@@ -6,7 +6,7 @@ domain: backend
 tags: [domain/backend, type/deep-dive, topic/supabase, topic/webhooks, topic/integration, lang/sql]
 status: draft
 created: 2026-11-14
-updated: 2026-12-17
+updated: 2026-12-28
 version_checked: "Supabase Cloud (Database Webhooks, pg_net 0.x, pgmq Queues, Vault) — 2026-11"
 parent: "[[Supabase]]"
 related: ["[[Supabase - Edge Functions, Cron & Queues]]", "[[Supabase - Database Functions, Triggers & RPC]]", "[[REST API - Webhooks & Idempotency]]", "[[n8n]]", "[[System Design - Event-Driven Architecture & Outbox Pattern]]", "[[PostgreSQL - Logical Replication & Change Data Capture]]"]
@@ -182,6 +182,7 @@ for (const m of msgs ?? []) {
 - [[REST API - Webhooks & Idempotency]] — signing, retries and dedupe on both ends
 - [[System Design - Event-Driven Architecture & Outbox Pattern]] — the outbox design
 - [[n8n]] — common webhook consumer
+- [[n8n - Postgres & Supabase Database Workflows]] — the n8n side of DB→n8n: Postgres node, pgmq polling consumer, scoped roles
 
 ## References
 - https://supabase.com/docs/guides/database/webhooks

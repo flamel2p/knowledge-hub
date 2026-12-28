@@ -37,6 +37,7 @@ parent: "[[00 - Home]]"
   - [[Supabase - Building a Shared Inbox with Realtime & Assignments]]
   - [[Supabase - Vault, Secrets & Encrypted Columns]]
   - [[Supabase - Observability, Logs & Log Drains]]
+  - [[Supabase - PostgREST Data API, Embedding & Pagination]]
 - [[Node.js]] — V8 + libuv runtime; 24 LTS, 26 → LTS Oct 2026, yearly majors from 27; npm supply-chain risk
   - [[Node.js - Performance & Diagnostics]]
   - [[Node.js - Streams & Backpressure]]

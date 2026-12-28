@@ -27,6 +27,7 @@ parent: "[[00 - Home]]"
   - [[Redis - Memory Management & Eviction Tuning]]
   - [[Redis - Observability, Slow Log & Latency Troubleshooting]]
   - [[Redis - Search, JSON & Vector Sets in Redis 8]]
+  - [[Redis - Client Connections, Pooling & Failover Handling in Node.js]]
 - [[Valkey]] — BSD-3 Linux Foundation fork of Redis 7.2: RESP-compatible, 9.x I/O threading, hash-field TTL, atomic slot migration
   - [[Valkey - Redis to Valkey Migration Runbook]]
 - [[PostgreSQL]] — relational system of record: MVCC, indexes, RLS, pgvector, 18 async I/O
@@ -48,6 +49,7 @@ parent: "[[00 - Home]]"
   - [[PostgreSQL - Geospatial with PostGIS for Delivery & Outlets]]
   - [[PostgreSQL - Time-Series Data with Partitioning & BRIN]]
   - [[PostgreSQL - Primary Keys, UUIDv7 & Sequences]]
+  - [[PostgreSQL - Vacuum, Bloat & Autovacuum Tuning]]
 - [[MySQL]] — InnoDB OLTP workhorse; 8.4 & 9.7 LTS, 8.0 EOL 2026-04, Oracle stewardship risk, Vitess sharding
   - [[MySQL - InnoDB Internals & Tuning]]
 - [[NoSQL]] — key-value/document/wide-column/graph families, CAP/PACELC, query-first modeling, MongoBleed, relicensing

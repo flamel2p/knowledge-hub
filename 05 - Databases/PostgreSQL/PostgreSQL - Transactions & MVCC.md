@@ -6,7 +6,7 @@ domain: databases
 tags: [domain/databases, type/deep-dive, topic/postgresql, topic/transactions]
 status: draft
 created: 2026-10-05
-updated: 2026-11-17
+updated: 2026-12-28
 version_checked: "PostgreSQL 18.6 · 19 RC1 (GA 2026-11-19) — re-checked 2026-10-28"
 parent: "[[PostgreSQL]]"
 related: ["[[PostgreSQL - Indexing]]", "[[PostgreSQL - Query Planning & EXPLAIN]]", "[[Supabase]]", "[[Redis]]"]
@@ -179,6 +179,7 @@ ALTER TABLE messages SET (autovacuum_vacuum_scale_factor = 0.02, autovacuum_vacu
 - [[PostgreSQL - Query Planning & EXPLAIN]]
 - [[Supabase]] — pooler modes and transaction scope
 - [[Redis]] — complement for locks/queues where Postgres contention is too high
+- [[PostgreSQL - Vacuum, Bloat & Autovacuum Tuning]] — operational side of VACUUM: autovacuum tuning, bloat checks, xmin-horizon blockers
 
 ## References
 - Concurrency control: https://www.postgresql.org/docs/current/mvcc.html

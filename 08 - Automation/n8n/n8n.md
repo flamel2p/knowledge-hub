@@ -6,7 +6,7 @@ domain: automation
 tags: [domain/automation, type/overview, topic/n8n]
 status: draft
 created: 2026-10-03
-updated: 2026-12-25
+updated: 2026-12-28
 version_checked: "2.46.x–2.47.x stable (sources conflict: docs snapshot 2.47.4 vs changelog 2.46.7 stable / 2.47.3 beta) — re-checked 2026-11-23"
 parent: "[[Automation MOC]]"
 related: ["[[Redis]]", "[[PostgreSQL]]", "[[Docker]]", "[[Coolify]]", "[[Windmill]]", "[[AI Agents]]"]
@@ -200,6 +200,7 @@ N8N_PROXY_HOPS=1                       # behind Traefik/Cloudflare
 - [[n8n - WhatsApp Commerce with Catalogs, Orders & Payments]] — catalog sync, product list messages, order webhooks, server-side validation, payment links
 - [[n8n - Telegram Bots & Internal Notifications]] — staff groups with topics, alerts/approvals, inline buttons, allow-lists, rate limits, escaping
 - [[n8n - Marketplace Integrations with Shopee, Lazada & TikTok Shop]] — HMAC signing, race-safe token refresh, idempotent order sync, atomic stock reservation, settlement clearing, MyInvois
+- [[n8n - Postgres & Supabase Database Workflows]] — Postgres vs Supabase node vs PostgREST/RPC, least-privilege role vs service_role, $1 params vs SQL injection, ON CONFLICT + keyset paging, LISTEN loses events
 
 ## Related
 - [[Redis]] — queue-mode broker

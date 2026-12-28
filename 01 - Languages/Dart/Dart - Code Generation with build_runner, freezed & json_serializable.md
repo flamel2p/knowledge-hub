@@ -6,7 +6,7 @@ domain: languages
 tags: [domain/languages, type/deep-dive, topic/dart, topic/codegen, lang/dart]
 status: draft
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-12-28
 version_checked: "Dart 3.13 · freezed 3.x (abstract/sealed required, when/map removed; 3.2.5 analyzer cap reported) · build_runner 2.15–2.16 · macros cancelled 2025-01 — 2026-11"
 parent: "[[Dart]]"
 related: ["[[Dart - Type System, Null Safety & Mixins]]", "[[Flutter - State Management]]", "[[Flutter - Offline Storage & Sync]]", "[[Supabase]]", "[[TypeScript - Runtime Validation with Zod & Type-Safe APIs]]", "[[Git - Monorepo Workflows with pnpm & Turborepo]]"]
@@ -192,6 +192,7 @@ final double total;                    // ❌ money as double → RM 0.1 + 0.2 e
 - [[Flutter - Offline Storage & Sync]] — drift codegen for local databases
 - [[Supabase]] — snake_case schemas and generated types
 - [[TypeScript - Runtime Validation with Zod & Type-Safe APIs]] — the web-side equivalent of typed boundaries
+- [[Flutter - Code Generation with Freezed, json_serializable & build_runner]] — app-side workflow: Supabase row/insert models, build.yaml scoping, commit vs gitignore, build speed
 
 ## References
 - https://pub.dev/packages/freezed/changelog
