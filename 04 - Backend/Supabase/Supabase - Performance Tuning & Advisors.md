@@ -6,7 +6,7 @@ domain: backend
 tags: [domain/backend, type/deep-dive, topic/supabase, topic/performance, lang/sql]
 status: draft
 created: 2026-11-06
-updated: 2026-11-16
+updated: 2026-12-28
 version_checked: "Supabase platform (advisors/splinter lints, index_advisor, Query Performance) · compute/IO limits not re-checked — 2026-11"
 parent: "[[Supabase]]"
 related: ["[[Supabase - Row Level Security]]", "[[PostgreSQL - Query Planning & EXPLAIN]]", "[[PostgreSQL - Indexing]]", "[[PostgreSQL - Connection Pooling with Supavisor & PgBouncer]]", "[[Supabase - Database Functions, Triggers & RPC]]", "[[Supabase - Realtime, Presence & Broadcast]]"]
@@ -165,6 +165,7 @@ create policy p on orders using (tenant_id in (select tenant_id from memberships
 - [[PostgreSQL - Indexing]] — composite, partial and covering indexes
 - [[PostgreSQL - Connection Pooling with Supavisor & PgBouncer]] — connection limits and pool sizing
 - [[Supabase - Database Functions, Triggers & RPC]] — moving chatty access into RPCs
+- [[Supabase - PostgREST Data API, Embedding & Pagination]] — lean PostgREST queries in full: embeds, keyset pagination, count cost, db-max-rows
 
 ## References
 - https://supabase.com/docs/guides/database/database-advisors
