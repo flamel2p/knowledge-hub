@@ -6,7 +6,7 @@ domain: databases
 tags: [domain/databases, type/overview, topic/postgresql]
 status: draft
 created: 2026-10-03
-updated: 2026-12-22
+updated: 2026-12-29
 version_checked: "19.0 GA 2026-11-19 (official) · 18.7 (2026-11-12) · 14 EOL (final 14.25) — re-checked 2026-11-23"
 parent: "[[Databases MOC]]"
 related: ["[[Supabase]]", "[[Redis]]", "[[MySQL]]", "[[Vector Databases]]", "[[n8n]]"]
@@ -203,6 +203,7 @@ shared_preload_libraries = 'pg_stat_statements'
 - [[PostgreSQL - Geospatial with PostGIS for Delivery & Outlets]] — geography points, KNN nearest outlets, ST_DWithin, delivery zone polygons, RPCs, location privacy
 - [[PostgreSQL - Time-Series Data with Partitioning & BRIN]] — time partitions, BRIN, partition automation, retention by drop, rollups
 - [[PostgreSQL - Primary Keys, UUIDv7 & Sequences]] — uuidv7 vs bigint identity vs v4, B-tree/WAL locality, sequence gaps and setval, int4 overflow, gapless invoice counters
+- [[PostgreSQL - Vacuum, Bloat & Autovacuum Tuning]] — thresholds, per-table tuning, xmin blockers, wraparound
 
 ## Related
 - [[Supabase]] — managed Postgres + Auth + RLS-first APIs
