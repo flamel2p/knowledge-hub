@@ -6,7 +6,7 @@ domain: databases
 tags: [domain/databases, type/deep-dive, topic/postgresql, topic/connection-pooling, topic/supabase]
 status: draft
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-12-29
 version_checked: "PgBouncer 1.25.x (CVE-2025-12819 fix; prepared statements on by default, max_prepared_statements=200) · Supavisor 6543/5432 — 2026-11"
 parent: "[[PostgreSQL]]"
 related: ["[[Supabase]]", "[[PostgreSQL - Transactions & MVCC]]", "[[Node.js - Performance & Diagnostics]]", "[[n8n - Queue Mode & Scaling]]", "[[Supabase - Edge Functions, Cron & Queues]]", "[[Next.js - Self-Hosting, Standalone Builds & ISR on Coolify]]"]
@@ -180,6 +180,7 @@ psql -p 6432 -U pgbouncer pgbouncer -c "SHOW POOLS;"   # cl_waiting > 0 = pool t
 - [[Node.js - Performance & Diagnostics]] — app-side pool sizing
 - [[n8n - Queue Mode & Scaling]] — worker counts and DB pool sizing
 - [[Supabase - Edge Functions, Cron & Queues]] — serverless connection patterns
+- [[n8n - Postgres & Supabase Database Workflows]]
 
 ## References
 - https://www.pgbouncer.org/config.html
