@@ -27,6 +27,7 @@ parent: "[[00 - Home]]"
   - [[Redis - Memory Management & Eviction Tuning]]
   - [[Redis - Observability, Slow Log & Latency Troubleshooting]]
   - [[Redis - Search, JSON & Vector Sets in Redis 8]]
+  - [[Redis - Client Connections, Pooling & Failover Handling in Node.js]]
 - [[Valkey]] — BSD-3 Linux Foundation fork of Redis 7.2: RESP-compatible, 9.x I/O threading, hash-field TTL, atomic slot migration
   - [[Valkey - Redis to Valkey Migration Runbook]]
 - [[PostgreSQL]] — relational system of record: MVCC, indexes, RLS, pgvector, 18 async I/O
