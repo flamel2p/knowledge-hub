@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2026-12-29 (T442)
+Last run: 2026-12-29 (T443)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -554,7 +554,7 @@ Last run: 2026-12-29 (T442)
 
 - [x] T441 | deep-dive | Next.js - Complex Forms with React Hook Form, Zod & Multi-Step Wizards | 02 - Frontend/Next.js/Next.js - Complex Forms with React Hook Form, Zod & Multi-Step Wizards.md | ✅ 2026-12-27
 - [x] T442 | deep-dive | Flutter - Code Generation with Freezed, json_serializable & build_runner | 03 - Mobile/Flutter/Flutter - Code Generation with Freezed, json_serializable & build_runner.md | ✅ 2026-12-29
-- [ ] T443 | deep-dive | Supabase - PostgREST Data API, Embedding & Pagination | 04 - Backend/Supabase/Supabase - PostgREST Data API, Embedding & Pagination.md
+- [x] T443 | deep-dive | Supabase - PostgREST Data API, Embedding & Pagination | 04 - Backend/Supabase/Supabase - PostgREST Data API, Embedding & Pagination.md | ✅ 2026-12-29
 - [ ] T444 | deep-dive | PostgreSQL - Vacuum, Bloat & Autovacuum Tuning | 05 - Databases/PostgreSQL/PostgreSQL - Vacuum, Bloat & Autovacuum Tuning.md
 - [ ] T445 | deep-dive | Redis - Client Connections, Pooling & Failover Handling in Node.js | 05 - Databases/Redis/Redis - Client Connections, Pooling & Failover Handling in Node.js.md
 - [ ] T446 | deep-dive | n8n - Postgres & Supabase Database Workflows | 08 - Automation/n8n/n8n - Postgres & Supabase Database Workflows.md
