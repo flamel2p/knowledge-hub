@@ -6,8 +6,8 @@ domain: backend
 tags: [domain/backend, type/deep-dive, topic/supabase, topic/postgrest, topic/pagination]
 status: draft
 created: 2026-12-29
-updated: 2026-12-29
-version_checked: "PostgREST 18.0 upstream (2026-12-25) · Supabase hosted announced on v14.x (check your project) · explicit grants enforced 2026-10-30 — checked 2026-12-29"
+updated: 2026-12-30
+version_checked: "PostgREST 18.0 upstream (2026-12-25) · Supabase hosted announced on v14.x (check your project) · self-hosted compose ships v14.18 · checked 2026-12-30"
 parent: "[[Supabase]]"
 related: ["[[Supabase - Row Level Security]]", "[[Supabase - Performance Tuning & Advisors]]", "[[PostgreSQL - Indexing]]"]
 ---
@@ -42,7 +42,7 @@ notify pgrst, 'reload schema';
 ```
 
 ## Practical Usage
-New tables need explicit grants (rolled to all existing projects from 2026-10-30; existing tables keep theirs):
+New `public` tables need explicit grants (default on new projects from 2026-05-30, announced for all existing projects on 2026-10-30; existing tables keep theirs):
 
 ```sql
 create table public.orders (
@@ -83,7 +83,7 @@ const { data, error } = await supabase
 ```ts
 const { data, count } = await supabase
   .from('orders')
-  .select('id, total_sen', { count: 'estimated' })
+  .select('id, total_sen', { count: 'exact' }) // the only mode enabled by default on v18
   .order('id')
   .range(0, 49);
 ```
@@ -101,7 +101,7 @@ if (cursor) {
 }
 ```
 
-Only interpolate cursor values you have validated (ISO timestamp, UUID): `.or()` takes raw filter syntax. For a true row comparison with an index range scan, move it into an RPC:
+Only interpolate cursor values you have validated (ISO timestamp, UUID): `.or()` takes raw filter syntax. Pass `created_at` back as the returned string; a JS `Date` round trip drops microseconds and can skip rows. For a true row comparison with an index range scan, move it into an RPC:
 
 ```sql
 create function public.orders_page(p_at timestamptz, p_id uuid, p_limit int default 50)
@@ -134,11 +134,11 @@ Keep the two branches: a single `p_at is null or (...)` predicate becomes a filt
 |---|---|---|
 | `exact` | Full count under RLS | Small filtered sets |
 | `planned` | Planner estimate, cheap | Rough totals |
-| `estimated` | Exact below a threshold, then planned | Admin tables |
+| `estimated` | Exact up to `db-max-rows`, then planned | Admin tables |
 
-From PostgREST 18, `planned` and `estimated` are disabled by default (`PGRST130`) unless `db-count-allowed` lists them.
+From PostgREST 18, `planned` and `estimated` return HTTP 400 (`PGRST130`) unless `db-count-allowed` lists them, for example `PGRST_DB_COUNT_ALLOWED="exact, planned, estimated"`. They work by default on v14.
 
-- **Max rows:** hosted projects cap responses at 1000 rows by default (API settings). A larger `.limit()` is silently truncated.
+- **Max rows:** Supabase caps responses at 1000 rows by default (`db-max-rows`; upstream PostgREST has no cap). A larger `.limit()` is silently truncated.
 - **Offset** cost grows linearly: page 2,000 of 50 reads and discards ~100k rows.
 - **Embeds:** index every FK used; RLS policies run on each embedded table too. Wrap `(select auth.uid())` in policies.
 - **Debugging:** `.explain()` needs `db-plan-enabled`; keep it off in production and use `EXPLAIN` in SQL with the role set.
@@ -154,19 +154,20 @@ From PostgREST 18, `planned` and `estimated` are disabled by default (`PGRST130`
 ## Version Notes
 | Version | Change |
 |---|---|
-| PostgREST 12.2 | `max-affected` preference |
+| PostgREST 12.2 | `max-affected` preference (only honoured with `handling=strict`; supabase-js `.maxAffected()` sets both) |
 | PostgREST 13 | JWT `kid` validation |
 | PostgREST 14 | Supabase upgrade announced with no breaking changes; JWT cache, faster schema cache |
-| PostgREST 18.0 (2026-12-25) | Large throughput/latency gains, `db-count-allowed`, removes old JSPath DSL for `jwt-role-claim-key`. **Breaking:** `count=planned`/`estimated` off unless in `db-count-allowed`; `url-use-legacy-target-names` off (filter aliased embeds by alias); PostgreSQL 14 dropped. Do not assume hosted Supabase runs it yet |
+| PostgREST 16.0 (2026-08-07) | `jwt-role-claim-key` moves from JSPath to JSON Path; `url-use-legacy-target-names` added, filtering an aliased embed by table name deprecated; PostgreSQL 13 dropped |
+| PostgREST 18.0 (2026-12-25) | Project benchmark claims ~2.5× throughput; adds `db-count-allowed`; removes the old JSPath syntax. **Breaking:** `count=planned`/`estimated` off unless in `db-count-allowed`; `url-use-legacy-target-names` off (filter aliased embeds by alias); PostgreSQL 14 dropped. Do not assume hosted Supabase runs it yet |
 | Supabase 2026-03/04 | OpenAPI spec no longer served to anon-key requests |
-| Supabase 2026-10-30 | New `public` tables need explicit grants |
+| Supabase 2026-10-30 | Announced date for explicit grants on new `public` tables in all existing projects |
 
 ## Critical Issues & Gotchas
 > [!danger]
 > - **RLS off + grant on = public table.** The publishable key is public by design.
 > - **Silent truncation** at max rows corrupts totals computed client-side; aggregate in SQL.
 > - **Views and `security definer` functions** in exposed schemas can bypass RLS. On definer functions run `revoke execute on function ... from public, anon, authenticated;` (revoking `public` alone leaves the role grants), then grant only the roles that need it.
-> - **Unfiltered `update`/`delete` with `service_role`** hits every row; the secret key bypasses RLS entirely.
+> - **Over-broad `update`/`delete` with the secret key:** it bypasses RLS entirely. Supabase preloads `safeupdate` for the API login role, so a write with **no** filter fails (`21000 … requires a WHERE clause`), but a filter that matches too much still runs. Plain PostgREST has no such guard. Add `.maxAffected(n)`.
 
 ## Related
 - [[Supabase]]
@@ -175,6 +176,8 @@ From PostgREST 18, `planned` and `estimated` are disabled by default (`PGRST130`
 
 ## References
 - https://docs.postgrest.org/en/v14/references/api/resource_embedding.html
+- https://docs.postgrest.org/en/v18/references/api/pagination_count.html
 - https://github.com/PostgREST/postgrest/releases
+- https://github.com/supabase/postgres/tree/develop/migrations/db/migrations
 - https://supabase.com/changelog/45329-breaking-change-tables-not-exposed-to-data-and-graphql-api-automatically
 - https://supabase.com/changelog/41288-data-api-upgrade-to-postgrest-v14
