@@ -6,8 +6,8 @@ domain: mobile
 tags: [domain/mobile, type/deep-dive, topic/flutter, topic/codegen, lang/dart]
 status: draft
 created: 2026-12-29
-updated: 2026-12-29
-version_checked: "freezed 4.0.3 · freezed_annotation 3.1.0 · json_serializable 6.15.2 · json_annotation 4.12.0 · build_runner 2.17.2 (pub.dev, 2026-12-29)"
+updated: 2026-12-30
+version_checked: "freezed 4.0.3 · freezed_annotation 3.1.0 · json_serializable 6.15.2 · json_annotation 4.12.0 · build_runner 2.17.2 (pub.dev, 2026-12-30)"
 parent: "[[Flutter]]"
 related: ["[[Dart - Type System, Null Safety & Mixins]]", "[[Flutter - State Management]]", "[[Flutter - Riverpod 3 Migration & Patterns]]"]
 ---
@@ -34,7 +34,7 @@ related: ["[[Dart - Type System, Null Safety & Mixins]]", "[[Flutter - State Man
 
 ## How It Works
 1. `build_runner` scans the package for inputs matching each builder.
-2. Builders are compiled (AOT by default on recent releases, JIT fallback when `dart:mirrors` is involved).
+2. Builders are compiled (AOT by default since build_runner 2.14, JIT fallback when a builder uses `dart:mirrors`).
 3. The analyzer resolves annotated classes; each builder emits its part file.
 4. A dependency graph is cached, so the next run only rebuilds affected outputs.
 5. `watch` keeps the process alive and rebuilds on save.
@@ -102,7 +102,7 @@ String label(PaymentResult r) => switch (r) {
 };
 ```
 
-Project-wide options in `build.yaml` (snake_case APIs such as [[Supabase]] rows):
+Package-wide options in `build.yaml` (snake_case APIs such as [[Supabase]] rows). The file applies only to the package that contains it; in a multi-package repo each package needs its own:
 
 ```yaml
 targets:
@@ -115,6 +115,7 @@ targets:
           checked: true
 ```
 
+- `field_rename: snake` applies to every JSON class in the package, unions included; override one field with `@JsonKey(name: ...)`.
 - `checked: true` turns a bare cast failure into `CheckedFromJsonException` naming the key.
 - `explicit_to_json: true` makes nested objects call `toJson()` instead of being stored as instances.
 
@@ -158,8 +159,10 @@ targets:
       freezed:
         generate_for: [lib/**/data/*.dart, lib/**/domain/*.dart]
       json_serializable:
-        generate_for: [lib/**/data/*.dart]
+        generate_for: [lib/**/data/*.dart, lib/**/domain/*.dart]
 ```
+
+  These globs are an allow-list, matched on the file's direct parent folder. An annotated file outside them gets no output, so the package stops compiling. Every Freezed class with `fromJson` must match **both** lists. Merge this with the `options` block above; one `build.yaml` holds both.
 
 - **Commit generated files or not:**
 
@@ -169,34 +172,35 @@ targets:
 | Ignore | Clean diffs | Every CI/dev machine must run `build_runner` first |
 
 - **Runtime:** generated code is plain Dart, no reflection, tree-shakeable. Large list decoding still blocks the UI isolate; move multi-MB parsing to `Isolate.run`.
-- **Binary size:** each Freezed class adds generated members; negligible for dozens of models.
-- **Pub workspaces:** use `build_runner build --workspace` at the root instead of looping per package.
+- **Pub workspaces:** `dart run build_runner build --workspace` builds every package in the workspace (flag added in 2.11).
 
 ## Tips & Reminders
 > [!tip]
 > - **In ZP's stack:** keep [[Supabase]] row DTOs in `data/` with `field_rename: snake`, so column renames surface in one place.
-> - Run `dart run build_runner build` then `git diff --exit-code` as a local pre-merge check to catch stale generated files.
+> - Local pre-merge check when generated files are committed: `dart run build_runner build --only-check` (2.16+). It writes nothing and exits non-zero if any output is missing or stale. `git diff --exit-code` alone ignores **untracked** files, so it passes when a new generated file was never added; on older versions, build and then require empty `git status --porcelain`.
 > - Add `"**/*.g.dart"` and `"**/*.freezed.dart"` to `analyzer.exclude` in `analysis_options.yaml` to quiet lints.
-> - Upgrade `freezed`, `json_serializable`, `riverpod_generator` and `drift_dev` together: they share the `analyzer` constraint.
+> - Upgrade `freezed`, `json_serializable`, `riverpod_generator` and `drift_dev` together: all four depend on `analyzer`, so one lagging package blocks version solving.
 > - Test one real captured JSON fixture per DTO, including nulls and an unknown enum value.
 
 ## Version Notes
 | Version | Change |
 |---|---|
 | Freezed 3.x | `map`/`when` removed in 3.0, restored in 3.1; classes must be `abstract`, `sealed` or implement `_$Class`; mixed/normal-constructor classes supported |
-| Freezed 4.0.0 (2026-08) | Primary constructor support; `final` inside constructor parameters no longer accepted (Dart 3.13 syntax) |
+| Freezed 4.0.0 (2026-08) | Primary constructor support (Dart 3.13+); `final` inside constructor parameters no longer accepted (Dart 3.13 syntax) |
 | Freezed 4.0.2 (2026-09) | Requires analyzer 14 |
+| build_runner 2.14.0 | AOT-compiled builders by default for commands other than `run` |
 | build_runner 2.15.0 | `--low-resources-mode`, `--log-performance` and `--track-performance` removed (ignored with a warning) |
-| freezed 4.0.3 | Needs Dart SDK ≥ 3.13 |
+| build_runner 2.16.0 | `--only-check`; hand edits to generated files are now overwritten (`--keep-modified-outputs` restores the old behaviour) |
+| Freezed 4.0.3 (2026-10) | Supports `build` 5; needs Dart SDK ≥ 3.13 |
 
-Older guides use `flutter pub run build_runner build --delete-conflicting-outputs`; use `dart run build_runner` and check `--help` for the flags your version still accepts.
+Older guides use `flutter pub run build_runner build --delete-conflicting-outputs`; use `dart run build_runner build`. On 2.17.2 `--delete-conflicting-outputs` is a removed option, ignored with a warning.
 
 ## Critical Issues & Gotchas
 > [!danger]
 > - **Schema drift crashes old apps.** A renamed or newly nullable column breaks `fromJson` in installed versions. Change APIs additively and gate breaking changes with [[Flutter - Feature Flags, Remote Config & Forced Updates|a minimum version]].
-> - **Stale generated files** compile but serialize old fields, silently dropping data on write.
-> - **`copyWith` is shallow for equality-sensitive state:** Freezed only wraps the list in an unmodifiable view, so mutating the source list you passed in changes the "immutable" state and can bypass rebuild detection in [[Flutter - State Management|state management]].
-> - **`toJson` includes null keys by default**; a PostgREST update then overwrites columns with `NULL`. Use `include_if_null: false` or send an explicit patch map.
+> - **Stale generated files** are only sometimes caught by the compiler. Adding a field to a Freezed factory without rebuilding is a compile error. Changing a `@JsonKey` name, or adding an optional field to a plain `@JsonSerializable` class, still compiles and keeps the old JSON mapping.
+> - **Collections are wrapped, not copied:** Freezed exposes an unmodifiable view, so mutating the source list you passed in changes the "immutable" state (and every `copyWith` result sharing it) and can bypass rebuild detection in [[Flutter - State Management|state management]].
+> - **`toJson` includes null keys by default**; a PostgREST update then overwrites columns with `NULL`. Send an explicit patch map, or set `include_if_null: false` (which then cannot clear a column).
 
 ## Related
 - [[Flutter]]
