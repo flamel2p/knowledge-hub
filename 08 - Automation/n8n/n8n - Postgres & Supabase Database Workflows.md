@@ -104,7 +104,7 @@ where id in (
 returning id, payload;
 ```
 
-Then mark each row done only after the external call succeeds, passing `outbox.id` as the idempotency key.
+When nothing is claimed, Execute Query still emits one `{ "success": true }` item for a non-`SELECT`, so add an IF node that continues only when `id` exists. Then mark each row done only after the external call succeeds, passing `outbox.id` as the idempotency key.
 
 ## Patterns & Anti-patterns
 | Pattern | When | Anti-pattern to avoid |
@@ -120,7 +120,7 @@ Then mark each row done only after the external call succeeds, passing `outbox.i
 - **Numbers:** `BIGINT`/`NUMERIC` beyond ~16 digits need **Output Large-Format Numbers As → Text**.
 - **Connections:** queue-mode workers each open their own; budget `workers × concurrency` against the database limit ([[n8n - Queue Mode & Scaling]]).
 - **Trigger vs polling:** the trigger is immediate but has no replay, and `NOTIFY` payloads are under 8000 bytes; send ids only.
-- **Empty results** stop the branch by default; enable *Always Output Data* when the flow must continue.
+- **Empty results:** an empty `SELECT` stops the branch by default (enable *Always Output Data* to continue); an empty write emits `{ "success": true }` and the branch carries on.
 
 ## Tips & Reminders
 > [!tip]
