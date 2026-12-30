@@ -6,7 +6,7 @@ domain: mobile
 tags: [domain/mobile, type/overview, topic/flutter, lang/dart]
 status: draft
 created: 2026-10-06
-updated: 2026-12-25
+updated: 2026-12-29
 version_checked: "3.50 / Dart 3.14 (2026-11-11, per release coverage) · 3.47 previous · Material/Cupertino split into packages (deprecated imports) — re-checked 2026-11-23"
 parent: "[[Mobile MOC]]"
 related: ["[[Dart]]", "[[React Native]]", "[[Supabase]]", "[[React]]"]
@@ -195,6 +195,7 @@ my_app/
 - [[Flutter - Riverpod 3 Migration & Patterns]] — legacy providers → Notifier, ProviderException, retry policy, paused listeners, codegen patterns
 - [[Flutter - Printing, Bluetooth & POS Hardware]] — ESC/POS receipts, BT/BLE/LAN transports, vendor POS SDKs, HID scanners, offline print queue
 - [[Flutter - Deep Links, App Links & Universal Links]] — custom schemes vs verified links, assetlinks/AASA, go_router handling, Cloudflare/Next.js hosting, Supabase PKCE callbacks
+- [[Flutter - Code Generation with Freezed, json_serializable & build_runner]] — freezed/json_serializable setup, sealed unions, build.yaml, schema-drift risks
 
 ## Related
 - [[Dart]] — the language

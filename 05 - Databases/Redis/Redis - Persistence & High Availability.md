@@ -6,7 +6,7 @@ domain: databases
 tags: [domain/databases, type/deep-dive, topic/redis, topic/high-availability]
 status: draft
 created: 2026-10-05
-updated: 2026-10-22
+updated: 2026-12-29
 version_checked: "Redis 8.8 GA confirmed (8.10 unverified) — re-checked 2026-10-22"
 parent: "[[Redis]]"
 related: ["[[Redis - Data Structures & Patterns]]", "[[n8n]]", "[[Docker]]", "[[Coolify]]"]
@@ -154,6 +154,7 @@ WAITAOF 1 0 1000     # 7.2+: until local AOF fsync'd (and optionally replicas)
 - [[Docker]] · [[Coolify]] — deployment and backups
 - [[PostgreSQL - Transactions & MVCC]] — when durability must be transactional
 - [[Redis - Interview Questions]] — deploy and resilience interview answer
+- [[Redis - Client Connections, Pooling & Failover Handling in Node.js]]
 
 ## References
 - Persistence: https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/

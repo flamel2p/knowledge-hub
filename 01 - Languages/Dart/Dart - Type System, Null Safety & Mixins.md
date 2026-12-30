@@ -6,7 +6,7 @@ domain: languages
 tags: [domain/languages, type/deep-dive, topic/dart, topic/type-system, lang/dart]
 status: draft
 created: 2026-10-08
-updated: 2026-10-29
+updated: 2026-12-29
 version_checked: "Dart 3.13 (2026-08-12) — re-checked 2026-10-29"
 parent: "[[Dart]]"
 related: ["[[Flutter - Interview Questions]]", "[[Dart - Async, Streams & Isolates]]", "[[TypeScript - Advanced Types]]", "[[Flutter - Rendering & Widget Lifecycle]]"]
@@ -193,6 +193,7 @@ Order orderFromJson(Map<String, Object?> json) => switch (json) {
 - [[Dart - Async, Streams & Isolates]]
 - [[Flutter - Rendering & Widget Lifecycle]] — const widgets and `Element.updateChild`
 - [[TypeScript - Advanced Types]] — contrast: structural, erased, unsound types
+- [[Flutter - Code Generation with Freezed, json_serializable & build_runner]]
 
 ## References
 - Sound null safety: https://dart.dev/null-safety
