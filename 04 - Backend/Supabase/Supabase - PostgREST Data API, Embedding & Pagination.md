@@ -154,7 +154,8 @@ From PostgREST 18, `planned` and `estimated` are disabled by default (`PGRST130`
 ## Version Notes
 | Version | Change |
 |---|---|
-| PostgREST 13 | JWT `kid` validation; `max-affected` preference |
+| PostgREST 12.2 | `max-affected` preference |
+| PostgREST 13 | JWT `kid` validation |
 | PostgREST 14 | Supabase upgrade announced with no breaking changes; JWT cache, faster schema cache |
 | PostgREST 18.0 (2026-12-25) | Large throughput/latency gains, `db-count-allowed`, removes old JSPath DSL for `jwt-role-claim-key`. **Breaking:** `count=planned`/`estimated` off unless in `db-count-allowed`; `url-use-legacy-target-names` off (filter aliased embeds by alias); PostgreSQL 14 dropped. Do not assume hosted Supabase runs it yet |
 | Supabase 2026-03/04 | OpenAPI spec no longer served to anon-key requests |
