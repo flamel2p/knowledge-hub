@@ -6,8 +6,8 @@ domain: security
 tags: [domain/security, type/reference, topic/authentication, topic/interview]
 status: draft
 created: 2026-10-13
-updated: 2026-10-14
-version_checked: "NIST SP 800-63-4 · FAPI 2.0 · BNM SMS-OTP migration — 2026-10"
+updated: 2026-12-31
+version_checked: "NIST SP 800-63-4 · FAPI 2.0 · BNM SMS-OTP migration — 2026-12 (secondary sources for BNM)"
 parent: "[[Authentication & Authorization]]"
 related: ["[[OAuth 2.0 & OIDC]]", "[[JWT]]", "[[System Design - Interview Questions]]", "[[Backend Interview Questions]]"]
 ---
@@ -55,7 +55,7 @@ sequenceDiagram
 > [!info] Malaysia: BNM requirements (genuinely relevant here)
 > - Bank Negara Malaysia directed banks (2022 anti-scam measures) to **migrate away from SMS OTP** for account opening, fund transfers, payments and changes to personal details or settings. Banks moved to in-app approval on a bound device (e.g. Maybank Secure2u, Public Bank SecureSign).
 > - **Cooling-off period** on first-time enrolment of online banking or a secure device (bank-defined, e.g. 12 h). Banks also enforce **one secure device per customer**.
-> - Policy frame: BNM **RMiT** (Risk Management in Technology). Reports describe a later RMiT update tightening device binding, phone-number changes and interception-resistant MFA. Unverified against the BNM text, so check the current RMiT before quoting specifics.
+> - Policy frame: BNM **RMiT** (Risk Management in Technology). Secondary reports date a later RMiT update to 2025-11-28, under which SMS OTP is not acceptable as a standalone second factor. It also reportedly tightens device binding, phone-number changes and interception-resistant MFA. Unverified against the BNM text, so check the current RMiT before quoting specifics.
 > - **PDPA**: auth logs and device identifiers are personal data, so define retention and access controls.
 
 - **Trap**: "JWT in `localStorage` + refresh token", "SMS OTP is our 2FA", or building auth yourself. Also forgetting that biometrics only *unlock a key locally*; the server never receives a fingerprint.

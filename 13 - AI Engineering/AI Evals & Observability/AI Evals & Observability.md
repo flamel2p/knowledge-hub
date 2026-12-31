@@ -6,7 +6,7 @@ domain: ai-engineering
 tags: [domain/ai-engineering, type/overview, topic/evals, topic/observability, topic/llm]
 status: draft
 created: 2026-10-13
-updated: 2026-11-23
+updated: 2026-12-31
 version_checked: "Langfuse (ClickHouse-owned, MIT) · OTel GenAI semconv (development) — 2026-10"
 parent: "[[AI Engineering MOC]]"
 related: ["[[LLM Fundamentals]]", "[[RAG]]", "[[AI Agents]]", "[[Prompt Engineering]]", "[[LangChain & LangGraph - Multi-Agent Systems & LangSmith]]", "[[Testing Strategy]]"]
@@ -180,6 +180,7 @@ npx promptfoo eval -c evals/promptfooconfig.yaml && npx promptfoo view
 - [[AI Evals & Observability - Eval Datasets & LLM-as-Judge]]
 - [[AI Evals & Observability - Tracing & Production Monitoring with Langfuse]] — trace/session/score model, OTel SDK instrumentation, self-hosting v3 on Coolify + R2, PII masking, cost dashboards
 - [[AI Evals & Observability - Cost Tracking & Budgets per Tenant]] — usage ledger, versioned prices, pre-flight budgets, loop caps, anomaly alerts, margins
+- [[AI Evals & Observability - Online Evals, User Feedback & A-B Tests]] — feedback scores, sampled judges, variant assignment, sample sizes
 
 ## Related
 - [[LLM Fundamentals]] — sampling, non-determinism, tokens and cost

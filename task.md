@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2026-12-30 (T446)
+Last run: 2026-12-31 (T451)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -558,9 +558,9 @@ Last run: 2026-12-30 (T446)
 - [x] T444 | deep-dive | PostgreSQL - Vacuum, Bloat & Autovacuum Tuning | 05 - Databases/PostgreSQL/PostgreSQL - Vacuum, Bloat & Autovacuum Tuning.md | ✅ 2026-12-30
 - [x] T445 | deep-dive | Redis - Client Connections, Pooling & Failover Handling in Node.js | 05 - Databases/Redis/Redis - Client Connections, Pooling & Failover Handling in Node.js.md | ✅ 2026-12-30
 - [x] T446 | deep-dive | n8n - Postgres & Supabase Database Workflows | 08 - Automation/n8n/n8n - Postgres & Supabase Database Workflows.md | ✅ 2026-12-30
-- [ ] T447 | deep-dive | Cloudflare - Workers AI & AI Gateway | 07 - DevOps & Infrastructure/Cloudflare/Cloudflare - Workers AI & AI Gateway.md
-- [ ] T448 | deep-dive | LLM Fundamentals - Reasoning Models & Thinking Budgets | 13 - AI Engineering/LLM Fundamentals/LLM Fundamentals - Reasoning Models & Thinking Budgets.md
-- [ ] T449 | deep-dive | AI Evals & Observability - Online Evals, User Feedback & A-B Tests | 13 - AI Engineering/AI Evals & Observability/AI Evals & Observability - Online Evals, User Feedback & A-B Tests.md
-- [ ] T450 | deep-dive | Fine-tuning LLMs - Evaluating & Serving Fine-Tuned Models | 13 - AI Engineering/Fine-tuning LLMs/Fine-tuning LLMs - Evaluating & Serving Fine-Tuned Models.md
-- [ ] T451 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | -
+- [x] T447 | deep-dive | Cloudflare - Workers AI & AI Gateway | 07 - DevOps & Infrastructure/Cloudflare/Cloudflare - Workers AI & AI Gateway.md | ✅ 2026-12-31
+- [x] T448 | deep-dive | LLM Fundamentals - Reasoning Models & Thinking Budgets | 13 - AI Engineering/LLM Fundamentals/LLM Fundamentals - Reasoning Models & Thinking Budgets.md | ✅ 2026-12-31
+- [x] T449 | deep-dive | AI Evals & Observability - Online Evals, User Feedback & A-B Tests | 13 - AI Engineering/AI Evals & Observability/AI Evals & Observability - Online Evals, User Feedback & A-B Tests.md | ✅ 2026-12-31
+- [x] T450 | deep-dive | Fine-tuning LLMs - Evaluating & Serving Fine-Tuned Models | 13 - AI Engineering/Fine-tuning LLMs/Fine-tuning LLMs - Evaluating & Serving Fine-Tuned Models.md | ✅ 2026-12-31
+- [x] T451 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | - | ✅ 2026-12-31
 - [ ] T452 | replenish | Next 12 tasks per CLAUDE.md §9 | -

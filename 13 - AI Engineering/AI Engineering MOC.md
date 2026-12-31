@@ -6,7 +6,7 @@ domain: ai-engineering
 tags: [domain/ai-engineering, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-12-25
+updated: 2026-12-31
 version_checked: "n/a"
 parent: "[[00 - Home]]"
 ---
@@ -24,6 +24,7 @@ parent: "[[00 - Home]]"
 - [[LLM Fundamentals]] — tokens, context, sampling, reasoning, caching, model landscape
   - [[LLM Fundamentals - Tokens, Context & Sampling]]
   - [[LLM Fundamentals - Model Selection & Routing]]
+  - [[LLM Fundamentals - Reasoning Models & Thinking Budgets]]
 - [[RAG]] — hybrid retrieval, reranking, contextual retrieval, agentic RAG, tenant isolation
   - [[RAG - Chunking & Retrieval Strategies]]
   - [[RAG - Document Ingestion & PDF Parsing Pipelines]]
@@ -54,9 +55,11 @@ parent: "[[00 - Home]]"
   - [[AI Evals & Observability - Eval Datasets & LLM-as-Judge]]
   - [[AI Evals & Observability - Tracing & Production Monitoring with Langfuse]]
   - [[AI Evals & Observability - Cost Tracking & Budgets per Tenant]]
+  - [[AI Evals & Observability - Online Evals, User Feedback & A-B Tests]]
 - [[Fine-tuning LLMs]] — when (not) to fine-tune, LoRA/QLoRA SFT, DPO, GRPO/RFT, open-weight serving; safety erosion + deprecation risks
   - [[Fine-tuning LLMs - LoRA & QLoRA with Unsloth]]
   - [[Fine-tuning LLMs - Dataset Curation for SFT & DPO]]
+  - [[Fine-tuning LLMs - Evaluating & Serving Fine-Tuned Models]]
 - [[LLM APIs & SDKs]] — Claude Messages API vs OpenAI vs Gemini: tools, structured outputs, caching, batches; key hygiene + deprecation risk
   - [[LLM APIs & SDKs - Prompt Caching & Cost Optimization]]
   - [[LLM APIs & SDKs - Structured Outputs & Tool Schemas]]
