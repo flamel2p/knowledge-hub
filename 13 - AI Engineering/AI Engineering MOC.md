@@ -6,7 +6,7 @@ domain: ai-engineering
 tags: [domain/ai-engineering, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-12-25
+updated: 2026-12-31
 version_checked: "n/a"
 parent: "[[00 - Home]]"
 ---
@@ -24,6 +24,7 @@ parent: "[[00 - Home]]"
 - [[LLM Fundamentals]] — tokens, context, sampling, reasoning, caching, model landscape
   - [[LLM Fundamentals - Tokens, Context & Sampling]]
   - [[LLM Fundamentals - Model Selection & Routing]]
+  - [[LLM Fundamentals - Reasoning Models & Thinking Budgets]]
 - [[RAG]] — hybrid retrieval, reranking, contextual retrieval, agentic RAG, tenant isolation
   - [[RAG - Chunking & Retrieval Strategies]]
   - [[RAG - Document Ingestion & PDF Parsing Pipelines]]
