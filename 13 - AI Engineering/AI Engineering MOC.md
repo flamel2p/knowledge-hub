@@ -55,6 +55,7 @@ parent: "[[00 - Home]]"
   - [[AI Evals & Observability - Eval Datasets & LLM-as-Judge]]
   - [[AI Evals & Observability - Tracing & Production Monitoring with Langfuse]]
   - [[AI Evals & Observability - Cost Tracking & Budgets per Tenant]]
+  - [[AI Evals & Observability - Online Evals, User Feedback & A-B Tests]]
 - [[Fine-tuning LLMs]] — when (not) to fine-tune, LoRA/QLoRA SFT, DPO, GRPO/RFT, open-weight serving; safety erosion + deprecation risks
   - [[Fine-tuning LLMs - LoRA & QLoRA with Unsloth]]
   - [[Fine-tuning LLMs - Dataset Curation for SFT & DPO]]
