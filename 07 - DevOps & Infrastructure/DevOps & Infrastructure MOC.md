@@ -6,7 +6,7 @@ domain: devops
 tags: [domain/devops, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-12-25
+updated: 2026-12-31
 version_checked: "n/a"
 parent: "[[00 - Home]]"
 ---
@@ -59,6 +59,7 @@ parent: "[[00 - Home]]"
   - [[Cloudflare - Hyperdrive & Connecting Workers to Postgres]]
   - [[Cloudflare - Queues & Workflows for Durable Edge Jobs]]
   - [[Cloudflare - WAF Custom Rules & DDoS Protection]]
+  - [[Cloudflare - Workers AI & AI Gateway]]
 - [[Git]] — content-addressed DAG VCS; merge vs rebase, secret hygiene, clone-time CVEs, Git 3.0 (main, SHA-256)
   - [[Git - Branching, Releases & Recovery]]
   - [[Git - Monorepo Workflows with pnpm & Turborepo]]
