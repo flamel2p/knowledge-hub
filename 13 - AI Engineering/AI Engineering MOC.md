@@ -59,6 +59,7 @@ parent: "[[00 - Home]]"
 - [[Fine-tuning LLMs]] — when (not) to fine-tune, LoRA/QLoRA SFT, DPO, GRPO/RFT, open-weight serving; safety erosion + deprecation risks
   - [[Fine-tuning LLMs - LoRA & QLoRA with Unsloth]]
   - [[Fine-tuning LLMs - Dataset Curation for SFT & DPO]]
+  - [[Fine-tuning LLMs - Evaluating & Serving Fine-Tuned Models]]
 - [[LLM APIs & SDKs]] — Claude Messages API vs OpenAI vs Gemini: tools, structured outputs, caching, batches; key hygiene + deprecation risk
   - [[LLM APIs & SDKs - Prompt Caching & Cost Optimization]]
   - [[LLM APIs & SDKs - Structured Outputs & Tool Schemas]]
