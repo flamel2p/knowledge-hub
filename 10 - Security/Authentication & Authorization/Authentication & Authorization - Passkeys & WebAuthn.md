@@ -6,8 +6,8 @@ domain: security
 tags: [domain/security, type/deep-dive, topic/auth, topic/passkeys, topic/webauthn]
 status: draft
 created: 2026-10-17
-updated: 2026-10-17
-version_checked: "WebAuthn Level 3 (W3C Rec 2026-08-25) · @simplewebauthn/server 13.3.x — 2026-10"
+updated: 2026-12-31
+version_checked: "WebAuthn Level 3 (W3C Rec 2026-08-25) · @simplewebauthn/server 14.2.1 — 2026-12"
 parent: "[[Authentication & Authorization]]"
 related: ["[[OAuth 2.0 & OIDC]]", "[[JWT]]", "[[Supabase]]", "[[Next.js]]", "[[Flutter]]", "[[Network Security - Common Web Attacks]]"]
 ---
@@ -80,7 +80,7 @@ sequenceDiagram
 
 ## Practical Usage
 
-### Server (Next.js route handlers + SimpleWebAuthn v13)
+### Server (Next.js route handlers + SimpleWebAuthn v14, Node 22+)
 ```ts
 import {
   generateRegistrationOptions, verifyRegistrationResponse,
@@ -201,8 +201,9 @@ if (await browserSupportsWebAuthnAutofill()) {
 | Level 2 (2021) | Large blobs, cross-origin iframes, more extensions |
 | 2022–2023 | Apple/Google/Microsoft synced passkeys, conditional UI shipping |
 | Level 3 (CR 2026-05-26 → **Rec 2026-08-25**) | `getClientCapabilities()`, conditional create, Related Origin Requests, PRF, signal APIs, JSON serialisation helpers (`toJSON`, `parseCreationOptionsFromJSON`) |
-| Level 4 | In progress (FIDO Alliance) |
-| SimpleWebAuthn v13 | Current major. 13.3.x latest seen. `credential` object shape in verify APIs (v10+ renamed fields), `{ optionsJSON }` param in browser helpers (v11+) |
+| Level 4 | In progress (W3C) |
+| SimpleWebAuthn v14 (2026-09) | Current major, 14.2.1 latest (2026-12-15). Needs Node 22+ or Deno 2.4+. **14.0.2 fixes two moderate certificate-revocation advisories** (GHSA-2g3p-m8c9-hhwh, GHSA-j3h4-m3m2-7p7j). 14.2.0 adds ES384 to the default algorithms |
+| SimpleWebAuthn v13 | Previous major. `credential` object shape in verify APIs (v10+ renamed fields), `{ optionsJSON }` param in browser helpers (v11+) |
 
 > [!warning] Unverified — check before relying on this
 > Built-in passkey support in Supabase Auth and other BaaS providers wasn't verified. Check the current Supabase Auth docs before building a custom flow, and pin the SimpleWebAuthn major version (fields were renamed between majors).

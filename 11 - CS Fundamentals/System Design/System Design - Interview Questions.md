@@ -6,8 +6,8 @@ domain: cs-fundamentals
 tags: [domain/cs-fundamentals, type/reference, topic/system-design, topic/payments, topic/interview, lang/typescript]
 status: draft
 created: 2026-10-13
-updated: 2026-10-14
-version_checked: "PCI DSS v4.0.1 · Redis 8.10 — 2026-10"
+updated: 2026-12-31
+version_checked: "PCI DSS v4.0.1 · Redis 8.12 — 2026-12"
 parent: "[[System Design]]"
 related: ["[[Design Patterns - Interview Questions]]", "[[Redis - Interview Questions]]", "[[Authentication & Authorization - Interview Questions]]", "[[Backend Interview Questions]]"]
 ---
@@ -24,7 +24,7 @@ related: ["[[Design Patterns - Interview Questions]]", "[[Redis - Interview Ques
 **Grading**: correctness under failure (**idempotency, webhooks as source of truth, reconciliation**), money modelling, security/PCI scope. The happy path is the easy part.
 
 ### Principles to state up front
-- **Never touch raw card data.** Use the gateway's hosted checkout or tokenized fields, so PCI DSS scope stays at the minimal SAQ A level (PCI DSS v4.0.1 is current).
+- **Never touch raw card data.** Use the gateway's hosted checkout or tokenized fields, so PCI DSS scope stays at the minimal SAQ A level (PCI DSS v4.0.1 is current as of 2026-12).
 - **The server owns the amount.** Recompute from the order in the DB. Never trust a client-sent price.
 - **The webhook is the source of truth**, not the browser redirect. Redirects get closed, blocked or forged.
 - **Every write is idempotent**: an idempotency key to the gateway, and unique constraints on our side.
