@@ -205,6 +205,7 @@ shared_preload_libraries = 'pg_stat_statements'
 - [[PostgreSQL - Primary Keys, UUIDv7 & Sequences]] — uuidv7 vs bigint identity vs v4, B-tree/WAL locality, sequence gaps and setval, int4 overflow, gapless invoice counters
 - [[PostgreSQL - Vacuum, Bloat & Autovacuum Tuning]] — thresholds, per-table tuning, xmin blockers, wraparound
 - [[PostgreSQL - Zero-Downtime Schema Changes & Safe DDL]] — lock_timeout, NOT VALID/VALIDATE, concurrent indexes, batched backfills, expand/contract
+- [[PostgreSQL - Money, Timestamps & Time Zones]] — bigint minor units, timestamptz, Asia/Kuching bucketing, rounding and allocation
 
 ## Related
 - [[Supabase]] — managed Postgres + Auth + RLS-first APIs
