@@ -6,7 +6,7 @@ domain: frontend
 tags: [domain/frontend, type/overview, topic/nextjs, lang/typescript]
 status: draft
 created: 2026-10-02
-updated: 2026-12-27
+updated: 2027-01-01
 version_checked: "16.4.x current (16.4.5+ security release 2026-11-03; no 16.5 found) · 15.5.29 backport — re-checked 2026-11-29"
 parent: "[[Frontend MOC]]"
 related: ["[[React]]", "[[TypeScript]]", "[[Supabase]]", "[[Coolify]]", "[[Docker]]"]
@@ -270,6 +270,7 @@ CMD ["node", "server.js"]
 - [[Next.js - UI Component Library with shadcn-ui & Storybook]] — shared shadcn-based packages/ui, CSS-variable theming, Storybook stories/tests, visual regression
 - [[Next.js - AI Chat UIs with the Vercel AI SDK]] — streamText route + useChat parts, server-side tools with needsApproval, persisted history, step/token/rate caps, SSE behind proxies
 - [[Next.js - Complex Forms with React Hook Form, Zod & Multi-Step Wizards]] — shared Zod schema client + server, setError from action fieldErrors, useFieldArray line items, wizard steps with trigger + drafts, signed uploads
+- [[Next.js - PDF Invoices, Receipts & Report Generation]] — react-pdf vs headless Chromium, immutable invoice snapshots, CJK fonts, SSRF-safe rendering
 
 ## Related
 - [[React]] — RSC, Actions, compiler
