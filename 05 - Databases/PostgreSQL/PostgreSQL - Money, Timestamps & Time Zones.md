@@ -67,6 +67,7 @@ create table payments (
   paid_at      timestamptz not null default now(),
   business_date date not null
 );
+create index on payments (paid_at);
 ```
 
 **Daily totals in local time, index-friendly**:
@@ -89,7 +90,7 @@ where paid_at between '2026-12-01' and '2026-12-31'  -- drops almost all of 31 D
 ```typescript
 export function allocate(totalSen: number, weights: number[]): number[] {
   const sum = weights.reduce((a, b) => a + b, 0);
-  if (!Number.isSafeInteger(totalSen) || totalSen < 0 || sum <= 0) {
+  if (!Number.isSafeInteger(totalSen) || totalSen < 0 || sum <= 0 || weights.some((w) => w < 0)) {
     throw new RangeError("invalid allocation");
   }
   const raw = weights.map((w) => (totalSen * w) / sum);
@@ -119,7 +120,7 @@ const when = new Intl.DateTimeFormat("en-MY", {
 select id::text, amount_sen::text from payments;
 ```
 
-**Dart**: keep `int` sen, send and parse ISO-8601 with an offset, and call `.toUtc()` before comparing or serialising. `DateTime` only knows UTC and the device zone, so use the `timezone` package for a named zone.
+**[[Dart]]**: keep `int` sen, send and parse ISO-8601 with an offset, and call `.toUtc()` before comparing or serialising. `DateTime` only knows UTC and the device zone, so use the `timezone` package for a named zone.
 
 ## Patterns & Anti-patterns
 | Pattern | When | Anti-pattern to avoid |
