@@ -88,8 +88,9 @@ async function shutdown(signal: string) {
   force.unref();
 
   await sleep(5_000); // let the proxy notice readiness = 503
-  await new Promise<void>((ok, fail) => server.close((e) => (e ? fail(e) : ok())));
-  await worker.close();   // BullMQ: finish active jobs
+  const closed = new Promise<void>((ok, fail) => server.close((e) => (e ? fail(e) : ok())));
+  for (const res of sseStreams) res.end(); // clients reconnect elsewhere
+  await Promise.all([closed, worker.close()]); // BullMQ: finish active jobs
   await pool.end();       // pg pool
   process.exitCode = 0;
 }
@@ -103,9 +104,9 @@ for (const s of ["SIGTERM", "SIGINT"] as const) {
   });
 }
 ```
-`handle`, `worker` and `pool` are your application objects.
+`handle`, `worker`, `pool` and `sseStreams` (a `Set` of open SSE responses) are your application objects.
 
-**Signal delivery in Docker** — the common wrong way:
+**Signal delivery in [[Docker]]** — the common wrong way:
 ```dockerfile
 CMD npm start                 # shell + npm sit between Docker and Node
 ```
@@ -147,7 +148,7 @@ const res = await fetch(url, { signal: AbortSignal.timeout(8_000) });
 > [!tip]
 > - Test it: run a slow request, send `docker stop`, and check that the request returns 200.
 > - Log the shutdown start and finish. A missing "finish" line means `SIGKILL`.
-> - In ZP's stack: on Coolify behind [[Traefik]], confirm the container health check and the stop grace period. Restart background workers with the same handler.
+> - In ZP's stack: on [[Coolify]] behind [[Traefik]], confirm the container health check and the stop grace period. Restart background workers with the same handler.
 
 ## Version Notes
 | Version | Change |
