@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2026-12-31 (T451)
+Last run: 2027-01-01 (T452)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -563,4 +563,19 @@ Last run: 2026-12-31 (T451)
 - [x] T449 | deep-dive | AI Evals & Observability - Online Evals, User Feedback & A-B Tests | 13 - AI Engineering/AI Evals & Observability/AI Evals & Observability - Online Evals, User Feedback & A-B Tests.md | ✅ 2026-12-31
 - [x] T450 | deep-dive | Fine-tuning LLMs - Evaluating & Serving Fine-Tuned Models | 13 - AI Engineering/Fine-tuning LLMs/Fine-tuning LLMs - Evaluating & Serving Fine-Tuned Models.md | ✅ 2026-12-31
 - [x] T451 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | - | ✅ 2026-12-31
-- [ ] T452 | replenish | Next 12 tasks per CLAUDE.md §9 | -
+- [x] T452 | replenish | Next 12 tasks per CLAUDE.md §9 | - | ✅ 2027-01-01
+
+### Wave 32 — safe DDL, graceful shutdown, PDF generation, money and time, Traefik tuning, email triage, browser rendering, Coolify databases, adaptive Flutter, React rendering
+
+- [ ] T453 | deep-dive | PostgreSQL - Zero-Downtime Schema Changes & Safe DDL | 05 - Databases/PostgreSQL/PostgreSQL - Zero-Downtime Schema Changes & Safe DDL.md
+- [ ] T454 | deep-dive | Node.js - Graceful Shutdown, Timeouts & Keep-Alive Behind Proxies | 04 - Backend/Node.js/Node.js - Graceful Shutdown, Timeouts & Keep-Alive Behind Proxies.md
+- [ ] T455 | deep-dive | Next.js - PDF Invoices, Receipts & Report Generation | 02 - Frontend/Next.js/Next.js - PDF Invoices, Receipts & Report Generation.md
+- [ ] T456 | deep-dive | PostgreSQL - Money, Timestamps & Time Zones | 05 - Databases/PostgreSQL/PostgreSQL - Money, Timestamps & Time Zones.md
+- [ ] T457 | deep-dive | Traefik - HTTP-3, Compression, Timeouts & Large Uploads | 07 - DevOps & Infrastructure/Traefik/Traefik - HTTP-3, Compression, Timeouts & Large Uploads.md
+- [ ] T458 | deep-dive | n8n - Email Inbox Triage with Gmail, IMAP & Outlook | 08 - Automation/n8n/n8n - Email Inbox Triage with Gmail, IMAP & Outlook.md
+- [ ] T459 | deep-dive | Cloudflare - Browser Rendering for Screenshots, PDFs & Scraping | 07 - DevOps & Infrastructure/Cloudflare/Cloudflare - Browser Rendering for Screenshots, PDFs & Scraping.md
+- [ ] T460 | deep-dive | Coolify - Managed Databases, Internal Networking & Resource Limits | 07 - DevOps & Infrastructure/Coolify/Coolify - Managed Databases, Internal Networking & Resource Limits.md
+- [ ] T461 | deep-dive | Flutter - Responsive & Adaptive Layouts for Phone, Tablet & POS | 03 - Mobile/Flutter/Flutter - Responsive & Adaptive Layouts for Phone, Tablet & POS.md
+- [ ] T462 | deep-dive | React - Rendering Performance, Memoization & React Compiler | 02 - Frontend/React/React - Rendering Performance, Memoization & React Compiler.md
+- [ ] T463 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | -
+- [ ] T464 | replenish | Next 12 tasks per CLAUDE.md §9 | -
