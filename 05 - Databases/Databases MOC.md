@@ -6,7 +6,7 @@ domain: databases
 tags: [domain/databases, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-12-29
+updated: 2027-01-01
 version_checked: "n/a"
 parent: "[[00 - Home]]"
 ---
@@ -50,6 +50,7 @@ parent: "[[00 - Home]]"
   - [[PostgreSQL - Time-Series Data with Partitioning & BRIN]]
   - [[PostgreSQL - Primary Keys, UUIDv7 & Sequences]]
   - [[PostgreSQL - Vacuum, Bloat & Autovacuum Tuning]]
+  - [[PostgreSQL - Zero-Downtime Schema Changes & Safe DDL]]
 - [[MySQL]] — InnoDB OLTP workhorse; 8.4 & 9.7 LTS, 8.0 EOL 2026-04, Oracle stewardship risk, Vitess sharding
   - [[MySQL - InnoDB Internals & Tuning]]
 - [[NoSQL]] — key-value/document/wide-column/graph families, CAP/PACELC, query-first modeling, MongoBleed, relicensing
