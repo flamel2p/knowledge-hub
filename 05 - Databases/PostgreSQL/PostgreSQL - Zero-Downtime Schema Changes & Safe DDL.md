@@ -72,6 +72,8 @@ alter table orders
 alter table orders validate constraint orders_customer_fk;
 ```
 
+Deploy the code that writes `outlet_id` first: `NOT VALID` already rejects new inserts without it, and updates to old `NULL` rows.
+
 **NOT NULL, PostgreSQL 18+**:
 ```sql
 alter table orders add constraint orders_outlet_nn not null outlet_id not valid;
@@ -83,6 +85,7 @@ alter table orders validate constraint orders_outlet_nn;
 ```sql
 alter table orders add constraint orders_outlet_chk
   check (outlet_id is not null) not valid;
+-- backfill here
 alter table orders validate constraint orders_outlet_chk;
 alter table orders alter column outlet_id set not null;  -- uses the CHECK, no scan
 alter table orders drop constraint orders_outlet_chk;
@@ -131,7 +134,7 @@ for i in 1 2 3 4 5; do
 done
 [ "$ok" = 1 ] || exit 1
 ```
-Make the file re-runnable (`if not exists`, guarded blocks), and fail the deploy if every attempt fails.
+Make the file re-runnable (`if not exists`, guarded blocks), and fail the deploy if every attempt fails. Drop any `INVALID` index before retrying, because `if not exists` would skip over it.
 
 ## Patterns & Anti-patterns
 | Pattern | When | Anti-pattern to avoid |
