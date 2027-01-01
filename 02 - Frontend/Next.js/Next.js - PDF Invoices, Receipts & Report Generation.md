@@ -25,7 +25,7 @@ related: ["[[Supabase - Storage, Uploads & Image Transformations]]", "[[Next.js 
 |---|---|---|---|
 | `@react-pdf/renderer` | Own layout engine, flexbox subset, no CSS files | Pure JS, small | Invoices, receipts, statements |
 | Puppeteer / Playwright | Full Chromium print engine | Browser binary, hundreds of MB of RAM | Existing HTML, charts, complex CSS |
-| `pdf-lib` | Draw or fill at coordinates | Smallest | Stamping, merging, filling forms (no release since 2022) |
+| `pdf-lib` | Draw or fill at coordinates | Smallest | Stamping, merging, filling forms (no release since 2021) |
 | Separate render service | Chromium behind an HTTP API | One more container | Several apps need PDFs |
 | `window.print()` + print CSS | User's browser | Zero server cost | Casual "print this page" |
 
@@ -63,7 +63,8 @@ export async function GET(_: Request, ctx: { params: Promise<{ id: string }> }) 
             <Text>{formatSen(l.amountSen)}</Text>
           </View>
         ))}
-        <Text render={({ pageNumber, totalPages }) => `${pageNumber}/${totalPages}`} fixed />
+        <Text render={({ pageNumber, totalPages }) => `${pageNumber}/${totalPages}`} fixed
+          style={{ position: "absolute", bottom: 16, right: 32 }} />
       </Page>
     </Document>,
   );
@@ -83,6 +84,9 @@ export async function GET(_: Request, ctx: { params: Promise<{ id: string }> }) 
 ```tsx
 import { Font } from "@react-pdf/renderer";
 Font.register({ family: "NotoSansSC", src: "/app/fonts/NotoSansSC-Regular.ttf" });
+
+// registering is not enough: apply it
+<Page size="A4" style={{ fontFamily: "NotoSansSC" }}>{children}</Page>;
 ```
 
 **Chromium** for HTML-faithful output:
@@ -123,7 +127,7 @@ tr    { break-inside: avoid; }
 ## Tips & Reminders
 > [!tip]
 > - Keep one shared money and date formatter for screen and PDF.
-> - In ZP's stack: run bulk renders in a [[Message Queues - BullMQ in Production|BullMQ]] worker on Coolify and store files in Supabase Storage or R2.
+> - In ZP's stack: run bulk renders in a [[Message Queues - BullMQ in Production|BullMQ]] worker on Coolify and store files in [[Supabase - Storage, Uploads & Image Transformations|Supabase Storage]] or [[Cloudflare - R2 Storage & Presigned Uploads|R2]].
 > - Malaysia e-Invoice: a validated document's visual copy carries a QR code with the MyInvois validation link. Generate the final PDF **after** validation returns the IDs. See [[n8n - MyInvois e-Invoicing Integration]].
 > - Personal data in PDFs falls under PDPA: set a retention period for stored files.
 
