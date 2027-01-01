@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2027-01-01 (T453)
+Last run: 2027-01-01 (T454)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -568,7 +568,7 @@ Last run: 2027-01-01 (T453)
 ### Wave 32 — safe DDL, graceful shutdown, PDF generation, money and time, Traefik tuning, email triage, browser rendering, Coolify databases, adaptive Flutter, React rendering
 
 - [x] T453 | deep-dive | PostgreSQL - Zero-Downtime Schema Changes & Safe DDL | 05 - Databases/PostgreSQL/PostgreSQL - Zero-Downtime Schema Changes & Safe DDL.md | ✅ 2027-01-01
-- [ ] T454 | deep-dive | Node.js - Graceful Shutdown, Timeouts & Keep-Alive Behind Proxies | 04 - Backend/Node.js/Node.js - Graceful Shutdown, Timeouts & Keep-Alive Behind Proxies.md
+- [x] T454 | deep-dive | Node.js - Graceful Shutdown, Timeouts & Keep-Alive Behind Proxies | 04 - Backend/Node.js/Node.js - Graceful Shutdown, Timeouts & Keep-Alive Behind Proxies.md | ✅ 2027-01-01
 - [ ] T455 | deep-dive | Next.js - PDF Invoices, Receipts & Report Generation | 02 - Frontend/Next.js/Next.js - PDF Invoices, Receipts & Report Generation.md
 - [ ] T456 | deep-dive | PostgreSQL - Money, Timestamps & Time Zones | 05 - Databases/PostgreSQL/PostgreSQL - Money, Timestamps & Time Zones.md
 - [ ] T457 | deep-dive | Traefik - HTTP-3, Compression, Timeouts & Large Uploads | 07 - DevOps & Infrastructure/Traefik/Traefik - HTTP-3, Compression, Timeouts & Large Uploads.md
