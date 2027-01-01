@@ -6,7 +6,7 @@ domain: databases
 tags: [domain/databases, type/overview, topic/postgresql]
 status: draft
 created: 2026-10-03
-updated: 2026-12-29
+updated: 2027-01-01
 version_checked: "19.0 GA 2026-11-19 (official) · 18.7 (2026-11-12) · 14 EOL (final 14.25) — re-checked 2026-11-23"
 parent: "[[Databases MOC]]"
 related: ["[[Supabase]]", "[[Redis]]", "[[MySQL]]", "[[Vector Databases]]", "[[n8n]]"]
@@ -204,6 +204,8 @@ shared_preload_libraries = 'pg_stat_statements'
 - [[PostgreSQL - Time-Series Data with Partitioning & BRIN]] — time partitions, BRIN, partition automation, retention by drop, rollups
 - [[PostgreSQL - Primary Keys, UUIDv7 & Sequences]] — uuidv7 vs bigint identity vs v4, B-tree/WAL locality, sequence gaps and setval, int4 overflow, gapless invoice counters
 - [[PostgreSQL - Vacuum, Bloat & Autovacuum Tuning]] — thresholds, per-table tuning, xmin blockers, wraparound
+- [[PostgreSQL - Zero-Downtime Schema Changes & Safe DDL]] — lock_timeout, NOT VALID/VALIDATE, concurrent indexes, batched backfills, expand/contract
+- [[PostgreSQL - Money, Timestamps & Time Zones]] — bigint minor units, timestamptz, Asia/Kuching bucketing, rounding and allocation
 
 ## Related
 - [[Supabase]] — managed Postgres + Auth + RLS-first APIs

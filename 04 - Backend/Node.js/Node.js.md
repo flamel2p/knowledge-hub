@@ -6,7 +6,7 @@ domain: backend
 tags: [domain/backend, type/overview, topic/nodejs, lang/javascript, lang/typescript]
 status: draft
 created: 2026-10-08
-updated: 2026-12-17
+updated: 2027-01-01
 version_checked: "26.15.0 / 24.24.0 / 22.24.0 (Dec 2026 security release, 17 CVEs) · 26.x Active LTS since 2026-10-28 · 20 EOL · 27 alpha (annual model) — re-checked 2026-12-17"
 parent: "[[Backend MOC]]"
 related: ["[[JavaScript]]", "[[TypeScript]]", "[[JavaScript - Event Loop & Async]]", "[[Next.js]]", "[[n8n]]", "[[Docker]]"]
@@ -193,6 +193,7 @@ for (const sig of ['SIGTERM', 'SIGINT']) process.on(sig, async () => {
 - [[Node.js - Supply Chain Security & Dependency Hygiene]] — Shai-Hulud worms, script blocking, release-age cooldowns, Renovate grouping, secrets-free installs, SBOM
 - [[Node.js - Hono APIs on Node, Bun & Workers]] — multi-runtime Hono apps, Zod validation, typed hc client, webhook gateway, runtime pitfalls
 - [[Node.js - Runtime Upgrades & Security Patching Across Projects]] — fleet inventory, pinned versions + Renovate, patch SLA, rebuild/redeploy verification, EOL policy
+- [[Node.js - Graceful Shutdown, Timeouts & Keep-Alive Behind Proxies]] — SIGTERM draining, server timeout defaults, proxy idle-timeout rule, Docker signal delivery
 
 ## Related
 - [[JavaScript]] · [[TypeScript]] — the language
