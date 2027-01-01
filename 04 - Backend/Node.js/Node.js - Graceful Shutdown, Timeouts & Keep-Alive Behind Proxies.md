@@ -54,7 +54,7 @@ sequenceDiagram
   N-->>O: exit 0 (before SIGKILL)
 ```
 
-`server.close()` stops accepting connections, and since Node 19 it also closes idle keep-alive connections. It waits for active requests. It does not end upgraded WebSocket connections, and long SSE streams keep it open.
+`server.close()` stops accepting connections, and since Node 19 it also closes keep-alive connections that are idle **at the time of the call**. It waits for active requests, and a socket that turns idle later can stay open until `keepAliveTimeout`, so call `closeIdleConnections()` periodically while draining. It does not end upgraded WebSocket connections, and long SSE streams keep it open.
 
 ## Practical Usage
 ```typescript
@@ -87,8 +87,16 @@ async function shutdown(signal: string) {
   }, 25_000);
   force.unref();
 
-  await sleep(5_000); // let the proxy notice readiness = 503
-  const closed = new Promise<void>((ok, fail) => server.close((e) => (e ? fail(e) : ok())));
+  await sleep(5_000); // placeholder: health-check interval × failure threshold
+  // close() only drops sockets that are idle right now, so keep reaping
+  const reap = setInterval(() => server.closeIdleConnections(), 250);
+  const closed = new Promise<void>((ok, fail) =>
+    server.close((e) => {
+      clearInterval(reap);
+      if (e) fail(e);
+      else ok();
+    }),
+  );
   for (const res of sseStreams) res.end(); // clients reconnect elsewhere
   await Promise.all([closed, worker.close()]); // BullMQ: finish active jobs
   await pool.end();       // pg pool
