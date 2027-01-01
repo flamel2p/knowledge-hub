@@ -124,10 +124,12 @@ commit;
 
 **Retry on lock timeout** (`55P03`):
 ```bash
+ok=0
 for i in 1 2 3 4 5; do
-  psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f migration.sql && break
+  psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f migration.sql && { ok=1; break; }
   sleep $((i * 5))
 done
+[ "$ok" = 1 ] || exit 1
 ```
 Make the file re-runnable (`if not exists`, guarded blocks), and fail the deploy if every attempt fails.
 
@@ -150,7 +152,7 @@ Make the file re-runnable (`if not exists`, guarded blocks), and fail the deploy
 > [!tip]
 > - Rehearse on a restored production-size copy and time each statement.
 > - Check for long transactions in `pg_stat_activity` before running DDL.
-> - In ZP's stack: Supabase migration files go through the CLI. Confirm how your CLI version wraps transactions before putting `CONCURRENTLY` in a file; otherwise run it as a separate step with `psql` on the direct connection.
+> - In ZP's stack: [[Supabase]] migration files go through the CLI. Confirm how your CLI version wraps transactions before putting `CONCURRENTLY` in a file; otherwise run it as a separate step with `psql` on the direct connection.
 > - Use a direct or session-mode connection for migrations. Session `SET` values do not persist through transaction-mode pooling.
 
 ## Version Notes
