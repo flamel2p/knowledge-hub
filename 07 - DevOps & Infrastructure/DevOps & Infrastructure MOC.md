@@ -6,7 +6,7 @@ domain: devops
 tags: [domain/devops, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-12-31
+updated: 2027-01-02
 version_checked: "n/a"
 parent: "[[00 - Home]]"
 ---
@@ -45,6 +45,7 @@ parent: "[[00 - Home]]"
   - [[Traefik - Custom Domains, ACME DNS-01 & Wildcard Certificates]]
   - [[Traefik - Plugins, Geo-Blocking & Bot Filtering]]
   - [[Traefik - Load Balancing, Sticky Sessions & Canary Releases]]
+  - [[Traefik - HTTP-3, Compression, Timeouts & Large Uploads]]
 - [[Cloudflare]] — DNS/CDN/WAF edge, Tunnel + Access, R2 zero-egress, Workers; 2025 global outages = concentration risk
   - [[Cloudflare - Zero Trust Tunnel & Access]]
   - [[Cloudflare - R2 Storage & Presigned Uploads]]

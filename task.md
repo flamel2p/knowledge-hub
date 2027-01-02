@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2027-01-01 (T456)
+Last run: 2027-01-02 (T457)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -571,7 +571,7 @@ Last run: 2027-01-01 (T456)
 - [x] T454 | deep-dive | Node.js - Graceful Shutdown, Timeouts & Keep-Alive Behind Proxies | 04 - Backend/Node.js/Node.js - Graceful Shutdown, Timeouts & Keep-Alive Behind Proxies.md | ✅ 2027-01-01
 - [x] T455 | deep-dive | Next.js - PDF Invoices, Receipts & Report Generation | 02 - Frontend/Next.js/Next.js - PDF Invoices, Receipts & Report Generation.md | ✅ 2027-01-01
 - [x] T456 | deep-dive | PostgreSQL - Money, Timestamps & Time Zones | 05 - Databases/PostgreSQL/PostgreSQL - Money, Timestamps & Time Zones.md | ✅ 2027-01-01
-- [ ] T457 | deep-dive | Traefik - HTTP-3, Compression, Timeouts & Large Uploads | 07 - DevOps & Infrastructure/Traefik/Traefik - HTTP-3, Compression, Timeouts & Large Uploads.md
+- [x] T457 | deep-dive | Traefik - HTTP-3, Compression, Timeouts & Large Uploads | 07 - DevOps & Infrastructure/Traefik/Traefik - HTTP-3, Compression, Timeouts & Large Uploads.md | ✅ 2027-01-02
 - [ ] T458 | deep-dive | n8n - Email Inbox Triage with Gmail, IMAP & Outlook | 08 - Automation/n8n/n8n - Email Inbox Triage with Gmail, IMAP & Outlook.md
 - [ ] T459 | deep-dive | Cloudflare - Browser Rendering for Screenshots, PDFs & Scraping | 07 - DevOps & Infrastructure/Cloudflare/Cloudflare - Browser Rendering for Screenshots, PDFs & Scraping.md
 - [ ] T460 | deep-dive | Coolify - Managed Databases, Internal Networking & Resource Limits | 07 - DevOps & Infrastructure/Coolify/Coolify - Managed Databases, Internal Networking & Resource Limits.md
