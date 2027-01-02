@@ -17,7 +17,7 @@ related: ["[[Cloudflare]]", "[[Coolify]]", "[[Nginx]]"]
 > [!info] Deep dive of [[Traefik]]
 
 > [!abstract] TL;DR
-> HTTP/3 needs UDP 443, compression is an opt-in middleware, and v3 cuts off any request body that takes longer than 60 s to arrive.
+> HTTP/3 needs UDP 443, compression is an opt-in middleware, and current releases cut off any request body that takes longer than 60 s to arrive.
 > For large files, do not proxy them: send clients straight to object storage.
 
 ## Concept
@@ -36,7 +36,7 @@ flowchart LR
 ```
 - HTTP/3 is advertised through the `Alt-Svc` response header. The first request is TCP; later ones may switch to QUIC.
 - `advertisedPort` overrides the port in `Alt-Svc` when the public port differs from the listening port.
-- `readTimeout` covers the whole request including the body. Default is `60s` in v3; v2 defaulted to `0s` (none).
+- `readTimeout` covers the whole request including the body. Default is `60s` since v2.11.2; earlier releases defaulted to `0s` (none).
 - `writeTimeout` defaults to `0s`; `idleTimeout` defaults to `180s`.
 - `compress` negotiates on `Accept-Encoding` and encodes the response only.
 - `buffering` reads the full body into memory or disk before forwarding, so it can enforce a size cap and return `413`.
@@ -127,19 +127,19 @@ Common wrong way: setting `readTimeout: 0s` on the only public entry point to "f
 
 ## Tips & Reminders
 > [!tip]
-> - In ZP's stack, [[Coolify]] owns the Traefik config: edit the proxy configuration in the Coolify UI, then restart the proxy.
+> - In ZP's stack, [[Coolify]] owns the Traefik config. It passes static settings as command flags in the proxy compose file, so the `entryPoints` YAML above will not paste in as is: write `--entrypoints.https.transport.respondingTimeouts.readTimeout=600s` (match your entry point name), then restart the proxy.
 > - Open UDP 443 in both the host firewall and the Hostinger panel firewall.
 > - Symptom map: `413` = body cap, `504` = backend too slow, `524` = Cloudflare gave up, connection reset at exactly 60 s = `readTimeout`.
 > - Test uploads with a throttled client: `curl --limit-rate 100k -F file=@big.bin https://...`
 
 ## Version Notes
-- **v3:** `respondingTimeouts.readTimeout` default changed from `0s` to `60s`. The most common surprise after a v2 → v3 upgrade.
+- **v2.11.2:** `respondingTimeouts.readTimeout` default changed from `0s` to `60s`. It surprises upgrades from v2.11.1 or earlier, including straight to v3.
 - **v3:** HTTP/3 is no longer experimental; the v2 `experimental.http3` flag must be removed.
 - **3.7.12 / 2.11.56:** apply `respondingTimeouts` to HTTP/3 as well.
 
 ## Critical Issues & Gotchas
 > [!danger]
-> - **CVE-2026-88012** (medium, 5.3): `respondingTimeouts.readTimeout` was not applied to HTTP/3, so slow request bodies stayed open without limit. Affects v3.0.0 – 3.7.11 and v2 below 2.11.56. Upgrade before enabling HTTP/3. Older v3 minors get no backport.
+> - **CVE-2026-88012** (medium, 5.3): `respondingTimeouts.readTimeout` was not applied to HTTP/3, so slow request bodies stayed open without limit. Affects v3.0.0 – 3.7.11 and v2.8.2 – 2.11.55. Upgrade before enabling HTTP/3. Older v3 minors get no backport.
 > - Forgetting the UDP port mapping: `Alt-Svc` is sent, browsers try QUIC, fail and fall back. Nothing errors visibly.
 > - Compressing `text/event-stream` can delay SSE and LLM token streaming. Exclude it explicitly.
 > - `buffering` on a WebSocket or streaming route breaks the stream.
