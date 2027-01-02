@@ -17,7 +17,7 @@ related: ["[[n8n]]", "[[Next.js]]", "[[OWASP Top 10]]"]
 > [!info] Deep dive of [[Cloudflare]]
 
 > [!abstract] TL;DR
-> Cloudflare renamed Browser Rendering to **Browser Run**: managed headless Chrome, billed by browser time.
+> Cloudflare renamed Browser Rendering to **Browser Run**: managed headless Chrome, billed by browser time (plus concurrency for Puppeteer/Playwright sessions).
 > Use one-shot REST "Quick Actions" for simple output, and Puppeteer/Playwright in a Worker for multi-step flows.
 
 ## Concept
@@ -41,6 +41,7 @@ Limits (defaults, not hard maximums):
 | Browser time | 10 min/day | 10 h/month included, then $0.09/h |
 | Quick Actions rate | 1 per 10 s | up to 30/s (check the limits page) |
 | New browsers | 1 per 20 s | up to 3/s |
+| Concurrent browsers | 3 | 200 default; Puppeteer/Playwright: 10 included, then $2.00 each (monthly average of daily peaks) |
 
 Quick Action navigation timeout defaults to 30 s (max 60 s); the action timeout maximum is 5 minutes.
 
@@ -102,7 +103,7 @@ export default {
 | Wait for a specific selector | SPA content | Fixed sleeps |
 
 ## Performance & Trade-offs
-- Billing is duration: slow third-party assets cost money. Block fonts, ads and video you do not need.
+- Quick Actions bill duration only; Puppeteer/Playwright also bill concurrency above 10. Slow third-party assets cost money. Block fonts, ads and video you do not need.
 - Reusing one session across pages is cheaper than launching per page.
 - HTML-to-PDF here vs a library (react-pdf, pdf-lib): the browser gives CSS fidelity; a library is cheaper and deterministic for fixed layouts.
 - Versus self-hosted Playwright on [[Coolify]]: self-hosting wins at steady high volume, and loses on maintenance and isolation.
