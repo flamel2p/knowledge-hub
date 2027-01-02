@@ -35,6 +35,7 @@ parent: "[[00 - Home]]"
   - [[Coolify - One-Click Services & Compose Deployments]]
   - [[Coolify - Server Migration & Disaster Recovery]]
   - [[Coolify - API, Webhooks & GitOps Automation]]
+  - [[Coolify - Managed Databases, Internal Networking & Resource Limits]]
 - [[Kubernetes]] — declarative orchestrator; Gateway API over retired Ingress NGINX, cgroup v2 only, k3s for small VPS
   - [[Kubernetes - Core Objects]]
   - [[Kubernetes - k3s vs Coolify for Small Teams]]

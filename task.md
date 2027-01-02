@@ -1,6 +1,6 @@
 # Task Queue
 
-Last run: 2027-01-02 (T459)
+Last run: 2027-01-02 (T460)
 
 > Loop rules live in CLAUDE.md §8. Each run takes the **first** unchecked `- [ ] T###` line (skip lines containing ⚠️), completes it, ticks it with ` | ✅ YYYY-MM-DD`, commits, pushes to main, and stops. No wikilinks in this file.
 > Line format: `- [ ] T### | type | Topic | path` · types: overview, deep-dive, moc, maint, replenish
@@ -574,7 +574,7 @@ Last run: 2027-01-02 (T459)
 - [x] T457 | deep-dive | Traefik - HTTP-3, Compression, Timeouts & Large Uploads | 07 - DevOps & Infrastructure/Traefik/Traefik - HTTP-3, Compression, Timeouts & Large Uploads.md | ✅ 2027-01-02
 - [x] T458 | deep-dive | n8n - Email Inbox Triage with Gmail, IMAP & Outlook | 08 - Automation/n8n/n8n - Email Inbox Triage with Gmail, IMAP & Outlook.md | ✅ 2027-01-02
 - [x] T459 | deep-dive | Cloudflare - Browser Rendering for Screenshots, PDFs & Scraping | 07 - DevOps & Infrastructure/Cloudflare/Cloudflare - Browser Rendering for Screenshots, PDFs & Scraping.md | ✅ 2027-01-02
-- [ ] T460 | deep-dive | Coolify - Managed Databases, Internal Networking & Resource Limits | 07 - DevOps & Infrastructure/Coolify/Coolify - Managed Databases, Internal Networking & Resource Limits.md
+- [x] T460 | deep-dive | Coolify - Managed Databases, Internal Networking & Resource Limits | 07 - DevOps & Infrastructure/Coolify/Coolify - Managed Databases, Internal Networking & Resource Limits.md | ✅ 2027-01-02
 - [ ] T461 | deep-dive | Flutter - Responsive & Adaptive Layouts for Phone, Tablet & POS | 03 - Mobile/Flutter/Flutter - Responsive & Adaptive Layouts for Phone, Tablet & POS.md
 - [ ] T462 | deep-dive | React - Rendering Performance, Memoization & React Compiler | 02 - Frontend/React/React - Rendering Performance, Memoization & React Compiler.md
 - [ ] T463 | maint | Link audit + MOC sync + refresh version_checked on 3 oldest notes | -
