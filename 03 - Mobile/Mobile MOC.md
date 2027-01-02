@@ -6,7 +6,7 @@ domain: mobile
 tags: [domain/mobile, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-12-29
+updated: 2027-01-02
 version_checked: "n/a"
 parent: "[[00 - Home]]"
 ---
@@ -45,6 +45,7 @@ parent: "[[00 - Home]]"
   - [[Flutter - Printing, Bluetooth & POS Hardware]]
   - [[Flutter - Deep Links, App Links & Universal Links]]
   - [[Flutter - Code Generation with Freezed, json_serializable & build_runner]]
+  - [[Flutter - Responsive & Adaptive Layouts for Phone, Tablet & POS]]
 - [[React Native]] — React native views, New Architecture only (0.82+), Expo/EAS
   - [[React Native - New Architecture]]
   - [[React Native - Expo Router & EAS Builds]]
