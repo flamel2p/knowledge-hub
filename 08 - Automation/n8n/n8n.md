@@ -6,7 +6,7 @@ domain: automation
 tags: [domain/automation, type/overview, topic/n8n]
 status: draft
 created: 2026-10-03
-updated: 2026-12-29
+updated: 2027-01-02
 version_checked: "2.46.x–2.47.x stable (sources conflict: docs snapshot 2.47.4 vs changelog 2.46.7 stable / 2.47.3 beta) — re-checked 2026-11-23"
 parent: "[[Automation MOC]]"
 related: ["[[Redis]]", "[[PostgreSQL]]", "[[Docker]]", "[[Coolify]]", "[[Windmill]]", "[[AI Agents]]"]
@@ -201,6 +201,7 @@ N8N_PROXY_HOPS=1                       # behind Traefik/Cloudflare
 - [[n8n - Telegram Bots & Internal Notifications]] — staff groups with topics, alerts/approvals, inline buttons, allow-lists, rate limits, escaping
 - [[n8n - Marketplace Integrations with Shopee, Lazada & TikTok Shop]] — HMAC signing, race-safe token refresh, idempotent order sync, atomic stock reservation, settlement clearing, MyInvois
 - [[n8n - Postgres & Supabase Database Workflows]] — least-privilege role, query parameters, upserts, outbox claiming
+- [[n8n - Email Inbox Triage with Gmail, IMAP & Outlook]] — normalize, dedupe, classify and route mail; prompt-injection limits
 
 ## Related
 - [[Redis]] — queue-mode broker

@@ -6,7 +6,7 @@ domain: automation
 tags: [domain/automation, type/moc]
 status: draft
 created: 2026-09-28
-updated: 2026-12-29
+updated: 2027-01-02
 version_checked: "n/a"
 parent: "[[00 - Home]]"
 ---
@@ -38,6 +38,7 @@ parent: "[[00 - Home]]"
   - [[n8n - Telegram Bots & Internal Notifications]]
   - [[n8n - Marketplace Integrations with Shopee, Lazada & TikTok Shop]]
   - [[n8n - Postgres & Supabase Database Workflows]]
+  - [[n8n - Email Inbox Triage with Gmail, IMAP & Outlook]]
 - [[Windmill]] — code-first scripts/flows/apps on Rust + Postgres queue; AGPL/EE licensing nuance; complements n8n
   - [[Windmill - Windmill vs n8n Architecture Decision]]
   - [[Windmill - Worker Groups & Sandboxing]]
