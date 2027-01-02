@@ -61,6 +61,7 @@ parent: "[[00 - Home]]"
   - [[Cloudflare - Queues & Workflows for Durable Edge Jobs]]
   - [[Cloudflare - WAF Custom Rules & DDoS Protection]]
   - [[Cloudflare - Workers AI & AI Gateway]]
+  - [[Cloudflare - Browser Rendering for Screenshots, PDFs & Scraping]]
 - [[Git]] — content-addressed DAG VCS; merge vs rebase, secret hygiene, clone-time CVEs, Git 3.0 (main, SHA-256)
   - [[Git - Branching, Releases & Recovery]]
   - [[Git - Monorepo Workflows with pnpm & Turborepo]]
