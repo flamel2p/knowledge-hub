@@ -40,7 +40,7 @@ flowchart LR
   D -- yes --> X[Stop]
 ```
 - **Gmail Trigger:** Read Status defaults to unread only. Max Emails per Poll defaults to 10 (max 50). A burst larger than that waits for later polls or can be missed if filters change, so size it to peak volume.
-- **IMAP Trigger:** the Action option is `None` or `Mark as Read`. Custom Email Rules take node-imap search criteria such as `["UNSEEN"]`.
+- **IMAP Trigger:** the Action option is `Mark as Read` (default) or `Nothing`. Custom Email Rules take node-imap search criteria such as `["UNSEEN"]`.
 - **Outlook Trigger:** Message Received event; it replaces IMAP for Microsoft mailboxes.
 
 ## Practical Usage
@@ -48,14 +48,19 @@ Normalize in a Code node so the rest of the workflow is provider-neutral:
 
 ```javascript
 return $input.all().map(({ json }, i) => {
-  const from = json.from?.value?.[0]?.address
+  const raw = json.from?.value?.[0]?.address
     ?? json.from?.emailAddress?.address
     ?? json.From ?? json.from ?? '';
+  const from = String(raw).match(/<([^>]+)>/)?.[1] ?? String(raw);   // "Name <a@b>" -> a@b
+  const messageId = json.messageId ?? json.internetMessageId
+    ?? json.metadata?.['message-id']          // IMAP "simple" format
+    ?? json.id ?? json.attributes?.uid;
+  if (!messageId) throw new Error('No message ID: check this trigger\'s output shape');
   return {
     json: {
       mailbox: 'support',
-      messageId: json.messageId ?? json.internetMessageId ?? json.id,
-      from: String(from).toLowerCase(),
+      messageId: String(messageId),
+      from: from.trim().toLowerCase(),
       subject: json.subject ?? json.Subject ?? '(no subject)',
       body: String(json.text ?? json.textPlain ?? json.bodyPreview ?? json.snippet ?? '').slice(0, 4000),
     },
@@ -80,8 +85,19 @@ create table triage_log (
 insert into triage_log (mailbox, message_id)
 values ($1, $2)
 on conflict do nothing
-returning message_id;   -- no row = already handled, stop
+returning message_id;   -- no row = try the reclaim below
+
+-- a run that died after claiming must not block the message forever
+update triage_log set created_at = now()
+where mailbox = $1 and message_id = $2
+  and status = 'claimed' and created_at < now() - interval '15 minutes'
+returning message_id;   -- still no row = done or in progress, stop
+
+-- last step, after routing succeeds
+update triage_log set status = 'done', category = $3
+where mailbox = $1 and message_id = $2;
 ```
+Reclaiming only helps if the message is seen again: re-run the failed execution or re-fetch the mail.
 
 Classification prompt contract (see [[Prompt Engineering]]):
 
@@ -122,7 +138,7 @@ Validate the JSON against that enum; anything else routes to `other` for a human
 > [!danger]
 > - **Prompt injection:** any sender can write instructions into the body. Give the classifier no tools, and never let its output choose recipients, URLs or database queries.
 > - **Spoofed sender:** `From` is not identity. Do not release invoices, reset access or change bank details on the strength of an email.
-> - **Lost mail:** `Mark as Read` happens at receipt, before your workflow succeeds. Prefer `None` plus the triage table, or make failures alert loudly.
+> - **Lost mail:** `Mark as Read` happens at receipt, before your workflow succeeds. Prefer `Nothing` plus the triage table, or make failures alert loudly.
 > - Gmail read scopes are restricted by Google. Apps used outside your own organization can need verification; check the current policy before offering this to clients.
 
 > [!warning] Unverified — check before relying on this
