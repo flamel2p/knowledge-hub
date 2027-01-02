@@ -88,11 +88,10 @@ POS split view that adapts to its own box:
 ```dart
 LayoutBuilder(
   builder: (context, c) {
-    const catalog = ProductGrid();
-    if (c.maxWidth < 840) return catalog; // cart opens as a sheet
-    return const Row(children: [
-      Expanded(child: catalog),
-      SizedBox(width: 360, child: CartPanel()),
+    final wide = c.maxWidth >= 840;        // narrow: cart opens as a sheet
+    return Row(children: [
+      const Expanded(child: ProductGrid()), // same tree position, so scroll state survives
+      if (wide) const SizedBox(width: 360, child: CartPanel()),
     ]);
   },
 )
